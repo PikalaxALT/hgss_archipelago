@@ -14,6 +14,7 @@ from .data.species import species, having_two_level_evos, legendary_mons, expand
 from .data.regions import regions
 from .data.trainers import in_game_trainer_labels, trainer_party_supporting_starters, trainer_name_to_trainer_const_name
 from .data.encounters import encounters
+from .data.moves import moves
 
 class SpeciesBlacklist(OptionSet):
     cached_blacklist: Set[str] | None = None
@@ -123,7 +124,7 @@ class DowsingMachineLogic(DefaultOnToggle):
 class Goal(Choice):
     """
     The goal of the randomizer.
-    
+
     Options:
     - clear_pokemon_league: defeat Lance in the Pokémon League.
     - defeat_red: defeat Red at the Summit of Mount Silver.
@@ -707,7 +708,7 @@ class ItemNotificationsMask(OptionSet):
     display_name = "Item Notifications Mask"
     valid_keys = ["progression", "useful", "trap", "all"]
     default = {"progression", "useful"}
-    
+
     def to_mask(self) -> int:
         mask = 0
         for index, key in enumerate(self.valid_keys):
@@ -894,6 +895,32 @@ class FastFishing(Toggle):
     """
     display_name = "Fast Fishing"
 
+
+class RandomizeLearnsets(Choice):
+    """
+    Controls randomization of what moves Pokemon learn by level-up
+
+    off: Disables learnset randomization
+    on: Sets completely random moves
+    start_with_four: Same as on but ensures 4 moves wil be known at all levels
+    """
+    option_off = 0
+    option_on = 1
+    option_start_with_four = 2
+    default = option_off
+    display_name = "Randomize Learnsets"
+
+
+class LearnsetBlacklist(OptionSet):
+    """
+    Prevent specific moves from being taught
+
+    Example: [sonic_boom, dragon_rage]
+    """
+    display_name = "Learnset Blacklist"
+    valid_keys = list(moves.keys())
+
+
 slot_data_options: Sequence[str] = [
     "goal",
     "version",
@@ -915,7 +942,7 @@ slot_data_options: Sequence[str] = [
     "time_items",
     "sound_items",
     "pokegear_card",
-    
+
     "remove_badge_requirements",
     "visibility_hm_logic",
     "dowsing_machine_logic",
@@ -950,6 +977,8 @@ slot_data_options: Sequence[str] = [
     "mossy_rock_locations",
     "icy_rock_locations",
     "magnetic_field_locations",
+    "randomize_learnsets",
+    "learnset_blacklist",
 
     "trainersanity",
     "trainersanity_whitelist",
@@ -985,7 +1014,7 @@ class PokemonHgssOptions(PerGameCommonOptions):
     time_items: RandomizeTimeItems
     sound_items: RandomizeSoundsItems
     pokegear_card: RandomizePokegearCards
-    
+
     remove_badge_requirements: RemoveBadgeRequirement
     visibility_hm_logic: VisibilityHmLogic
     dowsing_machine_logic: DowsingMachineLogic
@@ -1021,6 +1050,8 @@ class PokemonHgssOptions(PerGameCommonOptions):
     mossy_rock_locations: MossyRockLocations
     icy_rock_locations: IcyRockLocations
     magnetic_field_locations: MagneticFieldLocations
+    randomize_learnsets: RandomizeLearnsets
+    learnset_blacklist: LearnsetBlacklist
 
     trainersanity: TrainersanityCount
     trainersanity_whitelist: TrainersanityWhitelist
@@ -1197,6 +1228,8 @@ OPTION_GROUPS = [
             MossyRockLocations,
             IcyRockLocations,
             MagneticFieldLocations,
+            RandomizeLearnsets,
+            LearnsetBlacklist,
         ],
     ),
     OptionGroup(

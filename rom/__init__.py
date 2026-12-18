@@ -19,6 +19,7 @@ import zipfile
 from .itemdata import patch_items
 from .encounterdata import patch_encounters
 from .eventdata import EVO_ROCK_INFO, generate_add_rock_patch, patch_events
+from .learnsetdata import patch_learnsets
 from .movedata import patch_moves
 from .speciesdata import patch_species
 from .trainerdata import patch_trainer_parties
@@ -96,7 +97,7 @@ class PokemonHeartgoldPatch(APAutoPatchInterface):
                 patch = self.get_file(patch_name)
             data = PokemonHeartgoldPatch.get_source_data_with_cache()
             rom_bytes = bsdiff4.patch(data, patch)
-            
+
         self.read()
 
         with open(target, "wb") as f:
@@ -233,6 +234,9 @@ def patch_common(rom_bytes: bytes, files: Mapping[str, bytes], version: VersionE
     if "event_patches.json" in files:
         event_patches = json.loads(files["event_patches.json"])
         rom.files["/a/0/3/2"] = patch_events(rom.files["/a/0/3/2"], event_patches)
+    if "learnset_patches.json" in files:
+        learnset_patches = json.loads(files["learnset_patches.json"])
+        rom.files["/a/0/3/3"] = patch_learnsets(rom.files["/a/0/3/3"], learnset_patches)
 
     return rom.to_bytes()
 
@@ -710,6 +714,52 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
 
     if move_patches:
         patch.write_file("move_patches.json", json.dumps(move_patches).encode('utf-8'))
+
+    learnset_patches: Mapping[int, MutableSequence[Tuple[str, Any]]] = {}
+    match world.options.randomize_learnset:
+        case "off":
+            pass
+        case "on" | "start_with_four":
+            # Exclude blacklisted moves from the pool
+            available_moves = list(set(moves.keys()) - world.options.learnset_blacklist)
+
+            for species_data in species.values():
+                if world.options.randomize_learnset == "start_with_four":
+                    # Set the number of new moves to add to ensure that at least
+                    # four moves exist in the level 1 data.
+                    start_index = 4
+                    for level, _ in species_data.level_learnset:
+                        if level != 1:
+                            break
+                        start_index -= 1
+                else:
+                    start_index = 0
+
+                # Choose the moves
+                new_moves = world.random.sample(
+                    available_moves, len(species_data.level_learnset) + start_index
+                )
+
+                # Set move IDs for all moves in the vanilla pool
+                cur_patch = [
+                    ("set_move", {"index": i, "move": move})
+                    for i, move in enumerate(new_moves[start_index:])
+                ]
+
+                # Insert new level-1 moves
+                for i in range(start_index):
+                    cur_patch.append(
+                        (
+                            "insert_movelearn",
+                            {"index": 0, "move": new_moves[i], "level": 1},
+                        )
+                    )
+
+                # Store the patch
+                learnset_patches[str(species_data.id)] = cur_patch
+
+    if learnset_patches:
+        patch.write_file("learnset_patches.json", json.dumps(learnset_patches).encode('utf-8'))
 
     patch.write_file("world_version.bin", WORLD_VERSION.to_bytes(4, 'little'))
 
