@@ -500,6 +500,57 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
     if len(encounter_patches) > 0:
         patch.write_file("encounter_patches.json", json.dumps(encounter_patches).encode('utf-8'))
 
+    # structure: species id -> table -> array of pairs ()
+    learnset_patches: Mapping[int, MutableSequence[Tuple[str, Any]]] = {}
+    match world.options.randomize_learnsets:
+        case "off":
+            pass
+        case "on" | "start_with_four":
+            # Exclude blacklisted moves from the pool
+            available_moves = list(set(moves.keys()) - world.options.learnset_blacklist.value)
+
+            for species_data in species.values():
+                if world.options.randomize_learnsets == "start_with_four":
+                    # Set the number of new moves to add to ensure that at least
+                    # four moves exist in the level 1 data.
+                    start_index = 4
+                    for level, _ in species_data.level_learnset:
+                        if level != 1:
+                            break
+                        start_index -= 1
+                        # Some Pokemon have more than 4 level-1 moves in vanilla
+                        # Leave them as-is
+                        if start_index == 0:
+                            break
+                else:
+                    start_index = 0
+
+                # Choose the moves
+                new_moves = world.random.sample(
+                    available_moves, len(species_data.level_learnset) + start_index
+                )
+
+                # Set move IDs for all moves in the vanilla pool
+                cur_patch = [
+                    ("set_move", {"index": i, "move": move})
+                    for i, move in enumerate(new_moves[start_index:])
+                ]
+
+                # Insert new level-1 moves
+                for i in range(start_index):
+                    cur_patch.append(
+                        (
+                            "insert_movelearn",
+                            {"index": 0, "move": new_moves[i], "level": 1},
+                        )
+                    )
+
+                # Store the patch
+                learnset_patches[str(species_data.id)] = cur_patch
+
+    if learnset_patches:
+        patch.write_file("learnset_patches.json", json.dumps(learnset_patches).encode('utf-8'))
+
     # structure: trainer id -> array of party members
     # party member: mapping str -> val, level is int, species is int (id), moves is sequence int (move ids)
     trainer_party_patches = {}
@@ -714,52 +765,6 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
 
     if move_patches:
         patch.write_file("move_patches.json", json.dumps(move_patches).encode('utf-8'))
-
-    learnset_patches: Mapping[int, MutableSequence[Tuple[str, Any]]] = {}
-    match world.options.randomize_learnsets:
-        case "off":
-            pass
-        case "on" | "start_with_four":
-            # Exclude blacklisted moves from the pool
-            available_moves = list(set(moves.keys()) - world.options.learnset_blacklist.value)
-
-            for species_data in species.values():
-                if world.options.randomize_learnsets == "start_with_four":
-                    # Set the number of new moves to add to ensure that at least
-                    # four moves exist in the level 1 data.
-                    start_index = 4
-                    for level, _ in species_data.level_learnset:
-                        if level != 1:
-                            break
-                        start_index -= 1
-                else:
-                    start_index = 0
-
-                # Choose the moves
-                new_moves = world.random.sample(
-                    available_moves, len(species_data.level_learnset) + start_index
-                )
-
-                # Set move IDs for all moves in the vanilla pool
-                cur_patch = [
-                    ("set_move", {"index": i, "move": move})
-                    for i, move in enumerate(new_moves[start_index:])
-                ]
-
-                # Insert new level-1 moves
-                for i in range(start_index):
-                    cur_patch.append(
-                        (
-                            "insert_movelearn",
-                            {"index": 0, "move": new_moves[i], "level": 1},
-                        )
-                    )
-
-                # Store the patch
-                learnset_patches[str(species_data.id)] = cur_patch
-
-    if learnset_patches:
-        patch.write_file("learnset_patches.json", json.dumps(learnset_patches).encode('utf-8'))
 
     patch.write_file("world_version.bin", WORLD_VERSION.to_bytes(4, 'little'))
 
