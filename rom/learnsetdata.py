@@ -17,7 +17,7 @@ def patch_learnsets(
     narc = Narc.from_bytes(wotbl)
     for id_str, patches in patch_data.items():
         id = int(id_str)
-        new_movelearns = list(iter_unpack("<H", narc.files[id]))
+        new_movelearns = [short for short, in iter_unpack("<H", narc.files[id])]
         if new_movelearns[-1] == 0:
             new_movelearns.pop()
         if new_movelearns[-1] == 0xFFFF:

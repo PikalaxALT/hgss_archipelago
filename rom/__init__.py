@@ -171,7 +171,7 @@ class PokemonSoulsilverPatch(APAutoPatchInterface):
                 patch = self.get_file(patch_name)
             data = PokemonSoulsilverPatch.get_source_data_with_cache()
             rom_bytes = bsdiff4.patch(data, patch)
-            
+
         self.read()
 
         with open(target, "wb") as f:
@@ -716,15 +716,15 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
         patch.write_file("move_patches.json", json.dumps(move_patches).encode('utf-8'))
 
     learnset_patches: Mapping[int, MutableSequence[Tuple[str, Any]]] = {}
-    match world.options.randomize_learnset:
+    match world.options.randomize_learnsets:
         case "off":
             pass
         case "on" | "start_with_four":
             # Exclude blacklisted moves from the pool
-            available_moves = list(set(moves.keys()) - world.options.learnset_blacklist)
+            available_moves = list(set(moves.keys()) - world.options.learnset_blacklist.value)
 
             for species_data in species.values():
-                if world.options.randomize_learnset == "start_with_four":
+                if world.options.randomize_learnsets == "start_with_four":
                     # Set the number of new moves to add to ensure that at least
                     # four moves exist in the level 1 data.
                     start_index = 4
