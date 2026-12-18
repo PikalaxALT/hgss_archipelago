@@ -22,6 +22,7 @@ SOURCES := __init__.py \
 	rom/eventdata.py \
 	rom/itemdata.py \
 	rom/movedata.py \
+	rom/learnsetdata.py \
 	rom/speciesdata.py \
 	rom/trainerdata.py \
 	.apignore \
@@ -89,3 +90,10 @@ pokemon_hgss.apworld: patches/.stamp data/__init__.py apnds/__init__.py $(SOURCE
 	$Qcd ../..; python Launcher.py "Build APWorlds" "Pokemon HeartGold and SoulSilver" >/dev/null 2>&1
 	$Qcp ../../build/apworlds/pokemon_hgss.apworld .
 
+
+clean:
+	@echo CLEANING
+	$Q$(RM) pokemon_hgss.apworld
+	$Q$(RM) patches/.stamp
+	$Q$(RM) -r data
+	$Q$(RM) -r apnds

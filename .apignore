@@ -17,6 +17,7 @@
 !/rom/encounterdata.py
 !/rom/eventdata.py
 !/rom/itemdata.py
+!/rom/learnsetdata.py
 !/rom/movedata.py
 !/rom/speciesdata.py
 !/rom/trainerdata.py
