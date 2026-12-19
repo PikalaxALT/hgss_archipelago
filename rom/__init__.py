@@ -21,7 +21,7 @@ from .encounterdata import patch_encounters
 from .eventdata import EVO_ROCK_INFO, generate_add_rock_patch, patch_events
 from .learnsetdata import patch_learnsets
 from .movedata import patch_moves
-from .speciesdata import patch_species
+from .speciesdata import patch_species, FORM_NARC_IDXS
 from .trainerdata import patch_trainer_parties
 
 from ..items import raw_id_to_const_name
@@ -38,7 +38,7 @@ from ..data.items import items, ItemClass
 from ..data.locations import locations, LocationTable
 from ..data.moves import moves
 from ..data.trainers import trainers, trainer_party_supporting_starters
-from ..data.species import species, evolutions, other_learnsets, PokemonType
+from ..data.species import species, evolutions, other_learnsets, PokemonType, SpeciesData
 
 if TYPE_CHECKING:
     from .. import PokemonHgssWorld
@@ -254,7 +254,7 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
     add_opt_byte("remote_items")
     match game_opts.text_speed:
         case "fast":
-            ap_bin += b'\x02'
+            ap_bin += b"\x02"
         case "slow":
             ap_bin += b'\x00'
         case "mid":
@@ -263,14 +263,14 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
             raise ValueError(f"invalid text speed: \"{game_opts.text_speed}\"")
     match game_opts.sound:
         case "mono":
-            ap_bin += b'\x01'
+            ap_bin += b"\x01"
         case "stereo":
             ap_bin += b'\x00'
         case _:
             raise ValueError(f"invalid sound: \"{game_opts.sound}\"")
     match game_opts.battle_scene:
         case False:
-            ap_bin += b'\x01'
+            ap_bin += b"\x01"
         case "off":
             ap_bin += b'\x01'
         case True:
@@ -281,14 +281,14 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
             raise ValueError(f"invalid battle scene: \"{game_opts.battle_scene}\"")
     match game_opts.battle_style:
         case "set":
-            ap_bin += b'\x01'
+            ap_bin += b"\x01"
         case "shift":
             ap_bin += b'\x00'
         case _:
             raise ValueError(f"invalid battle style: \"{game_opts.battle_style}\"")
     match game_opts.button_mode:
         case "start=x":
-            ap_bin += b'\x01'
+            ap_bin += b"\x01"
         case "l=a":
             ap_bin += b'\x02'
         case "normal":
@@ -330,7 +330,7 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
     add_opt_byte("hold_a_to_advance")
     match game_opts.received_items_notification:
         case "nothing":
-            ap_bin += b'\x00'
+            ap_bin += b"\x00"
         case "none":
             ap_bin += b'\x00'
         case "message":
@@ -467,7 +467,6 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
 
     patch.write_file("ap.bin", ap_bin)
 
-
     item_patches = {}
     if world.options.reusable_tms.value == 1:
         for lbl in world.item_name_groups["TMs and HMs"]:
@@ -500,7 +499,8 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
     if len(encounter_patches) > 0:
         patch.write_file("encounter_patches.json", json.dumps(encounter_patches).encode('utf-8'))
 
-    # structure: species id -> table -> array of pairs ()
+    # structure: species id -> table -> array of pairs (level, move)
+    # should come before trainer party gen
     learnset_patches: Mapping[int, MutableSequence[Tuple[str, Any]]] = {}
     match world.options.randomize_learnsets:
         case "off":
@@ -509,44 +509,59 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
             # Exclude blacklisted moves from the pool
             available_moves = list(set(moves.keys()) - world.options.learnset_blacklist.value)
 
-            for species_data in species.values():
+            for species_name, species_data in species.items():
                 if world.options.randomize_learnsets == "start_with_four":
                     # Set the number of new moves to add to ensure that at least
                     # four moves exist in the level 1 data.
-                    start_index = 4
+                    num_inserted_moves = 4
                     for level, _ in species_data.level_learnset:
                         if level != 1:
                             break
-                        start_index -= 1
+                        num_inserted_moves -= 1
                         # Some Pokemon have more than 4 level-1 moves in vanilla
                         # Leave them as-is
-                        if start_index == 0:
+                        if num_inserted_moves == 0:
                             break
                 else:
-                    start_index = 0
+                    num_inserted_moves = 0
 
                 # Choose the moves
                 new_moves = world.random.sample(
-                    available_moves, len(species_data.level_learnset) + start_index
+                    available_moves, len(species_data.level_learnset) + num_inserted_moves
                 )
 
-                # Set move IDs for all moves in the vanilla pool
-                cur_patch = [
-                    ("set_move", {"index": i, "move": move})
-                    for i, move in enumerate(new_moves[start_index:])
-                ]
-
-                # Insert new level-1 moves
-                for i in range(start_index):
-                    cur_patch.append(
+                # Override prior to trainer data gen
+                # SpeciesData is immutable so must replace it this way
+                new_movelearns = [
+                    (
                         (
-                            "insert_movelearn",
-                            {"index": 0, "move": new_moves[i], "level": 1},
-                        )
+                            1
+                            if i < num_inserted_moves
+                            else species_data.level_learnset[i - num_inserted_moves][0]
+                        ),
+                        move,
                     )
+                    for i, move in enumerate(new_moves)
+                ]
+                new_species_data = SpeciesData(
+                    species_data.hms,
+                    species_data.id,
+                    species_data.label,
+                    new_movelearns,
+                    species_data.tm_learnset,
+                    species_data.tutor_learnset,
+                    species_data.pre_evolution,
+                )
+                species[species_name] = new_species_data
 
                 # Store the patch
-                learnset_patches[str(species_data.id)] = cur_patch
+                learnset_patches[str(species_data.id)] = new_species_data.level_learnset
+
+                # Sync alternate formes
+                # TODO: Remove or update this when form handling is reworked
+                if species_data.id in FORM_NARC_IDXS:
+                    for alternate_forme in FORM_NARC_IDXS[species_data.id][1:]:
+                        learnset_patches[str(alternate_forme)] = species_data.level_learnset
 
     if learnset_patches:
         patch.write_file("learnset_patches.json", json.dumps(learnset_patches).encode('utf-8'))
@@ -715,7 +730,9 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
         case "yes":
             pokemon_types = [int(v) for v in PokemonType]
             for move in moves.values():
-                move_patches.setdefault(move.id, []).append(("set_type", world.random.choice(pokemon_types)))
+                move_patches.setdefault(move.id, []).append(
+                    ("set_type", world.random.choice(pokemon_types))
+                )
         case "shuffle":
             pokemon_types = [int(v.type) for v in moves.values()]
             world.random.shuffle(pokemon_types)
@@ -726,9 +743,13 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
 
     match move_rando.accuracy:
         case "yes":
-            lower, upper = min(v.accuracy for v in moves.values()), max(v.accuracy for v in moves.values())
+            lower, upper = min(v.accuracy for v in moves.values()), max(
+                v.accuracy for v in moves.values()
+            )
             for move in moves.values():
-                move_patches.setdefault(move.id, []).append(("set_accuracy", world.random.randint(lower, upper)))
+                move_patches.setdefault(move.id, []).append(
+                    ("set_accuracy", world.random.randint(lower, upper))
+                )
         case "shuffle":
             accuracies = [v.accuracy for v in moves.values()]
             world.random.shuffle(accuracies)
@@ -739,9 +760,13 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
 
     match move_rando.pp:
         case "yes":
-            lower, upper = min(v.pp for v in moves.values()), max(v.pp for v in moves.values())
+            lower, upper = min(v.pp for v in moves.values()), max(
+                v.pp for v in moves.values()
+            )
             for move in moves.values():
-                move_patches.setdefault(move.id, []).append(("set_pp", world.random.randint(lower, upper)))
+                move_patches.setdefault(move.id, []).append(
+                    ("set_pp", world.random.randint(lower, upper))
+                )
         case "shuffle":
             pps = [v.pp for v in moves.values()]
             world.random.shuffle(pps)
@@ -752,9 +777,13 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
 
     match move_rando.priority:
         case "yes":
-            lower, upper = min(v.priority for v in moves.values()), max(v.priority for v in moves.values())
+            lower, upper = min(v.priority for v in moves.values()), max(
+                v.priority for v in moves.values()
+            )
             for move in moves.values():
-                move_patches.setdefault(move.id, []).append(("set_priority", world.random.randint(lower, upper)))
+                move_patches.setdefault(move.id, []).append(
+                    ("set_priority", world.random.randint(lower, upper))
+                )
         case "shuffle":
             priorities = [v.priority for v in moves.values()]
             world.random.shuffle(priorities)

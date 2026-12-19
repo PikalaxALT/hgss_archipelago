@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 * Required species are now added to the encounter pool if their pre-evolution method is not in logic.
 * Death Links can no longer be received after obtaining the Metal Coat location on the S.S. Aqua, before exiting the port.
-* Added basic learnset randomization (PikalaxALT)
+* Added basic level-up learnset randomization. Applies to all instances of the Pokemon including enemy trainer parties. (PikalaxALT)
 
 ## [0.0.8] - 2026-09-22
 ### Fixed
