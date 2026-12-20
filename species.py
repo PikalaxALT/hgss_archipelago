@@ -31,7 +31,7 @@ def randomize_starters(world: "PokemonHgssWorld") -> None:
             selection_set = having_two_level_evos
         else:
             selection_set = set(speciesdata)
-        selection_set -= world.options.starter_blacklist.blacklist()
+        selection_set -= world.options.starter_blacklist.blacklist
         world.generated_starters = tuple(world.random.sample(sorted(selection_set), k=3)) # type: ignore
     if world.options.randomize_intro_mon:
         world.generated_marill = world.random.choice(sorted(speciesdata))
@@ -94,14 +94,14 @@ def randomize_encounters(world: "PokemonHgssWorld", req_specs: Set[str]) -> None
     }
     slots_s = sorted(slots)
     specs = sorted(req_specs)
-    bl = world.options.encounter_species_blacklist.blacklist()
+    bl = world.options.encounter_species_blacklist.blacklist
     pokemon_pool = [mon for mon in speciesdata if mon not in bl]
     specs += world.random.choices(pokemon_pool, k=len(slots) - len(specs))
     world.random.shuffle(specs)
     world.generated_encounters.update(zip(slots_s, specs))
 
     # fill OOL encounters
-    enc_pool = list(set(speciesdata) - world.options.encounter_species_blacklist.blacklist())
+    enc_pool = list(set(speciesdata) - world.options.encounter_species_blacklist.blacklist)
     v = {"hg" if world.options.version == Version.option_heartgold else "ss", None}
     world.ool_encounters = {
         (header, type, i):world.random.choice(enc_pool)
@@ -119,7 +119,7 @@ def randomize_trainer_parties(world: "PokemonHgssWorld") -> None:
         for i in range(len(trainer_party_supporting_starters(trainer)))
     }
     slots_s = sorted(slots)
-    bl = world.options.trainer_party_blacklist.blacklist()
+    bl = world.options.trainer_party_blacklist.blacklist
     pokemon_pool = [mon for mon in speciesdata if mon not in bl]
     specs = world.random.choices(pokemon_pool, k=len(slots))
     world.generated_trainer_parties.update(zip(slots_s, specs))
@@ -174,7 +174,7 @@ def add_virt_specs(world: "PokemonHgssWorld", regions: Mapping[str, Region]) -> 
     accessible_once_mons = accessible_mons.copy()
     accessible_see_mons = accessible_once_mons | set(world.generated_trainer_parties.values())
 
-    required_dexsanity = world.options.dexsanity_required.blacklist()
+    required_dexsanity = world.options.dexsanity_required.blacklist
     accessible_dexsanity = accessible_once_mons - required_dexsanity
 
     am_set = accessible_mons
@@ -224,10 +224,10 @@ def add_virt_specs(world: "PokemonHgssWorld", regions: Mapping[str, Region]) -> 
         reg.locations.append(location)
 
     if world.slot_data is None:
-        if len(world.options.dexsanity_whitelist.blacklist()) > 0:
-            possible_dexsanity_mons = sorted(accessible_dexsanity & world.options.dexsanity_whitelist.blacklist())
+        if len(world.options.dexsanity_whitelist.blacklist) > 0:
+            possible_dexsanity_mons = sorted(accessible_dexsanity & world.options.dexsanity_whitelist.blacklist)
         else:
-            possible_dexsanity_mons = sorted(accessible_dexsanity - world.options.dexsanity_blacklist.blacklist())
+            possible_dexsanity_mons = sorted(accessible_dexsanity - world.options.dexsanity_blacklist.blacklist)
         world.dexsanity_specs = world.random.sample(possible_dexsanity_mons, k=world.options.dexsanity.value - len(required_dexsanity)) + sorted(required_dexsanity)
 
 def encounter_slot_label(key: Tuple[str, str, int], in_logic_encounters: Set[str]) -> str:
@@ -245,14 +245,14 @@ def encounter_slot_label(key: Tuple[str, str, int], in_logic_encounters: Set[str
 def generate_required_encounter_species(world: "PokemonHgssWorld") -> Set[str]:
     ret = set()
     accessible = set()
-    poss_enc = speciesdata.keys() - world.options.encounter_species_blacklist.blacklist()
+    poss_enc = speciesdata.keys() - world.options.encounter_species_blacklist.blacklist
     not_added = sorted(poss_enc)
     world.random.shuffle(not_added)
-    if len(world.options.dexsanity_whitelist.blacklist()) > 0:
-        poss_dexs = world.options.dexsanity_whitelist.blacklist()
+    if len(world.options.dexsanity_whitelist.blacklist) > 0:
+        poss_dexs = world.options.dexsanity_whitelist.blacklist
     else:
-        poss_dexs = speciesdata.keys() - world.options.dexsanity_blacklist.blacklist()
-    dexsanity_required = world.options.dexsanity_required.blacklist()
+        poss_dexs = speciesdata.keys() - world.options.dexsanity_blacklist.blacklist
+    dexsanity_required = world.options.dexsanity_required.blacklist
     poss_dexs |= dexsanity_required
     dexs = set()
     reqd_dexs = set()

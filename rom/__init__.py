@@ -497,7 +497,7 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
 
     # structure: enc id -> table -> array of pairs (old species, new species)
     encounter_patches: MutableMapping[int, MutableMapping[str, MutableSequence[Tuple[int, int]]]] = {}
-    bl = world.options.encounter_species_blacklist.blacklist()
+    bl = world.options.encounter_species_blacklist.blacklist
     enc_version = "hg" if world.options.version.value == VersionEnum.HEARTGOLD else "ss"
     if world.options.randomize_encounters:
         for header, encs in encounters.items():
@@ -523,7 +523,7 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
     learnset_patches: Mapping[int, MutableSequence[Tuple[str, Any]]] = {}
     if world.options.randomize_learnsets:
         # Exclude blacklisted moves from the pool
-        available_moves = list(set(moves.keys()) - world.options.learnset_blacklist.blacklist())
+        available_moves = list(set(moves.keys()) - world.options.learnset_blacklist.blacklist)
 
         for species_name, species_data in species.items():
             if world.options.start_with_four_moves:
@@ -546,8 +546,9 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
 
             # Choose the moves
             # Ensure at least one move is not status at every level
-            # Try up to 5 times
-            for _ in range(5):
+            # Try up to 10 times
+            max_learnset_attempts = 10
+            for _ in range(max_learnset_attempts):
                 new_moves = weighted_sample_without_replacement(
                     available_moves,
                     weights,
@@ -566,8 +567,9 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
 
             else:
                 logger.warning(
-                    "could not generate a learnpool for %s that guarantees at least one non-damaging move",
+                    "could not generate a learnpool for %s that guarantees at least one non-damaging move in %d attempts",
                     species_name,
+                    max_learnset_attempts,
                 )
 
             # Override prior to trainer data gen
@@ -602,7 +604,7 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
     # structure: trainer id -> array of party members
     # party member: mapping str -> val, level is int, species is int (id), moves is sequence int (move ids)
     trainer_party_patches = {}
-    bl = world.options.trainer_party_blacklist.blacklist()
+    bl = world.options.trainer_party_blacklist.blacklist
     trp_pool = [mon for mon in species if mon not in bl]
     if world.options.randomize_trainer_parties:
         common_st_map: MutableMapping[str, MutableMapping[str, str]] = {}

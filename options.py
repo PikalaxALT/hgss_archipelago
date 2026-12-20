@@ -5,10 +5,11 @@
 
 from collections.abc import Mapping, MutableMapping, Sequence, Set
 from dataclasses import dataclass
+from functools import cached_property
 from Options import Choice, DeathLink, DefaultOnToggle, NamedRange, OptionDict, OptionError, OptionGroup, OptionSet, PerGameCommonOptions, Range, StartInventoryPool, Toggle, Option, FreeText, Visibility
 from typing import Any, Literal, Optional
 
-from .data import VersionEnum
+from .data import VersionEnum, Hm
 from .data.encounters import encounter_types
 from .data.species import species, having_two_level_evos, legendary_mons, expand_set_via_evolutions
 from .data.regions import regions
@@ -16,33 +17,30 @@ from .data.trainers import in_game_trainer_labels, trainer_party_supporting_star
 from .data.encounters import encounters
 from .data.moves import moves
 
-# TODO: move to toml
-fixed_damage_moves = [
-    "sonic_boom",
-    "dragon_rage",
-]
-
 class SpeciesBlacklist(OptionSet):
-    cached_blacklist: Set[str] | None = None
 
+    @cached_property
     def blacklist(self) -> Set[str]:
-        if self.cached_blacklist is None:
-            if "legendaries" in self:
-                self.cached_blacklist = (frozenset(self.value) - {"legendaries"}) | set(legendary_mons)
-            else:
-                self.cached_blacklist = frozenset(self.value)
-        return self.cached_blacklist
+        if "legendaries" in self:
+            return (frozenset(self.value) - {"legendaries"}) | set(legendary_mons)
+        else:
+            return frozenset(self.value)
 
 class MoveBlacklist(OptionSet):
-    cached_blacklist: Set[str] | None = None
 
+    @cached_property
     def blacklist(self) -> Set[str]:
-        if self.cached_blacklist is None:
-            if "fixed_damage" in self:
-                self.cached_blacklist = (frozenset(self.value) - {"fixed_damage"}) | set(fixed_damage_moves)
-            else:
-                self.cached_blacklist = frozenset(self.value)
-        return self.cached_blacklist
+        result: Set[str] = frozenset(self.value)
+        if "fixed_damage" in result:
+            fixed_damage_moves = {
+                "sonic_boom",
+                "dragon_rage"
+            }
+            result = (result - {"fixed_damage"}) | fixed_damage_moves
+        if "progression_moves" in result:
+            progression_moves = set(x.name.lower() for x in Hm)
+            result = (result - {"progression_moves"}) | progression_moves
+        return result
 
 class RegionEvoRequirement(Choice):
     option_kanto = 1
@@ -925,9 +923,10 @@ class LearnsetBlacklist(MoveBlacklist):
     Prevent specific moves from being taught
 
     `fixed_damage`: shortcut for [sonic_boom, dragon_rage]
+    `progression_moves`: shortcut for moves taught by HMs and progressive TMs
     """
     display_name = "Learnset Blacklist"
-    valid_keys = list(moves.keys()) + ["fixed_damage"]
+    valid_keys = list(moves.keys()) + ["fixed_damage", "progression_moves"]
 
 
 class StartWithFourMoves(Toggle):
@@ -1139,7 +1138,7 @@ class PokemonHgssOptions(PerGameCommonOptions):
         required_mons = {
             "oddish", "magikarp", "chansey",
         }
-        required_mons |= self.dexsanity_required.blacklist()
+        required_mons |= self.dexsanity_required.blacklist
         if self.version == Version.option_heartgold:
             required_mons |= {"marill", "jigglypuff", "growlithe"}
         else:
@@ -1162,19 +1161,19 @@ class PokemonHgssOptions(PerGameCommonOptions):
             )
         if required_mons - in_logic_encounter_mons:
             raise OptionError(f"invalid encounter options: required species {required_mons - in_logic_encounter_mons} are inaccessible")
-        possible_dexs = in_logic_encounter_mons - self.dexsanity_required.blacklist()
+        possible_dexs = in_logic_encounter_mons - self.dexsanity_required.blacklist
         if self.dexsanity_whitelist.value:
-            possible_dexs &= self.dexsanity_whitelist.blacklist()
+            possible_dexs &= self.dexsanity_whitelist.blacklist
         else:
-            possible_dexs -= self.dexsanity_blacklist.blacklist()
-        if len(possible_dexs) + len(self.dexsanity_required.blacklist()) < self.dexsanity.value:
-            raise OptionError(f"invalid encounter options: cannot add enough species to fulfill dexsanity value. maximum possible dexsanity species: {len(possible_dexs) + len(self.dexsanity_required.blacklist())}")
+            possible_dexs -= self.dexsanity_blacklist.blacklist
+        if len(possible_dexs) + len(self.dexsanity_required.blacklist) < self.dexsanity.value:
+            raise OptionError(f"invalid encounter options: cannot add enough species to fulfill dexsanity value. maximum possible dexsanity species: {len(possible_dexs) + len(self.dexsanity_required.blacklist)}")
         if self.randomize_starters:
             if 0 < len(self.starter_whitelist.value) < 3:
                 raise OptionError(f"starter whitelist must contain at least three values")
             elif len(self.starter_whitelist.value) == 0:
                 species_set = having_two_level_evos if self.require_two_level_evolution_starters else species.keys()
-                if len(species_set - self.starter_blacklist.blacklist()) < 3:
+                if len(species_set - self.starter_blacklist.blacklist) < 3:
                     raise OptionError(f"starter blacklist too restrictive")
 
         if 0 < len(self.trainersanity_whitelist.value):
