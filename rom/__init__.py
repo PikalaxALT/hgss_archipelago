@@ -4,12 +4,15 @@
 # Licensed under MIT. See LICENSE
 
 
-from collections import Counter
+from collections import Counter, deque
 from collections.abc import Mapping, MutableMapping, MutableSequence, MutableSet, Sequence, Set
 import bsdiff4
+import dataclasses
 import json
 import pkgutil
+import logging
 import os
+from random import Random
 from typing import Any, Dict, Tuple, TYPE_CHECKING
 from settings import get_settings
 import struct
@@ -36,9 +39,11 @@ from ..data.charmap import encode_string
 from ..data.encounters import encounters, encounter_types, EncounterSlot
 from ..data.items import items, ItemClass
 from ..data.locations import locations, LocationTable
-from ..data.moves import moves
+from ..data.moves import moves, MoveCategory
 from ..data.trainers import trainers, trainer_party_supporting_starters
 from ..data.species import species, evolutions, other_learnsets, PokemonType, SpeciesData
+
+logger = logging.getLogger(__name__)
 
 if TYPE_CHECKING:
     from .. import PokemonHgssWorld
@@ -207,6 +212,20 @@ class PokemonSoulsilverPatch(APAutoPatchInterface):
 
     def write_file(self, file_name: str, file: bytes) -> None:
         self.files[file_name] = file
+
+# An algorithm by Efraimidis and Spirakis, 2006
+# Used for biased random sampling
+# Duplicates are allowed if there are duplicates in population
+def weighted_sample_without_replacement(population: Sequence[Any], weights: Sequence[int | float], k: int, *, rng: Random):
+    if 0 in weights:
+        raise ValueError("weights must all be nonzero")
+    if len(population) != len(weights):
+        raise ValueError("weights must be same length as population")
+    if not len(population) >= k >= 1:
+        raise ValueError("k must be between 1 and the population size")
+    v = [rng.random() ** (1 / w) for w in weights]
+    order = sorted(range(len(population)), key=lambda i: v[i])
+    return [population[i] for i in order[-k:]]
 
 def patch_common(rom_bytes: bytes, files: Mapping[str, bytes], version: VersionEnum, world_version: int) -> bytes:
     rom = Rom.from_bytes(rom_bytes)
@@ -502,66 +521,80 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
     # structure: species id -> table -> array of pairs (level, move)
     # should come before trainer party gen
     learnset_patches: Mapping[int, MutableSequence[Tuple[str, Any]]] = {}
-    match world.options.randomize_learnsets:
-        case "off":
-            pass
-        case "on" | "start_with_four":
-            # Exclude blacklisted moves from the pool
-            available_moves = list(set(moves.keys()) - world.options.learnset_blacklist.value)
+    if world.options.randomize_learnsets:
+        # Exclude blacklisted moves from the pool
+        available_moves = list(set(moves.keys()) - world.options.learnset_blacklist.blacklist())
 
-            for species_name, species_data in species.items():
-                if world.options.randomize_learnsets == "start_with_four":
-                    # Set the number of new moves to add to ensure that at least
-                    # four moves exist in the level 1 data.
-                    num_inserted_moves = 4
-                    for level, _ in species_data.level_learnset:
-                        if level != 1:
-                            break
-                        num_inserted_moves -= 1
-                        # Some Pokemon have more than 4 level-1 moves in vanilla
-                        # Leave them as-is
-                        if num_inserted_moves == 0:
-                            break
+        for species_name, species_data in species.items():
+            if world.options.start_with_four_moves:
+                # Set the number of new moves to add to ensure that at least
+                # four moves exist in the level 1 data.
+                num_inserted_moves = 4
+                for level, _ in species_data.level_learnset:
+                    if level != 1:
+                        break
+                    num_inserted_moves -= 1
+                    # Some Pokemon have more than 4 level-1 moves in vanilla
+                    # Leave them as-is
+                    if num_inserted_moves == 0:
+                        break
+            else:
+                num_inserted_moves = 0
+
+            # Apply weights to randomization
+            weights = [world.options.bias_towards_same_type.value if moves[move].type in species_data.types else 1 for move in available_moves]
+
+            # Choose the moves
+            # Ensure at least one move is not status at every level
+            # Try up to 5 times
+            for _ in range(5):
+                new_moves = weighted_sample_without_replacement(
+                    available_moves,
+                    weights,
+                    len(species_data.level_learnset) + num_inserted_moves,
+                    rng=world.random,
+                )
+                if all(moves[move].category == MoveCategory.STATUS for move in new_moves[:4]):
+                    continue
+                cur_categories = deque((moves[move].category for move in new_moves[:4]), maxlen=4)
+                for move in new_moves[4:]:
+                    cur_categories.append(moves[move].category)
+                    if all(category == MoveCategory.STATUS for category in cur_categories):
+                        break
                 else:
-                    num_inserted_moves = 0
+                    break
 
-                # Choose the moves
-                new_moves = world.random.sample(
-                    available_moves, len(species_data.level_learnset) + num_inserted_moves
+            else:
+                logger.warning(
+                    "could not generate a learnpool for %s that guarantees at least one non-damaging move",
+                    species_name,
                 )
 
-                # Override prior to trainer data gen
-                # SpeciesData is immutable so must replace it this way
-                new_movelearns = [
+            # Override prior to trainer data gen
+            new_movelearns = [
+                (
                     (
-                        (
-                            1
-                            if i < num_inserted_moves
-                            else species_data.level_learnset[i - num_inserted_moves][0]
-                        ),
-                        move,
-                    )
-                    for i, move in enumerate(new_moves)
-                ]
-                new_species_data = SpeciesData(
-                    species_data.hms,
-                    species_data.id,
-                    species_data.label,
-                    new_movelearns,
-                    species_data.tm_learnset,
-                    species_data.tutor_learnset,
-                    species_data.pre_evolution,
+                        1
+                        if i < num_inserted_moves
+                        else species_data.level_learnset[i - num_inserted_moves][0]
+                    ),
+                    move,
                 )
-                species[species_name] = new_species_data
+                for i, move in enumerate(new_moves)
+            ]
 
-                # Store the patch
-                learnset_patches[str(species_data.id)] = new_species_data.level_learnset
+            # SpeciesData is immutable so must replace it this way
+            new_species_data = dataclasses.replace(species_data, level_learnset=new_movelearns)
+            species[species_name] = new_species_data
 
-                # Sync alternate formes
-                # TODO: Remove or update this when form handling is reworked
-                if species_data.id in FORM_NARC_IDXS:
-                    for alternate_forme in FORM_NARC_IDXS[species_data.id][1:]:
-                        learnset_patches[str(alternate_forme)] = species_data.level_learnset
+            # Store the patch
+            learnset_patches[str(species_data.id)] = new_species_data.level_learnset
+
+            # Sync alternate formes
+            # TODO: Remove or update this when form handling is reworked
+            if species_data.id in FORM_NARC_IDXS:
+                for alternate_forme in FORM_NARC_IDXS[species_data.id][1:]:
+                    learnset_patches[str(alternate_forme)] = species_data.level_learnset
 
     if learnset_patches:
         patch.write_file("learnset_patches.json", json.dumps(learnset_patches).encode('utf-8'))

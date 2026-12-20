@@ -45,6 +45,9 @@ def identity(x):
 def convert_level_learnset(val):
     return "[{}]".format(", ".join(f'({v[0]}, "{v[1]}")' for v in val))
 
+def convert_pokemon_types_list(seq: Sequence[str]) -> str:
+    return "[{}]".format(", ".join(map(lambda s : f"PokemonType.{s.upper()}", seq)))
+
 @dataclass(frozen=True)
 class RomInfo:
     ap_struct_address: Mapping[str, int]
@@ -216,6 +219,7 @@ class MiscData:
     reusable_evo_items: Sequence[str]
     nonreusable_evo_items: Sequence[str]
     types: Sequence[str]
+    move_categories: Sequence[str]
     tm_moves: Sequence[str]
     world_events: Sequence[str]
 
@@ -243,6 +247,7 @@ class PreEvolution:
 class Species:
     id: int
     label: str
+    types: Sequence[str]
     level_learnset: Sequence[Tuple[int, str]]
     tm_learnset: Sequence[int]
     tutor_learnset: Sequence[str]
@@ -259,8 +264,9 @@ class Species:
             ret += "set(), "
         ret += f"level_learnset={convert_level_learnset(self.level_learnset)}, "
         ret += f"tm_learnset={convert_list_ints(self.tm_learnset)}, "
-        ret += f"tutor_learnset={convert_list(self.tutor_learnset)}"
-        
+        ret += f"tutor_learnset={convert_list(self.tutor_learnset)}, "
+        ret += f"types={convert_pokemon_types_list(self.types)}"
+
         if self.pre_evolution is not None:
             pre_ev = self.pre_evolution
             ret += f", pre_evolution={pre_ev.to_string(item_name_map)}"
@@ -328,12 +334,16 @@ class SpecialEncounters:
 class Move:
     id: int
     type: str
+    category: str
     pp: int
     accuracy: int = 100
     priority: int = 0
+    power: int = 0
 
     def __str__(self) -> str:
-        ret = f"Move(id={self.id}, type=PokemonType.{self.type.upper()}"
+        ret = f"Move(id={self.id}, type=PokemonType.{self.type.upper()}, category=MoveCategory.{self.category.upper()}"
+        if self.power != 0:
+            ret += f", power={self.power}"
         if self.accuracy != 100:
             ret += f", accuracy={self.accuracy}"
         ret += f", pp={self.pp}"
@@ -645,7 +655,7 @@ class ParserState:
             for name, region in self.regions.items()
             for loc in region.locs
         }
-        
+
         ret["LOCATION_TABLES"] = [f"{k.upper()} = 0x{v:X}\n"
             for k, v in self.misc_data.loc_table.items()]
         ret["LOCATIONS"] = [f"\"{k}\": {v.to_string(location_region_map.get(k))},\n" for k, v in self.locations.items()]
@@ -684,6 +694,8 @@ class ParserState:
     def generate_moves(self) -> Mapping[str, Sequence[str]]:
         ret = {}
 
+        ret["MOVE_CATEGORIES"] = [f"{v.upper()} = {k}\n" for k, v in enumerate(self.misc_data.move_categories)]
+
         ret["MOVES"] = [f"\"{k}\": {v},\n" for k, v in self.moves.items()]
 
         return ret
@@ -719,7 +731,7 @@ class ParserState:
             if loc in accessible_locs]
         ret["LOCATION_RULES"] += [f"\"{event}\": {rule.to_string(item_set, self.item_name_map)},\n"
             for event, rule in self.rules.events.items()]
-        
+
         ret["COMMON_RULES"] = [f"self.common_rules[\"{name}\"] = {rule.to_string(item_set, self.item_name_map)}\n"
                                 for name, rule in self.rules.common.items()]
 

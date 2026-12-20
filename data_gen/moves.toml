@@ -6,1500 +6,1935 @@
 [pound]
 id = 1
 type = "normal"
+category = "physical"
 pp = 35
+power = 40
 
 [karate_chop]
 id = 2
 type = "fighting"
+category = "physical"
 pp = 25
+power = 50
 
 [double_slap]
 id = 3
 type = "normal"
+category = "physical"
 accuracy = 85
 pp = 10
+power = 15
 
 [comet_punch]
 id = 4
 type = "normal"
+category = "physical"
 accuracy = 85
 pp = 15
+power = 18
 
 [mega_punch]
 id = 5
 type = "normal"
+category = "physical"
 accuracy = 85
 pp = 20
+power = 80
 
 [pay_day]
 id = 6
 type = "normal"
+category = "physical"
 pp = 20
+power = 40
 
 [fire_punch]
 id = 7
 type = "fire"
+category = "physical"
 pp = 15
+power = 75
 
 [ice_punch]
 id = 8
 type = "ice"
+category = "physical"
 pp = 15
+power = 75
 
 [thunder_punch]
 id = 9
 type = "electric"
+category = "physical"
 pp = 15
+power = 75
 
 [scratch]
 id = 10
 type = "normal"
+category = "physical"
 pp = 35
+power = 40
 
 [vice_grip]
 id = 11
 type = "normal"
+category = "physical"
 pp = 30
+power = 55
 
 [guillotine]
 id = 12
 type = "normal"
+category = "physical"
 accuracy = 30
 pp = 5
+power = 1
 
 [razor_wind]
 id = 13
 type = "normal"
+category = "special"
 pp = 10
+power = 80
 
 [swords_dance]
 id = 14
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 30
 
 [cut]
 id = 15
 type = "normal"
+category = "physical"
 accuracy = 95
 pp = 30
+power = 50
 
 [gust]
 id = 16
 type = "flying"
+category = "special"
 pp = 35
+power = 40
 
 [wing_attack]
 id = 17
 type = "flying"
+category = "physical"
 pp = 35
+power = 60
 
 [whirlwind]
 id = 18
 type = "normal"
+category = "status"
 pp = 20
 
 [fly]
 id = 19
 type = "flying"
+category = "physical"
 accuracy = 95
 pp = 15
+power = 90
 
 [bind]
 id = 20
 type = "normal"
+category = "physical"
 accuracy = 75
 pp = 20
+power = 15
 
 [slam]
 id = 21
 type = "normal"
+category = "physical"
 accuracy = 75
 pp = 20
+power = 80
 
 [vine_whip]
 id = 22
 type = "grass"
+category = "physical"
 pp = 15
+power = 35
 
 [stomp]
 id = 23
 type = "normal"
+category = "physical"
 pp = 20
+power = 65
 
 [double_kick]
 id = 24
 type = "fighting"
+category = "physical"
 pp = 30
+power = 30
 
 [mega_kick]
 id = 25
 type = "normal"
+category = "physical"
 accuracy = 75
 pp = 5
+power = 120
 
 [jump_kick]
 id = 26
 type = "fighting"
+category = "physical"
 accuracy = 95
 pp = 25
+power = 85
 
 [rolling_kick]
 id = 27
 type = "fighting"
+category = "physical"
 accuracy = 85
 pp = 15
+power = 60
 
 [sand_attack]
 id = 28
 type = "ground"
+category = "status"
 pp = 15
 
 [headbutt]
 id = 29
 type = "normal"
+category = "physical"
 pp = 15
+power = 70
 
 [horn_attack]
 id = 30
 type = "normal"
+category = "physical"
 pp = 25
+power = 65
 
 [fury_attack]
 id = 31
 type = "normal"
+category = "physical"
 accuracy = 85
 pp = 20
+power = 15
 
 [horn_drill]
 id = 32
 type = "normal"
+category = "physical"
 accuracy = 30
 pp = 5
+power = 1
 
 [tackle]
 id = 33
 type = "normal"
+category = "physical"
 accuracy = 95
 pp = 35
+power = 35
 
 [body_slam]
 id = 34
 type = "normal"
+category = "physical"
 pp = 15
+power = 85
 
 [wrap]
 id = 35
 type = "normal"
+category = "physical"
 accuracy = 85
 pp = 20
+power = 15
 
 [take_down]
 id = 36
 type = "normal"
+category = "physical"
 accuracy = 85
 pp = 20
+power = 90
 
 [thrash]
 id = 37
 type = "normal"
+category = "physical"
 pp = 20
+power = 90
 
 [double_edge]
 id = 38
 type = "normal"
+category = "physical"
 pp = 15
+power = 120
 
 [tail_whip]
 id = 39
 type = "normal"
+category = "status"
 pp = 30
 
 [poison_sting]
 id = 40
 type = "poison"
+category = "physical"
 pp = 35
+power = 15
 
 [twineedle]
 id = 41
 type = "bug"
+category = "physical"
 pp = 20
+power = 25
 
 [pin_missile]
 id = 42
 type = "bug"
+category = "physical"
 accuracy = 85
 pp = 20
+power = 14
 
 [leer]
 id = 43
 type = "normal"
+category = "status"
 pp = 30
 
 [bite]
 id = 44
 type = "dark"
+category = "physical"
 pp = 25
+power = 60
 
 [growl]
 id = 45
 type = "normal"
+category = "status"
 pp = 40
 
 [roar]
 id = 46
 type = "normal"
+category = "status"
 pp = 20
 
 [sing]
 id = 47
 type = "normal"
+category = "status"
 accuracy = 55
 pp = 15
 
 [supersonic]
 id = 48
 type = "normal"
+category = "status"
 accuracy = 55
 pp = 20
 
 [sonic_boom]
 id = 49
 type = "normal"
+category = "special"
 accuracy = 90
 pp = 20
+power = 1
 
 [disable]
 id = 50
 type = "normal"
+category = "status"
 accuracy = 80
 pp = 20
 
 [acid]
 id = 51
 type = "poison"
+category = "special"
 pp = 30
+power = 40
 
 [ember]
 id = 52
 type = "fire"
+category = "special"
 pp = 25
+power = 40
 
 [flamethrower]
 id = 53
 type = "fire"
+category = "special"
 pp = 15
+power = 95
 
 [mist]
 id = 54
 type = "ice"
+category = "status"
 accuracy = 0
 pp = 30
 
 [water_gun]
 id = 55
 type = "water"
+category = "special"
 pp = 25
+power = 40
 
 [hydro_pump]
 id = 56
 type = "water"
+category = "special"
 accuracy = 80
 pp = 5
+power = 120
 
 [surf]
 id = 57
 type = "water"
+category = "special"
 pp = 15
+power = 95
 
 [ice_beam]
 id = 58
 type = "ice"
+category = "special"
 pp = 10
+power = 95
 
 [blizzard]
 id = 59
 type = "ice"
+category = "special"
 accuracy = 70
 pp = 5
+power = 120
 
 [psybeam]
 id = 60
 type = "psychic"
+category = "special"
 pp = 20
+power = 65
 
 [bubble_beam]
 id = 61
 type = "water"
+category = "special"
 pp = 20
+power = 65
 
 [aurora_beam]
 id = 62
 type = "ice"
+category = "special"
 pp = 20
+power = 65
 
 [hyper_beam]
 id = 63
 type = "normal"
+category = "special"
 accuracy = 90
 pp = 5
+power = 150
 
 [peck]
 id = 64
 type = "flying"
+category = "physical"
 pp = 35
+power = 35
 
 [drill_peck]
 id = 65
 type = "flying"
+category = "physical"
 pp = 20
+power = 80
 
 [submission]
 id = 66
 type = "fighting"
+category = "physical"
 accuracy = 80
 pp = 25
+power = 80
 
 [low_kick]
 id = 67
 type = "fighting"
+category = "physical"
 pp = 20
+power = 1
 
 [counter]
 id = 68
 type = "fighting"
+category = "physical"
 pp = 20
+power = 1
 
 [seismic_toss]
 id = 69
 type = "fighting"
+category = "physical"
 pp = 20
+power = 1
 
 [strength]
 id = 70
 type = "normal"
+category = "physical"
 pp = 15
+power = 80
 
 [absorb]
 id = 71
 type = "grass"
+category = "special"
 pp = 25
+power = 20
 
 [mega_drain]
 id = 72
 type = "grass"
+category = "special"
 pp = 15
+power = 40
 
 [leech_seed]
 id = 73
 type = "grass"
+category = "status"
 accuracy = 90
 pp = 10
 
 [growth]
 id = 74
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 40
 
 [razor_leaf]
 id = 75
 type = "grass"
+category = "physical"
 accuracy = 95
 pp = 25
+power = 55
 
 [solar_beam]
 id = 76
 type = "grass"
+category = "special"
 pp = 10
+power = 120
 
 [poison_powder]
 id = 77
 type = "poison"
+category = "status"
 accuracy = 75
 pp = 35
 
 [stun_spore]
 id = 78
 type = "grass"
+category = "status"
 accuracy = 75
 pp = 30
 
 [sleep_powder]
 id = 79
 type = "grass"
+category = "status"
 accuracy = 75
 pp = 15
 
 [petal_dance]
 id = 80
 type = "grass"
+category = "special"
 pp = 20
+power = 90
 
 [string_shot]
 id = 81
 type = "bug"
+category = "status"
 accuracy = 95
 pp = 40
 
 [dragon_rage]
 id = 82
 type = "dragon"
+category = "special"
 pp = 10
+power = 1
 
 [fire_spin]
 id = 83
 type = "fire"
+category = "special"
 accuracy = 70
 pp = 15
+power = 15
 
 [thunder_shock]
 id = 84
 type = "electric"
+category = "special"
 pp = 30
+power = 40
 
 [thunderbolt]
 id = 85
 type = "electric"
+category = "special"
 pp = 15
+power = 95
 
 [thunder_wave]
 id = 86
 type = "electric"
+category = "status"
 pp = 20
 
 [thunder]
 id = 87
 type = "electric"
+category = "special"
 accuracy = 70
 pp = 10
+power = 120
 
 [rock_throw]
 id = 88
 type = "rock"
+category = "physical"
 accuracy = 90
 pp = 15
+power = 50
 
 [earthquake]
 id = 89
 type = "ground"
+category = "physical"
 pp = 10
+power = 100
 
 [fissure]
 id = 90
 type = "ground"
+category = "physical"
 accuracy = 30
 pp = 5
+power = 1
 
 [dig]
 id = 91
 type = "ground"
+category = "physical"
 pp = 10
+power = 80
 
 [toxic]
 id = 92
 type = "poison"
+category = "status"
 accuracy = 85
 pp = 10
 
 [confusion]
 id = 93
 type = "psychic"
+category = "special"
 pp = 25
+power = 50
 
 [psychic]
 id = 94
 type = "psychic"
+category = "special"
 pp = 10
+power = 90
 
 [hypnosis]
 id = 95
 type = "psychic"
+category = "status"
 accuracy = 60
 pp = 20
 
 [meditate]
 id = 96
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 40
 
 [agility]
 id = 97
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 30
 
 [quick_attack]
 id = 98
 type = "normal"
+category = "physical"
 pp = 30
+power = 40
 
 [rage]
 id = 99
 type = "normal"
+category = "physical"
 pp = 20
+power = 20
 
 [teleport]
 id = 100
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 20
 
 [night_shade]
 id = 101
 type = "ghost"
+category = "special"
 pp = 15
+power = 1
 
 [mimic]
 id = 102
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [screech]
 id = 103
 type = "normal"
+category = "status"
 accuracy = 85
 pp = 40
 
 [double_team]
 id = 104
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 15
 
 [recover]
 id = 105
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [harden]
 id = 106
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 30
 
 [minimize]
 id = 107
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 
 [smoke_screen]
 id = 108
 type = "normal"
+category = "status"
 pp = 20
 
 [confuse_ray]
 id = 109
 type = "ghost"
+category = "status"
 pp = 10
 
 [withdraw]
 id = 110
 type = "water"
+category = "status"
 accuracy = 0
 pp = 40
 
 [defense_curl]
 id = 111
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 40
 
 [barrier]
 id = 112
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 30
 
 [light_screen]
 id = 113
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 30
 
 [haze]
 id = 114
 type = "ice"
+category = "status"
 accuracy = 0
 pp = 30
 
 [reflect]
 id = 115
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 20
 
 [focus_energy]
 id = 116
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 30
 
 [bide]
 id = 117
 type = "normal"
+category = "physical"
 accuracy = 0
 pp = 10
+power = 1
 
 [metronome]
 id = 118
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [mirror_move]
 id = 119
 type = "flying"
+category = "status"
 accuracy = 0
 pp = 20
 
 [selfdestruct]
 id = 120
 type = "normal"
+category = "physical"
 pp = 5
+power = 200
 
 [egg_bomb]
 id = 121
 type = "normal"
+category = "physical"
 accuracy = 75
 pp = 10
+power = 100
 
 [lick]
 id = 122
 type = "ghost"
+category = "physical"
 pp = 30
+power = 20
 
 [smog]
 id = 123
 type = "poison"
+category = "special"
 accuracy = 70
 pp = 20
+power = 20
 
 [sludge]
 id = 124
 type = "poison"
+category = "special"
 pp = 20
+power = 65
 
 [bone_club]
 id = 125
 type = "ground"
+category = "physical"
 accuracy = 85
 pp = 20
+power = 65
 
 [fire_blast]
 id = 126
 type = "fire"
+category = "special"
 accuracy = 85
 pp = 5
+power = 120
 
 [waterfall]
 id = 127
 type = "water"
+category = "physical"
 pp = 15
+power = 80
 
 [clamp]
 id = 128
 type = "water"
+category = "physical"
 accuracy = 75
 pp = 10
+power = 35
 
 [swift]
 id = 129
 type = "normal"
+category = "special"
 accuracy = 0
 pp = 20
+power = 60
 
 [skull_bash]
 id = 130
 type = "normal"
+category = "physical"
 pp = 15
+power = 100
 
 [spike_cannon]
 id = 131
 type = "normal"
+category = "physical"
 pp = 15
+power = 20
 
 [constrict]
 id = 132
 type = "normal"
+category = "physical"
 pp = 35
+power = 10
 
 [amnesia]
 id = 133
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 20
 
 [kinesis]
 id = 134
 type = "psychic"
+category = "status"
 accuracy = 80
 pp = 15
 
 [softboiled]
 id = 135
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [hi_jump_kick]
 id = 136
 type = "fighting"
+category = "physical"
 accuracy = 90
 pp = 20
+power = 100
 
 [glare]
 id = 137
 type = "normal"
+category = "status"
 accuracy = 75
 pp = 30
 
 [dream_eater]
 id = 138
 type = "psychic"
+category = "special"
 pp = 15
+power = 100
 
 [poison_gas]
 id = 139
 type = "poison"
+category = "status"
 accuracy = 55
 pp = 40
 
 [barrage]
 id = 140
 type = "normal"
+category = "physical"
 accuracy = 85
 pp = 20
+power = 15
 
 [leech_life]
 id = 141
 type = "bug"
+category = "physical"
 pp = 15
+power = 20
 
 [lovely_kiss]
 id = 142
 type = "normal"
+category = "status"
 accuracy = 75
 pp = 10
 
 [sky_attack]
 id = 143
 type = "flying"
+category = "physical"
 accuracy = 90
 pp = 5
+power = 140
 
 [transform]
 id = 144
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [bubble]
 id = 145
 type = "water"
+category = "special"
 pp = 30
+power = 20
 
 [dizzy_punch]
 id = 146
 type = "normal"
+category = "physical"
 pp = 10
+power = 70
 
 [spore]
 id = 147
 type = "grass"
+category = "status"
 pp = 15
 
 [flash]
 id = 148
 type = "normal"
+category = "status"
 pp = 20
 
 [psywave]
 id = 149
 type = "psychic"
+category = "special"
 accuracy = 80
 pp = 15
+power = 1
 
 [splash]
 id = 150
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 40
 
 [acid_armor]
 id = 151
 type = "poison"
+category = "status"
 accuracy = 0
 pp = 40
 
 [crabhammer]
 id = 152
 type = "water"
+category = "physical"
 accuracy = 85
 pp = 10
+power = 90
 
 [explosion]
 id = 153
 type = "normal"
+category = "physical"
 pp = 5
+power = 250
 
 [fury_swipes]
 id = 154
 type = "normal"
+category = "physical"
 accuracy = 80
 pp = 15
+power = 18
 
 [bonemerang]
 id = 155
 type = "ground"
+category = "physical"
 accuracy = 90
 pp = 10
+power = 50
 
 [rest]
 id = 156
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [rock_slide]
 id = 157
 type = "rock"
+category = "physical"
 accuracy = 90
 pp = 10
+power = 75
 
 [hyper_fang]
 id = 158
 type = "normal"
+category = "physical"
 accuracy = 90
 pp = 15
+power = 80
 
 [sharpen]
 id = 159
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 30
 
 [conversion]
 id = 160
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 30
 
 [tri_attack]
 id = 161
 type = "normal"
+category = "special"
 pp = 10
+power = 80
 
 [super_fang]
 id = 162
 type = "normal"
+category = "physical"
 accuracy = 90
 pp = 10
+power = 1
 
 [slash]
 id = 163
 type = "normal"
+category = "physical"
 pp = 20
+power = 70
 
 [substitute]
 id = 164
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [struggle]
 id = 165
 type = "normal"
+category = "physical"
 accuracy = 0
 pp = 1
+power = 50
 
 [sketch]
 id = 166
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 1
 
 [triple_kick]
 id = 167
 type = "fighting"
+category = "physical"
 accuracy = 90
 pp = 10
+power = 10
 
 [thief]
 id = 168
 type = "dark"
+category = "physical"
 pp = 10
+power = 40
 
 [spider_web]
 id = 169
 type = "bug"
+category = "status"
 accuracy = 0
 pp = 10
 
 [mind_reader]
 id = 170
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 5
 
 [nightmare]
 id = 171
 type = "ghost"
+category = "status"
 pp = 15
 
 [flame_wheel]
 id = 172
 type = "fire"
+category = "physical"
 pp = 25
+power = 60
 
 [snore]
 id = 173
 type = "normal"
+category = "special"
 pp = 15
+power = 40
 
 [curse]
 id = 174
 type = "mystery"
+category = "status"
 accuracy = 0
 pp = 10
 
 [flail]
 id = 175
 type = "normal"
+category = "physical"
 pp = 15
+power = 1
 
 [conversion_2]
 id = 176
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 30
 
 [aeroblast]
 id = 177
 type = "flying"
+category = "special"
 accuracy = 95
 pp = 5
+power = 100
 
 [cotton_spore]
 id = 178
 type = "grass"
+category = "status"
 accuracy = 85
 pp = 40
 
 [reversal]
 id = 179
 type = "fighting"
+category = "physical"
 pp = 15
+power = 1
 
 [spite]
 id = 180
 type = "ghost"
+category = "status"
 pp = 10
 
 [powder_snow]
 id = 181
 type = "ice"
+category = "special"
 pp = 25
+power = 40
 
 [protect]
 id = 182
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [mach_punch]
 id = 183
 type = "fighting"
+category = "physical"
 pp = 30
+power = 40
 
 [scary_face]
 id = 184
 type = "normal"
+category = "status"
 accuracy = 90
 pp = 10
 
 [faint_attack]
 id = 185
 type = "dark"
+category = "physical"
 accuracy = 0
 pp = 20
+power = 60
 
 [sweet_kiss]
 id = 186
 type = "normal"
+category = "status"
 accuracy = 75
 pp = 10
 
 [belly_drum]
 id = 187
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [sludge_bomb]
 id = 188
 type = "poison"
+category = "special"
 pp = 10
+power = 90
 
 [mud_slap]
 id = 189
 type = "ground"
+category = "special"
 pp = 10
+power = 20
 
 [octazooka]
 id = 190
 type = "water"
+category = "special"
 accuracy = 85
 pp = 10
+power = 65
 
 [spikes]
 id = 191
 type = "ground"
+category = "status"
 accuracy = 0
 pp = 20
 
 [zap_cannon]
 id = 192
 type = "electric"
+category = "special"
 accuracy = 50
 pp = 5
+power = 120
 
 [foresight]
 id = 193
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 40
 
 [destiny_bond]
 id = 194
 type = "ghost"
+category = "status"
 accuracy = 0
 pp = 5
 
 [perish_song]
 id = 195
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 5
 
 [icy_wind]
 id = 196
 type = "ice"
+category = "special"
 accuracy = 95
 pp = 15
+power = 55
 
 [detect]
 id = 197
 type = "fighting"
+category = "status"
 accuracy = 0
 pp = 5
 
 [bone_rush]
 id = 198
 type = "ground"
+category = "physical"
 accuracy = 80
 pp = 10
+power = 25
 
 [lock_on]
 id = 199
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 5
 
 [outrage]
 id = 200
 type = "dragon"
+category = "physical"
 pp = 15
+power = 120
 
 [sandstorm]
 id = 201
 type = "rock"
+category = "status"
 accuracy = 0
 pp = 10
 
 [giga_drain]
 id = 202
 type = "grass"
+category = "special"
 pp = 10
+power = 60
 
 [endure]
 id = 203
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [charm]
 id = 204
 type = "normal"
+category = "status"
 pp = 20
 
 [rollout]
 id = 205
 type = "rock"
+category = "physical"
 accuracy = 90
 pp = 20
+power = 30
 
 [false_swipe]
 id = 206
 type = "normal"
+category = "physical"
 pp = 40
+power = 40
 
 [swagger]
 id = 207
 type = "normal"
+category = "status"
 accuracy = 90
 pp = 15
 
 [milk_drink]
 id = 208
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [spark]
 id = 209
 type = "electric"
+category = "physical"
 pp = 20
+power = 65
 
 [fury_cutter]
 id = 210
 type = "bug"
+category = "physical"
 accuracy = 95
 pp = 20
+power = 10
 
 [steel_wing]
 id = 211
 type = "steel"
+category = "physical"
 accuracy = 90
 pp = 25
+power = 70
 
 [mean_look]
 id = 212
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 5
 
 [attract]
 id = 213
 type = "normal"
+category = "status"
 pp = 15
 
 [sleep_talk]
 id = 214
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [heal_bell]
 id = 215
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 5
 
 [return]
 id = 216
 type = "normal"
+category = "physical"
 pp = 20
+power = 1
 
 [present]
 id = 217
 type = "normal"
+category = "physical"
 accuracy = 90
 pp = 15
+power = 1
 
 [frustration]
 id = 218
 type = "normal"
+category = "physical"
 pp = 20
+power = 1
 
 [safeguard]
 id = 219
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 25
 
 [pain_split]
 id = 220
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 
 [sacred_fire]
 id = 221
 type = "fire"
+category = "physical"
 accuracy = 95
 pp = 5
+power = 100
 
 [magnitude]
 id = 222
 type = "ground"
+category = "physical"
 pp = 30
+power = 1
 
 [dynamic_punch]
 id = 223
 type = "fighting"
+category = "physical"
 accuracy = 50
 pp = 5
+power = 100
 
 [megahorn]
 id = 224
 type = "bug"
+category = "physical"
 accuracy = 85
 pp = 10
+power = 120
 
 [dragon_breath]
 id = 225
 type = "dragon"
+category = "special"
 pp = 20
+power = 60
 
 [baton_pass]
 id = 226
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 40
 
 [encore]
 id = 227
 type = "normal"
+category = "status"
 pp = 5
 
 [pursuit]
 id = 228
 type = "dark"
+category = "physical"
 pp = 20
+power = 40
 
 [rapid_spin]
 id = 229
 type = "normal"
+category = "physical"
 pp = 40
+power = 20
 
 [sweet_scent]
 id = 230
 type = "normal"
+category = "status"
 pp = 20
 
 [iron_tail]
 id = 231
 type = "steel"
+category = "physical"
 accuracy = 75
 pp = 15
+power = 100
 
 [metal_claw]
 id = 232
 type = "steel"
+category = "physical"
 accuracy = 95
 pp = 35
+power = 50
 
 [vital_throw]
 id = 233
 type = "fighting"
+category = "physical"
 accuracy = 0
 pp = 10
+power = 70
 
 [morning_sun]
 id = 234
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 5
 
 [synthesis]
 id = 235
 type = "grass"
+category = "status"
 accuracy = 0
 pp = 5
 
 [moonlight]
 id = 236
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 5
 
 [hidden_power]
 id = 237
 type = "normal"
+category = "special"
 pp = 15
+power = 1
 
 [cross_chop]
 id = 238
 type = "fighting"
+category = "physical"
 accuracy = 80
 pp = 5
+power = 100
 
 [twister]
 id = 239
 type = "dragon"
+category = "special"
 pp = 20
+power = 40
 
 [rain_dance]
 id = 240
 type = "water"
+category = "status"
 accuracy = 0
 pp = 5
 
 [sunny_day]
 id = 241
 type = "fire"
+category = "status"
 accuracy = 0
 pp = 5
 
 [crunch]
 id = 242
 type = "dark"
+category = "physical"
 pp = 15
+power = 80
 
 [mirror_coat]
 id = 243
 type = "psychic"
+category = "special"
 pp = 20
+power = 1
 
 [psych_up]
 id = 244
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [extreme_speed]
 id = 245
 type = "normal"
+category = "physical"
 pp = 5
+power = 80
 
 [ancient_power]
 id = 246
 type = "rock"
+category = "special"
 pp = 5
+power = 60
 
 [shadow_ball]
 id = 247
 type = "ghost"
+category = "special"
 pp = 15
+power = 80
 
 [future_sight]
 id = 248
 type = "psychic"
+category = "special"
 accuracy = 90
 pp = 15
+power = 80
 
 [rock_smash]
 id = 249
 type = "fighting"
+category = "physical"
 pp = 15
+power = 40
 
 [whirlpool]
 id = 250
 type = "water"
+category = "special"
 accuracy = 70
 pp = 15
+power = 15
 
 [beat_up]
 id = 251
 type = "dark"
+category = "physical"
 pp = 10
+power = 10
 
 [fake_out]
 id = 252
 type = "normal"
+category = "physical"
 pp = 10
+power = 40
 
 [uproar]
 id = 253
 type = "normal"
+category = "special"
 pp = 10
+power = 50
 
 [stockpile]
 id = 254
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 
 [spit_up]
 id = 255
 type = "normal"
+category = "special"
 pp = 10
+power = 1
 
 [swallow]
 id = 256
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [heat_wave]
 id = 257
 type = "fire"
+category = "special"
 accuracy = 90
 pp = 10
+power = 100
 
 [hail]
 id = 258
 type = "ice"
+category = "status"
 accuracy = 0
 pp = 10
 
 [torment]
 id = 259
 type = "dark"
+category = "status"
 pp = 15
 
 [flatter]
 id = 260
 type = "dark"
+category = "status"
 pp = 15
 
 [will_o_wisp]
 id = 261
 type = "fire"
+category = "status"
 accuracy = 75
 pp = 15
 
 [memento]
 id = 262
 type = "dark"
+category = "status"
 pp = 10
 
 [facade]
 id = 263
 type = "normal"
+category = "physical"
 pp = 20
+power = 70
 
 [focus_punch]
 id = 264
 type = "fighting"
+category = "physical"
 pp = 20
+power = 150
 
 [smelling_salt]
 id = 265
 type = "normal"
+category = "physical"
 pp = 10
+power = 60
 
 [follow_me]
 id = 266
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 
 [nature_power]
 id = 267
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 
 [charge]
 id = 268
 type = "electric"
+category = "status"
 accuracy = 0
 pp = 20
 
 [taunt]
 id = 269
 type = "dark"
+category = "status"
 pp = 20
 
 [helping_hand]
 id = 270
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 priority = 1
@@ -1507,543 +1942,698 @@ priority = 1
 [trick]
 id = 271
 type = "psychic"
+category = "status"
 pp = 10
 
 [role_play]
 id = 272
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [wish]
 id = 273
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [assist]
 id = 274
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 
 [ingrain]
 id = 275
 type = "grass"
+category = "status"
 accuracy = 0
 pp = 20
 
 [superpower]
 id = 276
 type = "fighting"
+category = "physical"
 pp = 5
+power = 120
 
 [magic_coat]
 id = 277
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 15
 
 [recycle]
 id = 278
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [revenge]
 id = 279
 type = "fighting"
+category = "physical"
 pp = 10
+power = 60
 
 [brick_break]
 id = 280
 type = "fighting"
+category = "physical"
 pp = 15
+power = 75
 
 [yawn]
 id = 281
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [knock_off]
 id = 282
 type = "dark"
+category = "physical"
 pp = 20
+power = 20
 
 [endeavor]
 id = 283
 type = "normal"
+category = "physical"
 pp = 5
+power = 1
 
 [eruption]
 id = 284
 type = "fire"
+category = "special"
 pp = 5
+power = 150
 
 [skill_swap]
 id = 285
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [imprison]
 id = 286
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [refresh]
 id = 287
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 
 [grudge]
 id = 288
 type = "ghost"
+category = "status"
 accuracy = 0
 pp = 5
 
 [snatch]
 id = 289
 type = "dark"
+category = "status"
 accuracy = 0
 pp = 10
 
 [secret_power]
 id = 290
 type = "normal"
+category = "physical"
 pp = 20
+power = 70
 
 [dive]
 id = 291
 type = "water"
+category = "physical"
 pp = 10
+power = 80
 
 [arm_thrust]
 id = 292
 type = "fighting"
+category = "physical"
 pp = 20
+power = 15
 
 [camouflage]
 id = 293
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 
 [tail_glow]
 id = 294
 type = "bug"
+category = "status"
 accuracy = 0
 pp = 20
 
 [luster_purge]
 id = 295
 type = "psychic"
+category = "special"
 pp = 5
+power = 70
 
 [mist_ball]
 id = 296
 type = "psychic"
+category = "special"
 pp = 5
+power = 70
 
 [feather_dance]
 id = 297
 type = "flying"
+category = "status"
 pp = 15
 
 [teeter_dance]
 id = 298
 type = "normal"
+category = "status"
 pp = 20
 
 [blaze_kick]
 id = 299
 type = "fire"
+category = "physical"
 accuracy = 90
 pp = 10
+power = 85
 
 [mud_sport]
 id = 300
 type = "ground"
+category = "status"
 accuracy = 0
 pp = 15
 
 [ice_ball]
 id = 301
 type = "ice"
+category = "physical"
 accuracy = 90
 pp = 20
+power = 30
 
 [needle_arm]
 id = 302
 type = "grass"
+category = "physical"
 pp = 15
+power = 60
 
 [slack_off]
 id = 303
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 10
 
 [hyper_voice]
 id = 304
 type = "normal"
+category = "special"
 pp = 10
+power = 90
 
 [poison_fang]
 id = 305
 type = "poison"
+category = "physical"
 pp = 15
+power = 50
 
 [crush_claw]
 id = 306
 type = "normal"
+category = "physical"
 accuracy = 95
 pp = 10
+power = 75
 
 [blast_burn]
 id = 307
 type = "fire"
+category = "special"
 accuracy = 90
 pp = 5
+power = 150
 
 [hydro_cannon]
 id = 308
 type = "water"
+category = "special"
 accuracy = 90
 pp = 5
+power = 150
 
 [meteor_mash]
 id = 309
 type = "steel"
+category = "physical"
 accuracy = 85
 pp = 10
+power = 100
 
 [astonish]
 id = 310
 type = "ghost"
+category = "physical"
 pp = 15
+power = 30
 
 [weather_ball]
 id = 311
 type = "normal"
+category = "special"
 pp = 10
+power = 50
 
 [aromatherapy]
 id = 312
 type = "grass"
+category = "status"
 accuracy = 0
 pp = 5
 
 [fake_tears]
 id = 313
 type = "dark"
+category = "status"
 pp = 20
 
 [air_cutter]
 id = 314
 type = "flying"
+category = "special"
 accuracy = 95
 pp = 25
+power = 55
 
 [overheat]
 id = 315
 type = "fire"
+category = "special"
 accuracy = 90
 pp = 5
+power = 140
 
 [odor_sleuth]
 id = 316
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 40
 
 [rock_tomb]
 id = 317
 type = "rock"
+category = "physical"
 accuracy = 80
 pp = 10
+power = 50
 
 [silver_wind]
 id = 318
 type = "bug"
+category = "special"
 pp = 5
+power = 60
 
 [metal_sound]
 id = 319
 type = "steel"
+category = "status"
 accuracy = 85
 pp = 40
 
 [grass_whistle]
 id = 320
 type = "grass"
+category = "status"
 accuracy = 55
 pp = 15
 
 [tickle]
 id = 321
 type = "normal"
+category = "status"
 pp = 20
 
 [cosmic_power]
 id = 322
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 20
 
 [water_spout]
 id = 323
 type = "water"
+category = "special"
 pp = 5
+power = 150
 
 [signal_beam]
 id = 324
 type = "bug"
+category = "special"
 pp = 15
+power = 75
 
 [shadow_punch]
 id = 325
 type = "ghost"
+category = "physical"
 accuracy = 0
 pp = 20
+power = 60
 
 [extrasensory]
 id = 326
 type = "psychic"
+category = "special"
 pp = 30
+power = 80
 
 [sky_uppercut]
 id = 327
 type = "fighting"
+category = "physical"
 accuracy = 90
 pp = 15
+power = 85
 
 [sand_tomb]
 id = 328
 type = "ground"
+category = "physical"
 accuracy = 70
 pp = 15
+power = 15
 
 [sheer_cold]
 id = 329
 type = "ice"
+category = "special"
 accuracy = 30
 pp = 5
+power = 1
 
 [muddy_water]
 id = 330
 type = "water"
+category = "special"
 accuracy = 85
 pp = 10
+power = 95
 
 [bullet_seed]
 id = 331
 type = "grass"
+category = "physical"
 pp = 30
+power = 10
 
 [aerial_ace]
 id = 332
 type = "flying"
+category = "physical"
 accuracy = 0
 pp = 20
+power = 60
 
 [icicle_spear]
 id = 333
 type = "ice"
+category = "physical"
 pp = 30
+power = 10
 
 [iron_defense]
 id = 334
 type = "steel"
+category = "status"
 accuracy = 0
 pp = 15
 
 [block]
 id = 335
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 5
 
 [howl]
 id = 336
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 40
 
 [dragon_claw]
 id = 337
 type = "dragon"
+category = "physical"
 pp = 15
+power = 80
 
 [frenzy_plant]
 id = 338
 type = "grass"
+category = "special"
 accuracy = 90
 pp = 5
+power = 150
 
 [bulk_up]
 id = 339
 type = "fighting"
+category = "status"
 accuracy = 0
 pp = 20
 
 [bounce]
 id = 340
 type = "flying"
+category = "physical"
 accuracy = 85
 pp = 5
+power = 85
 
 [mud_shot]
 id = 341
 type = "ground"
+category = "special"
 accuracy = 95
 pp = 15
+power = 55
 
 [poison_tail]
 id = 342
 type = "poison"
+category = "physical"
 pp = 25
+power = 50
 
 [covet]
 id = 343
 type = "normal"
+category = "physical"
 pp = 40
+power = 40
 
 [volt_tackle]
 id = 344
 type = "electric"
+category = "physical"
 pp = 15
+power = 120
 
 [magical_leaf]
 id = 345
 type = "grass"
+category = "special"
 accuracy = 0
 pp = 20
+power = 60
 
 [water_sport]
 id = 346
 type = "water"
+category = "status"
 accuracy = 0
 pp = 15
 
 [calm_mind]
 id = 347
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 20
 
 [leaf_blade]
 id = 348
 type = "grass"
+category = "physical"
 pp = 15
+power = 90
 
 [dragon_dance]
 id = 349
 type = "dragon"
+category = "status"
 accuracy = 0
 pp = 20
 
 [rock_blast]
 id = 350
 type = "rock"
+category = "physical"
 accuracy = 80
 pp = 10
+power = 25
 
 [shock_wave]
 id = 351
 type = "electric"
+category = "special"
 accuracy = 0
 pp = 20
+power = 60
 
 [water_pulse]
 id = 352
 type = "water"
+category = "special"
 pp = 20
+power = 60
 
 [doom_desire]
 id = 353
 type = "steel"
+category = "special"
 accuracy = 85
 pp = 5
+power = 120
 
 [psycho_boost]
 id = 354
 type = "psychic"
+category = "special"
 accuracy = 90
 pp = 5
+power = 140
 
 [roost]
 id = 355
 type = "flying"
+category = "status"
 accuracy = 0
 pp = 10
 
 [gravity]
 id = 356
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 5
 
 [miracle_eye]
 id = 357
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 40
 
 [wake_up_slap]
 id = 358
 type = "fighting"
+category = "physical"
 pp = 10
+power = 60
 
 [hammer_arm]
 id = 359
 type = "fighting"
+category = "physical"
 accuracy = 90
 pp = 10
+power = 100
 
 [gyro_ball]
 id = 360
 type = "steel"
+category = "physical"
 pp = 5
+power = 1
 
 [healing_wish]
 id = 361
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [brine]
 id = 362
 type = "water"
+category = "special"
 pp = 10
+power = 65
 
 [natural_gift]
 id = 363
 type = "normal"
+category = "physical"
 pp = 15
+power = 1
 
 [feint]
 id = 364
 type = "normal"
+category = "physical"
 pp = 10
+power = 50
 
 [pluck]
 id = 365
 type = "flying"
+category = "physical"
 pp = 20
+power = 60
 
 [tailwind]
 id = 366
 type = "flying"
+category = "status"
 accuracy = 0
 pp = 30
 
 [acupressure]
 id = 367
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 30
 priority = 2
@@ -2051,80 +2641,103 @@ priority = 2
 [metal_burst]
 id = 368
 type = "steel"
+category = "physical"
 pp = 10
+power = 1
 
 [u_turn]
 id = 369
 type = "bug"
+category = "physical"
 pp = 20
+power = 70
 
 [close_combat]
 id = 370
 type = "fighting"
+category = "physical"
 pp = 5
+power = 120
 
 [payback]
 id = 371
 type = "dark"
+category = "physical"
 pp = 10
+power = 50
 
 [assurance]
 id = 372
 type = "dark"
+category = "physical"
 pp = 10
+power = 50
 
 [embargo]
 id = 373
 type = "dark"
+category = "status"
 pp = 15
 
 [fling]
 id = 374
 type = "dark"
+category = "physical"
 pp = 10
+power = 1
 
 [psycho_shift]
 id = 375
 type = "psychic"
+category = "status"
 accuracy = 90
 pp = 10
 
 [trump_card]
 id = 376
 type = "normal"
+category = "special"
 accuracy = 0
 pp = 5
+power = 1
 
 [heal_block]
 id = 377
 type = "psychic"
+category = "status"
 pp = 15
 
 [wring_out]
 id = 378
 type = "normal"
+category = "special"
 pp = 5
+power = 1
 
 [power_trick]
 id = 379
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [gastro_acid]
 id = 380
 type = "poison"
+category = "status"
 pp = 10
 
 [lucky_chant]
 id = 381
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 30
 
 [me_first]
 id = 382
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 priority = 4
@@ -2132,467 +2745,618 @@ priority = 4
 [copycat]
 id = 383
 type = "normal"
+category = "status"
 accuracy = 0
 pp = 20
 
 [power_swap]
 id = 384
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [guard_swap]
 id = 385
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [punishment]
 id = 386
 type = "dark"
+category = "physical"
 pp = 5
+power = 1
 
 [last_resort]
 id = 387
 type = "normal"
+category = "physical"
 pp = 5
+power = 130
 
 [worry_seed]
 id = 388
 type = "grass"
+category = "status"
 pp = 10
 
 [sucker_punch]
 id = 389
 type = "dark"
+category = "physical"
 pp = 5
+power = 80
 
 [toxic_spikes]
 id = 390
 type = "poison"
+category = "status"
 accuracy = 0
 pp = 20
 
 [heart_swap]
 id = 391
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [aqua_ring]
 id = 392
 type = "water"
+category = "status"
 accuracy = 0
 pp = 20
 
 [magnet_rise]
 id = 393
 type = "electric"
+category = "status"
 accuracy = 0
 pp = 10
 
 [flare_blitz]
 id = 394
 type = "fire"
+category = "physical"
 pp = 15
+power = 120
 
 [force_palm]
 id = 395
 type = "fighting"
+category = "physical"
 pp = 10
+power = 60
 
 [aura_sphere]
 id = 396
 type = "fighting"
+category = "special"
 accuracy = 0
 pp = 20
+power = 90
 
 [rock_polish]
 id = 397
 type = "rock"
+category = "status"
 accuracy = 0
 pp = 20
 
 [poison_jab]
 id = 398
 type = "poison"
+category = "physical"
 pp = 20
+power = 80
 
 [dark_pulse]
 id = 399
 type = "dark"
+category = "special"
 pp = 15
+power = 80
 
 [night_slash]
 id = 400
 type = "dark"
+category = "physical"
 pp = 15
+power = 70
 
 [aqua_tail]
 id = 401
 type = "water"
+category = "physical"
 accuracy = 90
 pp = 10
+power = 90
 
 [seed_bomb]
 id = 402
 type = "grass"
+category = "physical"
 pp = 15
+power = 80
 
 [air_slash]
 id = 403
 type = "flying"
+category = "special"
 accuracy = 95
 pp = 20
+power = 75
 
 [x_scissor]
 id = 404
 type = "bug"
+category = "physical"
 pp = 15
+power = 80
 
 [bug_buzz]
 id = 405
 type = "bug"
+category = "special"
 pp = 10
+power = 90
 
 [dragon_pulse]
 id = 406
 type = "dragon"
+category = "special"
 pp = 10
+power = 90
 
 [dragon_rush]
 id = 407
 type = "dragon"
+category = "physical"
 accuracy = 75
 pp = 10
+power = 100
 
 [power_gem]
 id = 408
 type = "rock"
+category = "special"
 pp = 20
+power = 70
 
 [drain_punch]
 id = 409
 type = "fighting"
+category = "physical"
 pp = 5
+power = 60
 
 [vacuum_wave]
 id = 410
 type = "fighting"
+category = "special"
 pp = 30
+power = 40
 
 [focus_blast]
 id = 411
 type = "fighting"
+category = "special"
 accuracy = 70
 pp = 5
+power = 120
 
 [energy_ball]
 id = 412
 type = "grass"
+category = "special"
 pp = 10
+power = 80
 
 [brave_bird]
 id = 413
 type = "flying"
+category = "physical"
 pp = 15
+power = 120
 
 [earth_power]
 id = 414
 type = "ground"
+category = "special"
 pp = 10
+power = 90
 
 [switcheroo]
 id = 415
 type = "dark"
+category = "status"
 pp = 10
 
 [giga_impact]
 id = 416
 type = "normal"
+category = "physical"
 accuracy = 90
 pp = 5
+power = 150
 
 [nasty_plot]
 id = 417
 type = "dark"
+category = "status"
 accuracy = 0
 pp = 20
 
 [bullet_punch]
 id = 418
 type = "steel"
+category = "physical"
 pp = 30
+power = 40
 
 [avalanche]
 id = 419
 type = "ice"
+category = "physical"
 pp = 10
+power = 60
 
 [ice_shard]
 id = 420
 type = "ice"
+category = "physical"
 pp = 30
+power = 40
 
 [shadow_claw]
 id = 421
 type = "ghost"
+category = "physical"
 pp = 15
+power = 70
 
 [thunder_fang]
 id = 422
 type = "electric"
+category = "physical"
 accuracy = 95
 pp = 15
+power = 65
 
 [ice_fang]
 id = 423
 type = "ice"
+category = "physical"
 accuracy = 95
 pp = 15
+power = 65
 
 [fire_fang]
 id = 424
 type = "fire"
+category = "physical"
 accuracy = 95
 pp = 15
+power = 65
 
 [shadow_sneak]
 id = 425
 type = "ghost"
+category = "physical"
 pp = 30
+power = 40
 
 [mud_bomb]
 id = 426
 type = "ground"
+category = "special"
 accuracy = 85
 pp = 10
+power = 65
 
 [psycho_cut]
 id = 427
 type = "psychic"
+category = "physical"
 pp = 20
+power = 70
 
 [zen_headbutt]
 id = 428
 type = "psychic"
+category = "physical"
 accuracy = 90
 pp = 15
+power = 80
 
 [mirror_shot]
 id = 429
 type = "steel"
+category = "special"
 accuracy = 85
 pp = 10
+power = 65
 
 [flash_cannon]
 id = 430
 type = "steel"
+category = "special"
 pp = 10
+power = 80
 
 [rock_climb]
 id = 431
 type = "normal"
+category = "physical"
 accuracy = 85
 pp = 20
+power = 90
 
 [defog]
 id = 432
 type = "flying"
+category = "status"
 accuracy = 0
 pp = 15
 
 [trick_room]
 id = 433
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 5
 
 [draco_meteor]
 id = 434
 type = "dragon"
+category = "special"
 accuracy = 90
 pp = 5
+power = 140
 
 [discharge]
 id = 435
 type = "electric"
+category = "special"
 pp = 15
+power = 80
 
 [lava_plume]
 id = 436
 type = "fire"
+category = "special"
 pp = 15
+power = 80
 
 [leaf_storm]
 id = 437
 type = "grass"
+category = "special"
 accuracy = 90
 pp = 5
+power = 140
 
 [power_whip]
 id = 438
 type = "grass"
+category = "physical"
 accuracy = 85
 pp = 10
+power = 120
 
 [rock_wrecker]
 id = 439
 type = "rock"
+category = "physical"
 accuracy = 90
 pp = 5
+power = 150
 
 [cross_poison]
 id = 440
 type = "poison"
+category = "physical"
 pp = 20
+power = 70
 
 [gunk_shot]
 id = 441
 type = "poison"
+category = "physical"
 accuracy = 70
 pp = 5
+power = 120
 
 [iron_head]
 id = 442
 type = "steel"
+category = "physical"
 pp = 15
+power = 80
 
 [magnet_bomb]
 id = 443
 type = "steel"
+category = "physical"
 accuracy = 0
 pp = 20
+power = 60
 
 [stone_edge]
 id = 444
 type = "rock"
+category = "physical"
 accuracy = 80
 pp = 5
+power = 100
 
 [captivate]
 id = 445
 type = "normal"
+category = "status"
 pp = 20
 
 [stealth_rock]
 id = 446
 type = "rock"
+category = "status"
 accuracy = 0
 pp = 20
 
 [grass_knot]
 id = 447
 type = "grass"
+category = "special"
 pp = 20
+power = 1
 
 [chatter]
 id = 448
 type = "flying"
+category = "special"
 pp = 20
+power = 60
 
 [judgment]
 id = 449
 type = "normal"
+category = "special"
 pp = 10
+power = 100
 
 [bug_bite]
 id = 450
 type = "bug"
+category = "physical"
 pp = 20
+power = 60
 
 [charge_beam]
 id = 451
 type = "electric"
+category = "special"
 accuracy = 90
 pp = 10
+power = 50
 
 [wood_hammer]
 id = 452
 type = "grass"
+category = "physical"
 pp = 15
+power = 120
 
 [aqua_jet]
 id = 453
 type = "water"
+category = "physical"
 pp = 20
+power = 40
 
 [attack_order]
 id = 454
 type = "bug"
+category = "physical"
 pp = 15
+power = 90
 
 [defend_order]
 id = 455
 type = "bug"
+category = "status"
 accuracy = 0
 pp = 10
 
 [heal_order]
 id = 456
 type = "bug"
+category = "status"
 accuracy = 0
 pp = 10
 
 [head_smash]
 id = 457
 type = "rock"
+category = "physical"
 accuracy = 80
 pp = 5
+power = 150
 
 [double_hit]
 id = 458
 type = "normal"
+category = "physical"
 accuracy = 90
 pp = 10
+power = 35
 
 [roar_of_time]
 id = 459
 type = "dragon"
+category = "special"
 accuracy = 90
 pp = 5
+power = 150
 
 [spacial_rend]
 id = 460
 type = "dragon"
+category = "special"
 accuracy = 95
 pp = 5
+power = 100
 
 [lunar_dance]
 id = 461
 type = "psychic"
+category = "status"
 accuracy = 0
 pp = 10
 
 [crush_grip]
 id = 462
 type = "normal"
+category = "physical"
 pp = 5
+power = 1
 
 [magma_storm]
 id = 463
 type = "fire"
+category = "special"
 accuracy = 70
 pp = 5
+power = 120
 
 [dark_void]
 id = 464
 type = "dark"
+category = "status"
 accuracy = 80
 pp = 10
 
 [seed_flare]
 id = 465
 type = "grass"
+category = "special"
 accuracy = 85
 pp = 5
+power = 120
 
 [ominous_wind]
 id = 466
 type = "ghost"
+category = "special"
 pp = 5
+power = 60
 
 [shadow_force]
 id = 467
 type = "ghost"
+category = "physical"
 pp = 5
+power = 120

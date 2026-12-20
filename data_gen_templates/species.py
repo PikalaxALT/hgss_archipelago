@@ -26,6 +26,7 @@ class SpeciesData:
     hms: Set[Hm]
     id: int
     label: str
+    types: Sequence[PokemonType]
     level_learnset: Sequence[Tuple[int, str]]
     tm_learnset: Sequence[int]
     tutor_learnset: Sequence[str]
@@ -56,7 +57,7 @@ def make_evolution_map() -> Mapping[str, Sequence[str]]:
     ret = {}
     for name, spec in species.items():
         if spec.pre_evolution:
-            from_spec = spec.pre_evolution.species 
+            from_spec = spec.pre_evolution.species
             if from_spec not in ret:
                 ret[from_spec] = [name]
             else:

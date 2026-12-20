@@ -16,6 +16,12 @@ from .data.trainers import in_game_trainer_labels, trainer_party_supporting_star
 from .data.encounters import encounters
 from .data.moves import moves
 
+# TODO: move to toml
+fixed_damage_moves = [
+    "sonic_boom",
+    "dragon_rage",
+]
+
 class SpeciesBlacklist(OptionSet):
     cached_blacklist: Set[str] | None = None
 
@@ -23,6 +29,17 @@ class SpeciesBlacklist(OptionSet):
         if self.cached_blacklist is None:
             if "legendaries" in self:
                 self.cached_blacklist = (frozenset(self.value) - {"legendaries"}) | set(legendary_mons)
+            else:
+                self.cached_blacklist = frozenset(self.value)
+        return self.cached_blacklist
+
+class MoveBlacklist(OptionSet):
+    cached_blacklist: Set[str] | None = None
+
+    def blacklist(self) -> Set[str]:
+        if self.cached_blacklist is None:
+            if "fixed_damage" in self:
+                self.cached_blacklist = (frozenset(self.value) - {"fixed_damage"}) | set(fixed_damage_moves)
             else:
                 self.cached_blacklist = frozenset(self.value)
         return self.cached_blacklist
@@ -896,29 +913,39 @@ class FastFishing(Toggle):
     display_name = "Fast Fishing"
 
 
-class RandomizeLearnsets(Choice):
+class RandomizeLearnsets(Toggle):
     """
     Controls randomization of what moves Pokemon learn by level-up
-
-    off: Disables learnset randomization
-    on: Sets completely random moves
-    start_with_four: Same as on but ensures 4 moves wil be known at all levels
     """
-    option_off = 0
-    option_on = 1
-    option_start_with_four = 2
-    default = option_off
     display_name = "Randomize Learnsets"
 
 
-class LearnsetBlacklist(OptionSet):
+class LearnsetBlacklist(MoveBlacklist):
     """
     Prevent specific moves from being taught
 
-    Example: [sonic_boom, dragon_rage]
+    `fixed_damage`: shortcut for [sonic_boom, dragon_rage]
     """
     display_name = "Learnset Blacklist"
-    valid_keys = list(moves.keys())
+    valid_keys = list(moves.keys()) + ["fixed_damage"]
+
+
+class StartWithFourMoves(Toggle):
+    """
+    Ensure that all Pokemon start with four moves
+    If `randomize_learnsets` is false, does nothing
+    """
+    display_name = "Start with four moves"
+
+
+class BiasTowardsSameType(Range):
+    """
+    Move randomization is biased towards moves sharing the Pokemon's type
+    If `randomize_learnsets` is false, does nothing
+    """
+    display_name = "Degree to which move randomization is biased towards the same type"
+    range_start = 1
+    range_end = 16
 
 
 slot_data_options: Sequence[str] = [
@@ -1052,6 +1079,8 @@ class PokemonHgssOptions(PerGameCommonOptions):
     magnetic_field_locations: MagneticFieldLocations
     randomize_learnsets: RandomizeLearnsets
     learnset_blacklist: LearnsetBlacklist
+    start_with_four_moves: StartWithFourMoves
+    bias_towards_same_type: BiasTowardsSameType
 
     trainersanity: TrainersanityCount
     trainersanity_whitelist: TrainersanityWhitelist
@@ -1230,6 +1259,8 @@ OPTION_GROUPS = [
             MagneticFieldLocations,
             RandomizeLearnsets,
             LearnsetBlacklist,
+            StartWithFourMoves,
+            BiasTowardsSameType,
         ],
     ),
     OptionGroup(

@@ -134,6 +134,12 @@ types = [
     "dark",
 ]
 
+move_categories = [
+    "physical",
+    "special",
+    "status",
+]
+
 tm_moves = [
     "focus_punch",
     "dragon_claw",
