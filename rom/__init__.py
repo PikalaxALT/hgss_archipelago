@@ -771,7 +771,7 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
             # Later-gen babies will be handled in a second pass.
             # TODO: Make evolutions doubly-linked in data
             if (
-                world.options.abilities_follow_evolution_chain.value
+                world.options.abilities_follow_evolution_chain
                 and spec.pre_evolution is not None
                 and species[spec.pre_evolution.species].id < spec.id
             ):
@@ -792,7 +792,7 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
             patches["set_abilities"] = [ability.name.lower() for ability in new_abilities]
         # Second pass to catch later-gen pre-evos
         # This time we set the pre-evo abilities
-        if world.options.abilities_follow_evolution_chain.value:
+        if world.options.abilities_follow_evolution_chain:
             for name, spec in species.items():
                 if spec.pre_evolution is not None and species[spec.pre_evolution.species].id > spec.id:
                     pre_evo_spec = species[spec.pre_evolution.species]

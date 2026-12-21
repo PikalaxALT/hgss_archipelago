@@ -7,7 +7,7 @@ from collections.abc import Mapping, MutableMapping, Sequence, Set
 from dataclasses import dataclass
 from functools import cached_property
 from Options import Choice, DeathLink, DefaultOnToggle, NamedRange, OptionDict, OptionError, OptionGroup, OptionSet, PerGameCommonOptions, Range, StartInventoryPool, Toggle, Option, FreeText, Visibility
-from typing import Any, Literal, Optional
+from typing import Any, Literal, Optional, TYPE_CHECKING
 
 from .data import VersionEnum, Hm
 from .data.encounters import encounter_types
@@ -16,6 +16,10 @@ from .data.regions import regions
 from .data.trainers import in_game_trainer_labels, trainer_party_supporting_starters, trainer_name_to_trainer_const_name
 from .data.encounters import encounters
 from .data.moves import moves
+
+if TYPE_CHECKING:
+    from BaseClasses import PlandoOptions
+    from . import PokemonHgssWorld
 
 class SpeciesBlacklist(OptionSet):
 
@@ -254,15 +258,27 @@ class GameOptions(OptionDict):
     options can additionally be modifier in the in-game options menu.
     """
     display_name = "Game Options"
-    default = {
-        "text_speed": "mid",
-        "sound": "stereo",
-        "battle_scene": "on",
-        "battle_style": "shift",
-        "button_mode": "normal",
-        "text_frame": 1,
-        "received_items_notification": "jingle",
+    valid_values = {
+        "text_speed": ["mid", "slow", "fast"],
+        "sound": ["stereo", "mono"],
+        "battle_scene": ["on", "off", False, True],
+        "battle_style": ["shift", "set"],
+        "button_mode": ["normal", "start=x", "l=a"],
+        "text_frame": list(range(1, 21)) + ["random"],
+        "received_items_notification": ["jingle", "nothing", "message"],
     }
+    valid_keys = list(valid_values.keys())
+    default = {key: value[0] for key, value in valid_values.items()}
+
+    def verify(self, world: "PokemonHgssWorld", player_name: str, plando_options: "PlandoOptions") -> None:
+        super().verify(world, player_name, plando_options)
+        errors = []
+        for key, value in self.value.items():
+            if value not in self.valid_values[key]:
+                errors.append(f"Invalid value for key: {key} = {value}")
+        if errors:
+            errors = [f"For option {getattr(self, 'display_name', self)}:"] + errors
+            raise OptionError("\n".join(errors))
 
     def __getattr__(self, name: str) -> Any:
         if name in GameOptions.default:
@@ -1316,6 +1332,9 @@ OPTION_GROUPS = [
             LearnsetBlacklist,
             StartWithFourMoves,
             BiasTowardsSameType,
+            RandomizeAbilities,
+            AbilitiesFollowEvolutionChain,
+            AbilitiesBlacklist,
         ],
     ),
     OptionGroup(
