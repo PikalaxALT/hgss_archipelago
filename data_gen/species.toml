@@ -12,6 +12,7 @@ hms = [
 ]
 id = 1
 label = "BULBASAUR"
+abilities = ["overgrow"]
 types = [
     "grass",
     "poison"
@@ -123,6 +124,7 @@ hms = [
 ]
 id = 2
 label = "IVYSAUR"
+abilities = ["overgrow"]
 types = [
     "grass",
     "poison"
@@ -248,6 +250,7 @@ hms = [
 ]
 id = 3
 label = "VENUSAUR"
+abilities = ["overgrow"]
 types = [
     "grass",
     "poison"
@@ -385,6 +388,7 @@ hms = [
 ]
 id = 4
 label = "CHARMANDER"
+abilities = ["blaze"]
 types = [
     "fire"
 ]
@@ -484,6 +488,7 @@ hms = [
 ]
 id = 5
 label = "CHARMELEON"
+abilities = ["blaze"]
 types = [
     "fire"
 ]
@@ -593,6 +598,7 @@ hms = [
 ]
 id = 6
 label = "CHARIZARD"
+abilities = ["blaze"]
 types = [
     "fire",
     "flying"
@@ -746,6 +752,7 @@ hms = [
 ]
 id = 7
 label = "SQUIRTLE"
+abilities = ["torrent"]
 types = [
     "water"
 ]
@@ -862,6 +869,7 @@ hms = [
 ]
 id = 8
 label = "WARTORTLE"
+abilities = ["torrent"]
 types = [
     "water"
 ]
@@ -992,6 +1000,7 @@ hms = [
 ]
 id = 9
 label = "BLASTOISE"
+abilities = ["torrent"]
 types = [
     "water"
 ]
@@ -1132,6 +1141,7 @@ level = 36
 [caterpie]
 id = 10
 label = "CATERPIE"
+abilities = ["shield_dust"]
 types = [
     "bug"
 ]
@@ -1160,6 +1170,7 @@ regional = true
 [metapod]
 id = 11
 label = "METAPOD"
+abilities = ["shed_skin"]
 types = [
     "bug"
 ]
@@ -1192,6 +1203,7 @@ hms = [
 ]
 id = 12
 label = "BUTTERFREE"
+abilities = ["compoundeyes"]
 types = [
     "bug",
     "flying"
@@ -1312,6 +1324,7 @@ level = 10
 [weedle]
 id = 13
 label = "WEEDLE"
+abilities = ["shield_dust"]
 types = [
     "bug",
     "poison"
@@ -1340,6 +1353,7 @@ regional = true
 [kakuna]
 id = 14
 label = "KAKUNA"
+abilities = ["shed_skin"]
 types = [
     "bug",
     "poison"
@@ -1375,6 +1389,7 @@ hms = [
 ]
 id = 15
 label = "BEEDRILL"
+abilities = ["swarm"]
 types = [
     "bug",
     "poison"
@@ -1490,6 +1505,7 @@ hms = [
 ]
 id = 16
 label = "PIDGEY"
+abilities = ["keen_eye","tangled_feet"]
 types = [
     "normal",
     "flying"
@@ -1593,6 +1609,7 @@ hms = [
 ]
 id = 17
 label = "PIDGEOTTO"
+abilities = ["keen_eye","tangled_feet"]
 types = [
     "normal",
     "flying"
@@ -1709,6 +1726,7 @@ hms = [
 ]
 id = 18
 label = "PIDGEOT"
+abilities = ["keen_eye","tangled_feet"]
 types = [
     "normal",
     "flying"
@@ -1833,6 +1851,7 @@ hms = [
 ]
 id = 19
 label = "RATTATA"
+abilities = ["run_away","guts"]
 types = [
     "normal"
 ]
@@ -1947,6 +1966,7 @@ hms = [
 ]
 id = 20
 label = "RATICATE"
+abilities = ["run_away","guts"]
 types = [
     "normal"
 ]
@@ -2084,6 +2104,7 @@ hms = [
 ]
 id = 21
 label = "SPEAROW"
+abilities = ["keen_eye"]
 types = [
     "normal",
     "flying"
@@ -2178,6 +2199,7 @@ hms = [
 ]
 id = 22
 label = "FEAROW"
+abilities = ["keen_eye"]
 types = [
     "normal",
     "flying"
@@ -2292,6 +2314,7 @@ hms = [
 ]
 id = 23
 label = "EKANS"
+abilities = ["intimidate","shed_skin"]
 types = [
     "poison"
 ]
@@ -2403,6 +2426,7 @@ hms = [
 ]
 id = 24
 label = "ARBOK"
+abilities = ["intimidate","shed_skin"]
 types = [
     "poison"
 ]
@@ -2547,6 +2571,7 @@ hms = [
 ]
 id = 25
 label = "PIKACHU"
+abilities = ["static"]
 types = [
     "electric"
 ]
@@ -2662,6 +2687,7 @@ hms = [
 ]
 id = 26
 label = "RAICHU"
+abilities = ["static"]
 types = [
     "electric"
 ]
@@ -2747,6 +2773,7 @@ hms = [
 ]
 id = 27
 label = "SANDSHREW"
+abilities = ["sand_veil"]
 types = [
     "ground"
 ]
@@ -2862,6 +2889,7 @@ hms = [
 ]
 id = 28
 label = "SANDSLASH"
+abilities = ["sand_veil"]
 types = [
     "ground"
 ]
@@ -2997,6 +3025,7 @@ hms = [
 ]
 id = 29
 label = "NIDORAN♀"
+abilities = ["poison_point","rivalry"]
 types = [
     "poison"
 ]
@@ -3104,6 +3133,7 @@ hms = [
 ]
 id = 30
 label = "NIDORINA"
+abilities = ["poison_point","rivalry"]
 types = [
     "poison"
 ]
@@ -3219,6 +3249,7 @@ hms = [
 ]
 id = 31
 label = "NIDOQUEEN"
+abilities = ["poison_point","rivalry"]
 types = [
     "poison",
     "ground"
@@ -3338,6 +3369,7 @@ hms = [
 ]
 id = 32
 label = "NIDORAN♂"
+abilities = ["poison_point","rivalry"]
 types = [
     "poison"
 ]
@@ -3445,6 +3477,7 @@ hms = [
 ]
 id = 33
 label = "NIDORINO"
+abilities = ["poison_point","rivalry"]
 types = [
     "poison"
 ]
@@ -3560,6 +3593,7 @@ hms = [
 ]
 id = 34
 label = "NIDOKING"
+abilities = ["poison_point","rivalry"]
 types = [
     "poison",
     "ground"
@@ -3679,6 +3713,7 @@ hms = [
 ]
 id = 35
 label = "CLEFAIRY"
+abilities = ["cute_charm","magic_guard"]
 types = [
     "normal"
 ]
@@ -3838,6 +3873,7 @@ hms = [
 ]
 id = 36
 label = "CLEFABLE"
+abilities = ["cute_charm","magic_guard"]
 types = [
     "normal"
 ]
@@ -3944,6 +3980,7 @@ item = "moon_stone"
 [vulpix]
 id = 37
 label = "VULPIX"
+abilities = ["flash_fire"]
 types = [
     "fire"
 ]
@@ -4055,6 +4092,7 @@ regional = true
 [ninetales]
 id = 38
 label = "NINETALES"
+abilities = ["flash_fire"]
 types = [
     "fire"
 ]
@@ -4140,6 +4178,7 @@ hms = [
 ]
 id = 39
 label = "JIGGLYPUFF"
+abilities = ["cute_charm"]
 types = [
     "normal"
 ]
@@ -4279,6 +4318,7 @@ hms = [
 ]
 id = 40
 label = "WIGGLYTUFF"
+abilities = ["cute_charm"]
 types = [
     "normal"
 ]
@@ -4385,6 +4425,7 @@ hms = [
 ]
 id = 41
 label = "ZUBAT"
+abilities = ["inner_focus"]
 types = [
     "poison",
     "flying"
@@ -4488,6 +4529,7 @@ hms = [
 ]
 id = 42
 label = "GOLBAT"
+abilities = ["inner_focus"]
 types = [
     "poison",
     "flying"
@@ -4611,6 +4653,7 @@ hms = [
 ]
 id = 43
 label = "ODDISH"
+abilities = ["chlorophyll"]
 types = [
     "grass",
     "poison"
@@ -4708,6 +4751,7 @@ hms = [
 ]
 id = 44
 label = "GLOOM"
+abilities = ["chlorophyll"]
 types = [
     "grass",
     "poison"
@@ -4820,6 +4864,7 @@ hms = [
 ]
 id = 45
 label = "VILEPLUME"
+abilities = ["chlorophyll"]
 types = [
     "grass",
     "poison"
@@ -4903,6 +4948,7 @@ hms = [
 ]
 id = 46
 label = "PARAS"
+abilities = ["effect_spore","dry_skin"]
 types = [
     "bug",
     "grass"
@@ -5002,6 +5048,7 @@ hms = [
 ]
 id = 47
 label = "PARASECT"
+abilities = ["effect_spore","dry_skin"]
 types = [
     "bug",
     "grass"
@@ -5122,6 +5169,7 @@ hms = [
 ]
 id = 48
 label = "VENONAT"
+abilities = ["compoundeyes","tinted_lens"]
 types = [
     "bug",
     "poison"
@@ -5226,6 +5274,7 @@ hms = [
 ]
 id = 49
 label = "VENOMOTH"
+abilities = ["shield_dust","tinted_lens"]
 types = [
     "bug",
     "poison"
@@ -5363,6 +5412,7 @@ hms = [
 ]
 id = 50
 label = "DIGLETT"
+abilities = ["sand_veil","arena_trap"]
 types = [
     "ground"
 ]
@@ -5464,6 +5514,7 @@ hms = [
 ]
 id = 51
 label = "DUGTRIO"
+abilities = ["sand_veil","arena_trap"]
 types = [
     "ground"
 ]
@@ -5589,6 +5640,7 @@ hms = [
 ]
 id = 52
 label = "MEOWTH"
+abilities = ["pickup","technician"]
 types = [
     "normal"
 ]
@@ -5715,6 +5767,7 @@ hms = [
 ]
 id = 53
 label = "PERSIAN"
+abilities = ["limber","technician"]
 types = [
     "normal"
 ]
@@ -5866,6 +5919,7 @@ hms = [
 ]
 id = 54
 label = "PSYDUCK"
+abilities = ["damp","cloud_nine"]
 types = [
     "water"
 ]
@@ -5986,6 +6040,7 @@ hms = [
 ]
 id = 55
 label = "GOLDUCK"
+abilities = ["damp","cloud_nine"]
 types = [
     "water"
 ]
@@ -6124,6 +6179,7 @@ hms = [
 ]
 id = 56
 label = "MANKEY"
+abilities = ["vital_spirit","anger_point"]
 types = [
     "fighting"
 ]
@@ -6256,6 +6312,7 @@ hms = [
 ]
 id = 57
 label = "PRIMEAPE"
+abilities = ["vital_spirit","anger_point"]
 types = [
     "fighting"
 ]
@@ -6399,6 +6456,7 @@ hms = [
 ]
 id = 58
 label = "GROWLITHE"
+abilities = ["intimidate","flash_fire"]
 types = [
     "fire"
 ]
@@ -6510,6 +6568,7 @@ hms = [
 ]
 id = 59
 label = "ARCANINE"
+abilities = ["intimidate","flash_fire"]
 types = [
     "fire"
 ]
@@ -6595,6 +6654,7 @@ hms = [
 ]
 id = 60
 label = "POLIWAG"
+abilities = ["water_absorb","damp"]
 types = [
     "water"
 ]
@@ -6697,6 +6757,7 @@ hms = [
 ]
 id = 61
 label = "POLIWHIRL"
+abilities = ["water_absorb","damp"]
 types = [
     "water"
 ]
@@ -6819,6 +6880,7 @@ hms = [
 ]
 id = 62
 label = "POLIWRATH"
+abilities = ["water_absorb","damp"]
 types = [
     "water",
     "fighting"
@@ -6910,6 +6972,7 @@ hms = [
 ]
 id = 63
 label = "ABRA"
+abilities = ["synchronize","inner_focus"]
 types = [
     "psychic"
 ]
@@ -6987,6 +7050,7 @@ hms = [
 ]
 id = 64
 label = "KADABRA"
+abilities = ["synchronize","inner_focus"]
 types = [
     "psychic"
 ]
@@ -7121,6 +7185,7 @@ hms = [
 ]
 id = 65
 label = "ALAKAZAM"
+abilities = ["synchronize","inner_focus"]
 types = [
     "psychic"
 ]
@@ -7259,6 +7324,7 @@ hms = [
 ]
 id = 66
 label = "MACHOP"
+abilities = ["guts","no_guard"]
 types = [
     "fighting"
 ]
@@ -7373,6 +7439,7 @@ hms = [
 ]
 id = 67
 label = "MACHOKE"
+abilities = ["guts","no_guard"]
 types = [
     "fighting"
 ]
@@ -7496,6 +7563,7 @@ hms = [
 ]
 id = 68
 label = "MACHAMP"
+abilities = ["guts","no_guard"]
 types = [
     "fighting"
 ]
@@ -7620,6 +7688,7 @@ hms = [
 ]
 id = 69
 label = "BELLSPROUT"
+abilities = ["chlorophyll"]
 types = [
     "grass",
     "poison"
@@ -7724,6 +7793,7 @@ hms = [
 ]
 id = 70
 label = "WEEPINBELL"
+abilities = ["chlorophyll"]
 types = [
     "grass",
     "poison"
@@ -7841,6 +7911,7 @@ hms = [
 ]
 id = 71
 label = "VICTREEBEL"
+abilities = ["chlorophyll"]
 types = [
     "grass",
     "poison"
@@ -7938,6 +8009,7 @@ hms = [
 ]
 id = 72
 label = "TENTACOOL"
+abilities = ["clear_body","liquid_ooze"]
 types = [
     "water",
     "poison"
@@ -8044,6 +8116,7 @@ hms = [
 ]
 id = 73
 label = "TENTACRUEL"
+abilities = ["clear_body","liquid_ooze"]
 types = [
     "water",
     "poison"
@@ -8164,6 +8237,7 @@ hms = [
 ]
 id = 74
 label = "GEODUDE"
+abilities = ["rock_head","sturdy"]
 types = [
     "rock",
     "ground"
@@ -8279,6 +8353,7 @@ hms = [
 ]
 id = 75
 label = "GRAVELER"
+abilities = ["rock_head","sturdy"]
 types = [
     "rock",
     "ground"
@@ -8407,6 +8482,7 @@ hms = [
 ]
 id = 76
 label = "GOLEM"
+abilities = ["rock_head","sturdy"]
 types = [
     "rock",
     "ground"
@@ -8538,6 +8614,7 @@ hms = [
 ]
 id = 77
 label = "PONYTA"
+abilities = ["run_away","flash_fire"]
 types = [
     "fire"
 ]
@@ -8631,6 +8708,7 @@ hms = [
 ]
 id = 78
 label = "RAPIDASH"
+abilities = ["run_away","flash_fire"]
 types = [
     "fire"
 ]
@@ -8755,6 +8833,7 @@ hms = [
 ]
 id = 79
 label = "SLOWPOKE"
+abilities = ["oblivious","own_tempo"]
 types = [
     "water",
     "psychic"
@@ -8890,6 +8969,7 @@ hms = [
 ]
 id = 80
 label = "SLOWBRO"
+abilities = ["oblivious","own_tempo"]
 types = [
     "water",
     "psychic"
@@ -9045,6 +9125,7 @@ hms = [
 ]
 id = 81
 label = "MAGNEMITE"
+abilities = ["magnet_pull","sturdy"]
 types = [
     "electric",
     "steel"
@@ -9160,6 +9241,7 @@ hms = [
 ]
 id = 82
 label = "MAGNETON"
+abilities = ["magnet_pull","sturdy"]
 types = [
     "electric",
     "steel"
@@ -9295,6 +9377,7 @@ hms = [
 ]
 id = 83
 label = "FARFETCH’D"
+abilities = ["keen_eye","inner_focus"]
 types = [
     "normal",
     "flying"
@@ -9417,6 +9500,7 @@ hms = [
 ]
 id = 84
 label = "DODUO"
+abilities = ["run_away","early_bird"]
 types = [
     "normal",
     "flying"
@@ -9512,6 +9596,7 @@ hms = [
 ]
 id = 85
 label = "DODRIO"
+abilities = ["run_away","early_bird"]
 types = [
     "normal",
     "flying"
@@ -9632,6 +9717,7 @@ hms = [
 ]
 id = 86
 label = "SEEL"
+abilities = ["thick_fat","hydration"]
 types = [
     "water"
 ]
@@ -9746,6 +9832,7 @@ hms = [
 ]
 id = 87
 label = "DEWGONG"
+abilities = ["thick_fat","hydration"]
 types = [
     "water",
     "ice"
@@ -9883,6 +9970,7 @@ hms = [
 ]
 id = 88
 label = "GRIMER"
+abilities = ["stench","sticky_hold"]
 types = [
     "poison"
 ]
@@ -10000,6 +10088,7 @@ hms = [
 ]
 id = 89
 label = "MUK"
+abilities = ["stench","sticky_hold"]
 types = [
     "poison"
 ]
@@ -10137,6 +10226,7 @@ hms = [
 ]
 id = 90
 label = "SHELLDER"
+abilities = ["shell_armor","skill_link"]
 types = [
     "water"
 ]
@@ -10236,6 +10326,7 @@ hms = [
 ]
 id = 91
 label = "CLOYSTER"
+abilities = ["shell_armor","skill_link"]
 types = [
     "water",
     "ice"
@@ -10319,6 +10410,7 @@ item = "water_stone"
 [gastly]
 id = 92
 label = "GASTLY"
+abilities = ["levitate"]
 types = [
     "ghost",
     "poison"
@@ -10439,6 +10531,7 @@ regional = true
 [haunter]
 id = 93
 label = "HAUNTER"
+abilities = ["levitate"]
 types = [
     "ghost",
     "poison"
@@ -10579,6 +10672,7 @@ hms = [
 ]
 id = 94
 label = "GENGAR"
+abilities = ["levitate"]
 types = [
     "ghost",
     "poison"
@@ -10728,6 +10822,7 @@ hms = [
 ]
 id = 95
 label = "ONIX"
+abilities = ["rock_head","sturdy"]
 types = [
     "rock",
     "ground"
@@ -10858,6 +10953,7 @@ hms = [
 ]
 id = 96
 label = "DROWZEE"
+abilities = ["insomnia","forewarn"]
 types = [
     "psychic"
 ]
@@ -10985,6 +11081,7 @@ hms = [
 ]
 id = 97
 label = "HYPNO"
+abilities = ["insomnia","forewarn"]
 types = [
     "psychic"
 ]
@@ -11140,6 +11237,7 @@ hms = [
 ]
 id = 98
 label = "KRABBY"
+abilities = ["hyper_cutter","shell_armor"]
 types = [
     "water"
 ]
@@ -11261,6 +11359,7 @@ hms = [
 ]
 id = 99
 label = "KINGLER"
+abilities = ["hyper_cutter","shell_armor"]
 types = [
     "water"
 ]
@@ -11389,6 +11488,7 @@ hms = [
 ]
 id = 100
 label = "VOLTORB"
+abilities = ["soundproof","static"]
 types = [
     "electric"
 ]
@@ -11497,6 +11597,7 @@ hms = [
 ]
 id = 101
 label = "ELECTRODE"
+abilities = ["soundproof","static"]
 types = [
     "electric"
 ]
@@ -11625,6 +11726,7 @@ hms = [
 ]
 id = 102
 label = "EXEGGCUTE"
+abilities = ["chlorophyll"]
 types = [
     "grass",
     "psychic"
@@ -11742,6 +11844,7 @@ hms = [
 ]
 id = 103
 label = "EXEGGUTOR"
+abilities = ["chlorophyll"]
 types = [
     "grass",
     "psychic"
@@ -11849,6 +11952,7 @@ hms = [
 ]
 id = 104
 label = "CUBONE"
+abilities = ["rock_head","lightningrod"]
 types = [
     "ground"
 ]
@@ -11972,6 +12076,7 @@ hms = [
 ]
 id = 105
 label = "MAROWAK"
+abilities = ["rock_head","lightningrod"]
 types = [
     "ground"
 ]
@@ -12117,6 +12222,7 @@ hms = [
 ]
 id = 106
 label = "HITMONLEE"
+abilities = ["limber","reckless"]
 types = [
     "fighting"
 ]
@@ -12246,6 +12352,7 @@ hms = [
 ]
 id = 107
 label = "HITMONCHAN"
+abilities = ["keen_eye","iron_fist"]
 types = [
     "fighting"
 ]
@@ -12377,6 +12484,7 @@ hms = [
 ]
 id = 108
 label = "LICKITUNG"
+abilities = ["own_tempo","oblivious"]
 types = [
     "normal"
 ]
@@ -12504,6 +12612,7 @@ hms = [
 ]
 id = 109
 label = "KOFFING"
+abilities = ["levitate"]
 types = [
     "poison"
 ]
@@ -12612,6 +12721,7 @@ hms = [
 ]
 id = 110
 label = "WEEZING"
+abilities = ["levitate"]
 types = [
     "poison"
 ]
@@ -12737,6 +12847,7 @@ hms = [
 ]
 id = 111
 label = "RHYHORN"
+abilities = ["lightningrod","rock_head"]
 types = [
     "ground",
     "rock"
@@ -12856,6 +12967,7 @@ hms = [
 ]
 id = 112
 label = "RHYDON"
+abilities = ["lightningrod","rock_head"]
 types = [
     "ground",
     "rock"
@@ -13004,6 +13116,7 @@ hms = [
 ]
 id = 113
 label = "CHANSEY"
+abilities = ["natural_cure","serene_grace"]
 types = [
     "normal"
 ]
@@ -13152,6 +13265,7 @@ hms = [
 ]
 id = 114
 label = "TANGELA"
+abilities = ["chlorophyll","leaf_guard"]
 types = [
     "grass"
 ]
@@ -13281,6 +13395,7 @@ hms = [
 ]
 id = 115
 label = "KANGASKHAN"
+abilities = ["early_bird","scrappy"]
 types = [
     "normal"
 ]
@@ -13419,6 +13534,7 @@ hms = [
 ]
 id = 116
 label = "HORSEA"
+abilities = ["swift_swim","sniper"]
 types = [
     "water"
 ]
@@ -13519,6 +13635,7 @@ hms = [
 ]
 id = 117
 label = "SEADRA"
+abilities = ["poison_point","sniper"]
 types = [
     "water"
 ]
@@ -13638,6 +13755,7 @@ hms = [
 ]
 id = 118
 label = "GOLDEEN"
+abilities = ["swift_swim","water_veil"]
 types = [
     "water"
 ]
@@ -13740,6 +13858,7 @@ hms = [
 ]
 id = 119
 label = "SEAKING"
+abilities = ["swift_swim","water_veil"]
 types = [
     "water"
 ]
@@ -13858,6 +13977,7 @@ hms = [
 ]
 id = 120
 label = "STARYU"
+abilities = ["illuminate","natural_cure"]
 types = [
     "water"
 ]
@@ -13975,6 +14095,7 @@ hms = [
 ]
 id = 121
 label = "STARMIE"
+abilities = ["illuminate","natural_cure"]
 types = [
     "water",
     "psychic"
@@ -14067,6 +14188,7 @@ hms = [
 ]
 id = 122
 label = "MR. MIME"
+abilities = ["soundproof","filter"]
 types = [
     "psychic"
 ]
@@ -14234,6 +14356,7 @@ hms = [
 ]
 id = 123
 label = "SCYTHER"
+abilities = ["swarm","technician"]
 types = [
     "bug",
     "flying"
@@ -14362,6 +14485,7 @@ hms = [
 ]
 id = 124
 label = "JYNX"
+abilities = ["oblivious","forewarn"]
 types = [
     "ice",
     "psychic"
@@ -14514,6 +14638,7 @@ hms = [
 ]
 id = 125
 label = "ELECTABUZZ"
+abilities = ["static"]
 types = [
     "electric"
 ]
@@ -14634,6 +14759,7 @@ hms = [
 ]
 id = 126
 label = "MAGMAR"
+abilities = ["flame_body"]
 types = [
     "fire"
 ]
@@ -14749,6 +14875,7 @@ hms = [
 ]
 id = 127
 label = "PINSIR"
+abilities = ["hyper_cutter","mold_breaker"]
 types = [
     "bug"
 ]
@@ -14868,6 +14995,7 @@ hms = [
 ]
 id = 128
 label = "TAUROS"
+abilities = ["intimidate","anger_point"]
 types = [
     "normal"
 ]
@@ -14981,6 +15109,7 @@ regional = true
 [magikarp]
 id = 129
 label = "MAGIKARP"
+abilities = ["swift_swim"]
 types = [
     "water"
 ]
@@ -15014,6 +15143,7 @@ hms = [
 ]
 id = 130
 label = "GYARADOS"
+abilities = ["intimidate"]
 types = [
     "water",
     "flying"
@@ -15135,6 +15265,7 @@ hms = [
 ]
 id = 131
 label = "LAPRAS"
+abilities = ["water_absorb","shell_armor"]
 types = [
     "water",
     "ice"
@@ -15256,6 +15387,7 @@ regional = true
 [ditto]
 id = 132
 label = "DITTO"
+abilities = ["limber"]
 types = [
     "normal"
 ]
@@ -15272,6 +15404,7 @@ regional = true
 [eevee]
 id = 133
 label = "EEVEE"
+abilities = ["run_away","adaptability"]
 types = [
     "normal"
 ]
@@ -15365,6 +15498,7 @@ hms = [
 ]
 id = 134
 label = "VAPOREON"
+abilities = ["water_absorb","water_absorb"]
 types = [
     "water"
 ]
@@ -15485,6 +15619,7 @@ hms = [
 ]
 id = 135
 label = "JOLTEON"
+abilities = ["volt_absorb","volt_absorb"]
 types = [
     "electric"
 ]
@@ -15604,6 +15739,7 @@ hms = [
 ]
 id = 136
 label = "FLAREON"
+abilities = ["flash_fire","flash_fire"]
 types = [
     "fire"
 ]
@@ -15719,6 +15855,7 @@ hms = [
 ]
 id = 137
 label = "PORYGON"
+abilities = ["trace","download"]
 types = [
     "normal"
 ]
@@ -15845,6 +15982,7 @@ hms = [
 ]
 id = 138
 label = "OMANYTE"
+abilities = ["swift_swim","shell_armor"]
 types = [
     "rock",
     "water"
@@ -15957,6 +16095,7 @@ hms = [
 ]
 id = 139
 label = "OMASTAR"
+abilities = ["swift_swim","shell_armor"]
 types = [
     "rock",
     "water"
@@ -16084,6 +16223,7 @@ hms = [
 ]
 id = 140
 label = "KABUTO"
+abilities = ["swift_swim","battle_armor"]
 types = [
     "rock",
     "water"
@@ -16193,6 +16333,7 @@ hms = [
 ]
 id = 141
 label = "KABUTOPS"
+abilities = ["swift_swim","battle_armor"]
 types = [
     "rock",
     "water"
@@ -16337,6 +16478,7 @@ hms = [
 ]
 id = 142
 label = "AERODACTYL"
+abilities = ["rock_head","pressure"]
 types = [
     "rock",
     "flying"
@@ -16476,6 +16618,7 @@ hms = [
 ]
 id = 143
 label = "SNORLAX"
+abilities = ["immunity","thick_fat"]
 types = [
     "normal"
 ]
@@ -16611,6 +16754,7 @@ hms = [
 id = 144
 legendary = true
 label = "ARTICUNO"
+abilities = ["pressure"]
 types = [
     "ice",
     "flying"
@@ -16730,6 +16874,7 @@ hms = [
 id = 145
 legendary = true
 label = "ZAPDOS"
+abilities = ["pressure"]
 types = [
     "electric",
     "flying"
@@ -16849,6 +16994,7 @@ hms = [
 id = 146
 legendary = true
 label = "MOLTRES"
+abilities = ["pressure"]
 types = [
     "fire",
     "flying"
@@ -16966,6 +17112,7 @@ hms = [
 ]
 id = 147
 label = "DRATINI"
+abilities = ["shed_skin"]
 types = [
     "dragon"
 ]
@@ -17076,6 +17223,7 @@ hms = [
 ]
 id = 148
 label = "DRAGONAIR"
+abilities = ["shed_skin"]
 types = [
     "dragon"
 ]
@@ -17203,6 +17351,7 @@ hms = [
 ]
 id = 149
 label = "DRAGONITE"
+abilities = ["inner_focus"]
 types = [
     "dragon",
     "flying"
@@ -17372,6 +17521,7 @@ hms = [
 id = 150
 legendary = true
 label = "MEWTWO"
+abilities = ["pressure"]
 types = [
     "psychic"
 ]
@@ -17546,6 +17696,7 @@ hms = [
 id = 151
 legendary = true
 label = "MEW"
+abilities = ["synchronize"]
 types = [
     "psychic"
 ]
@@ -17756,6 +17907,7 @@ hms = [
 ]
 id = 152
 label = "CHIKORITA"
+abilities = ["overgrow"]
 types = [
     "grass"
 ]
@@ -17869,6 +18021,7 @@ hms = [
 ]
 id = 153
 label = "BAYLEEF"
+abilities = ["overgrow"]
 types = [
     "grass"
 ]
@@ -17996,6 +18149,7 @@ hms = [
 ]
 id = 154
 label = "MEGANIUM"
+abilities = ["overgrow"]
 types = [
     "grass"
 ]
@@ -18127,6 +18281,7 @@ hms = [
 ]
 id = 155
 label = "CYNDAQUIL"
+abilities = ["blaze"]
 types = [
     "fire"
 ]
@@ -18227,6 +18382,7 @@ hms = [
 ]
 id = 156
 label = "QUILAVA"
+abilities = ["blaze"]
 types = [
     "fire"
 ]
@@ -18341,6 +18497,7 @@ hms = [
 ]
 id = 157
 label = "TYPHLOSION"
+abilities = ["blaze"]
 types = [
     "fire"
 ]
@@ -18476,6 +18633,7 @@ hms = [
 ]
 id = 158
 label = "TOTODILE"
+abilities = ["torrent"]
 types = [
     "water"
 ]
@@ -18601,6 +18759,7 @@ hms = [
 ]
 id = 159
 label = "CROCONAW"
+abilities = ["torrent"]
 types = [
     "water"
 ]
@@ -18737,6 +18896,7 @@ hms = [
 ]
 id = 160
 label = "FERALIGATR"
+abilities = ["torrent"]
 types = [
     "water"
 ]
@@ -18886,6 +19046,7 @@ hms = [
 ]
 id = 161
 label = "SENTRET"
+abilities = ["run_away","keen_eye"]
 types = [
     "normal"
 ]
@@ -19014,6 +19175,7 @@ hms = [
 ]
 id = 162
 label = "FURRET"
+abilities = ["run_away","keen_eye"]
 types = [
     "normal"
 ]
@@ -19156,6 +19318,7 @@ hms = [
 ]
 id = 163
 label = "HOOTHOOT"
+abilities = ["insomnia","keen_eye"]
 types = [
     "normal",
     "flying"
@@ -19274,6 +19437,7 @@ hms = [
 ]
 id = 164
 label = "NOCTOWL"
+abilities = ["insomnia","keen_eye"]
 types = [
     "normal",
     "flying"
@@ -19408,6 +19572,7 @@ hms = [
 ]
 id = 165
 label = "LEDYBA"
+abilities = ["swarm","early_bird"]
 types = [
     "bug",
     "flying"
@@ -19527,6 +19692,7 @@ hms = [
 ]
 id = 166
 label = "LEDIAN"
+abilities = ["swarm","early_bird"]
 types = [
     "bug",
     "flying"
@@ -19660,6 +19826,7 @@ hms = [
 ]
 id = 167
 label = "SPINARAK"
+abilities = ["swarm","insomnia"]
 types = [
     "bug",
     "poison"
@@ -19764,6 +19931,7 @@ hms = [
 ]
 id = 168
 label = "ARIADOS"
+abilities = ["swarm","insomnia"]
 types = [
     "bug",
     "poison"
@@ -19887,6 +20055,7 @@ hms = [
 ]
 id = 169
 label = "CROBAT"
+abilities = ["inner_focus"]
 types = [
     "poison",
     "flying"
@@ -20018,6 +20187,7 @@ hms = [
 ]
 id = 170
 label = "CHINCHOU"
+abilities = ["volt_absorb","illuminate"]
 types = [
     "water",
     "electric"
@@ -20130,6 +20300,7 @@ hms = [
 ]
 id = 171
 label = "LANTURN"
+abilities = ["volt_absorb","illuminate"]
 types = [
     "water",
     "electric"
@@ -20263,6 +20434,7 @@ hms = [
 ]
 id = 172
 label = "PICHU"
+abilities = ["static"]
 types = [
     "electric"
 ]
@@ -20340,6 +20512,7 @@ hms = [
 ]
 id = 173
 label = "CLEFFA"
+abilities = ["cute_charm","magic_guard"]
 types = [
     "normal"
 ]
@@ -20437,6 +20610,7 @@ hms = [
 ]
 id = 174
 label = "IGGLYBUFF"
+abilities = ["cute_charm"]
 types = [
     "normal"
 ]
@@ -20530,6 +20704,7 @@ hms = [
 ]
 id = 175
 label = "TOGEPI"
+abilities = ["hustle","serene_grace"]
 types = [
     "normal"
 ]
@@ -20649,6 +20824,7 @@ hms = [
 ]
 id = 176
 label = "TOGETIC"
+abilities = ["hustle","serene_grace"]
 types = [
     "normal",
     "flying"
@@ -20796,6 +20972,7 @@ hms = [
 ]
 id = 177
 label = "NATU"
+abilities = ["synchronize","early_bird"]
 types = [
     "psychic",
     "flying"
@@ -20927,6 +21104,7 @@ hms = [
 ]
 id = 178
 label = "XATU"
+abilities = ["synchronize","early_bird"]
 types = [
     "psychic",
     "flying"
@@ -21069,6 +21247,7 @@ hms = [
 ]
 id = 179
 label = "MAREEP"
+abilities = ["static"]
 types = [
     "electric"
 ]
@@ -21163,6 +21342,7 @@ hms = [
 ]
 id = 180
 label = "FLAAFFY"
+abilities = ["static"]
 types = [
     "electric"
 ]
@@ -21276,6 +21456,7 @@ hms = [
 ]
 id = 181
 label = "AMPHAROS"
+abilities = ["static"]
 types = [
     "electric"
 ]
@@ -21403,6 +21584,7 @@ hms = [
 ]
 id = 182
 label = "BELLOSSOM"
+abilities = ["chlorophyll"]
 types = [
     "grass"
 ]
@@ -21493,6 +21675,7 @@ hms = [
 ]
 id = 183
 label = "MARILL"
+abilities = ["thick_fat","huge_power"]
 types = [
     "water"
 ]
@@ -21601,6 +21784,7 @@ hms = [
 ]
 id = 184
 label = "AZUMARILL"
+abilities = ["thick_fat","huge_power"]
 types = [
     "water"
 ]
@@ -21722,6 +21906,7 @@ hms = [
 ]
 id = 185
 label = "SUDOWOODO"
+abilities = ["sturdy","rock_head"]
 types = [
     "rock"
 ]
@@ -21863,6 +22048,7 @@ hms = [
 ]
 id = 186
 label = "POLITOED"
+abilities = ["water_absorb","damp"]
 types = [
     "water"
 ]
@@ -21952,6 +22138,7 @@ hms = [
 ]
 id = 187
 label = "HOPPIP"
+abilities = ["chlorophyll","leaf_guard"]
 types = [
     "grass",
     "flying"
@@ -22068,6 +22255,7 @@ hms = [
 ]
 id = 188
 label = "SKIPLOOM"
+abilities = ["chlorophyll","leaf_guard"]
 types = [
     "grass",
     "flying"
@@ -22201,6 +22389,7 @@ hms = [
 ]
 id = 189
 label = "JUMPLUFF"
+abilities = ["chlorophyll","leaf_guard"]
 types = [
     "grass",
     "flying"
@@ -22338,6 +22527,7 @@ hms = [
 ]
 id = 190
 label = "AIPOM"
+abilities = ["run_away","pickup"]
 types = [
     "normal"
 ]
@@ -22468,6 +22658,7 @@ hms = [
 ]
 id = 191
 label = "SUNKERN"
+abilities = ["chlorophyll","solar_power"]
 types = [
     "grass"
 ]
@@ -22573,6 +22764,7 @@ hms = [
 ]
 id = 192
 label = "SUNFLORA"
+abilities = ["chlorophyll","solar_power"]
 types = [
     "grass"
 ]
@@ -22688,6 +22880,7 @@ hms = [
 ]
 id = 193
 label = "YANMA"
+abilities = ["speed_boost","compoundeyes"]
 types = [
     "bug",
     "flying"
@@ -22814,6 +23007,7 @@ hms = [
 ]
 id = 194
 label = "WOOPER"
+abilities = ["damp","water_absorb"]
 types = [
     "water",
     "ground"
@@ -22926,6 +23120,7 @@ hms = [
 ]
 id = 195
 label = "QUAGSIRE"
+abilities = ["damp","water_absorb"]
 types = [
     "water",
     "ground"
@@ -23052,6 +23247,7 @@ hms = [
 ]
 id = 196
 label = "ESPEON"
+abilities = ["synchronize","synchronize"]
 types = [
     "psychic"
 ]
@@ -23174,6 +23370,7 @@ hms = [
 ]
 id = 197
 label = "UMBREON"
+abilities = ["synchronize","synchronize"]
 types = [
     "dark"
 ]
@@ -23292,6 +23489,7 @@ hms = [
 ]
 id = 198
 label = "MURKROW"
+abilities = ["insomnia","super_luck"]
 types = [
     "dark",
     "flying"
@@ -23404,6 +23602,7 @@ hms = [
 ]
 id = 199
 label = "SLOWKING"
+abilities = ["oblivious","own_tempo"]
 types = [
     "water",
     "psychic"
@@ -23559,6 +23758,7 @@ hms = [
 ]
 id = 200
 label = "MISDREAVUS"
+abilities = ["levitate"]
 types = [
     "ghost"
 ]
@@ -23677,6 +23877,7 @@ regional = true
 [unown]
 id = 201
 label = "UNOWN"
+abilities = ["levitate"]
 types = [
     "psychic"
 ]
@@ -23693,6 +23894,7 @@ regional = true
 [wobbuffet]
 id = 202
 label = "WOBBUFFET"
+abilities = ["shadow_tag"]
 types = [
     "psychic"
 ]
@@ -23731,6 +23933,7 @@ hms = [
 ]
 id = 203
 label = "GIRAFARIG"
+abilities = ["inner_focus","early_bird"]
 types = [
     "normal",
     "psychic"
@@ -23864,6 +24067,7 @@ hms = [
 ]
 id = 204
 label = "PINECO"
+abilities = ["sturdy"]
 types = [
     "bug"
 ]
@@ -23976,6 +24180,7 @@ hms = [
 ]
 id = 205
 label = "FORRETRESS"
+abilities = ["sturdy"]
 types = [
     "bug",
     "steel"
@@ -24125,6 +24330,7 @@ hms = [
 ]
 id = 206
 label = "DUNSPARCE"
+abilities = ["serene_grace","run_away"]
 types = [
     "normal"
 ]
@@ -24255,6 +24461,7 @@ hms = [
 ]
 id = 207
 label = "GLIGAR"
+abilities = ["hyper_cutter","sand_veil"]
 types = [
     "ground",
     "flying"
@@ -24379,6 +24586,7 @@ hms = [
 ]
 id = 208
 label = "STEELIX"
+abilities = ["rock_head","sturdy"]
 types = [
     "steel",
     "ground"
@@ -24532,6 +24740,7 @@ hms = [
 ]
 id = 209
 label = "SNUBBULL"
+abilities = ["intimidate","run_away"]
 types = [
     "normal"
 ]
@@ -24662,6 +24871,7 @@ hms = [
 ]
 id = 210
 label = "GRANBULL"
+abilities = ["intimidate","quick_feet"]
 types = [
     "normal"
 ]
@@ -24804,6 +25014,7 @@ hms = [
 ]
 id = 211
 label = "QWILFISH"
+abilities = ["poison_point","swift_swim"]
 types = [
     "water",
     "poison"
@@ -24937,6 +25148,7 @@ hms = [
 ]
 id = 212
 label = "SCIZOR"
+abilities = ["swarm","technician"]
 types = [
     "bug",
     "steel"
@@ -25078,6 +25290,7 @@ hms = [
 ]
 id = 213
 label = "SHUCKLE"
+abilities = ["sturdy","gluttony"]
 types = [
     "bug",
     "rock"
@@ -25177,6 +25390,7 @@ hms = [
 ]
 id = 214
 label = "HERACROSS"
+abilities = ["swarm","guts"]
 types = [
     "bug",
     "fighting"
@@ -25298,6 +25512,7 @@ hms = [
 ]
 id = 215
 label = "SNEASEL"
+abilities = ["inner_focus","keen_eye"]
 types = [
     "dark",
     "ice"
@@ -25424,6 +25639,7 @@ hms = [
 ]
 id = 216
 label = "TEDDIURSA"
+abilities = ["pickup","quick_feet"]
 types = [
     "normal"
 ]
@@ -25547,6 +25763,7 @@ hms = [
 ]
 id = 217
 label = "URSARING"
+abilities = ["guts","quick_feet"]
 types = [
     "normal"
 ]
@@ -25679,6 +25896,7 @@ hms = [
 ]
 id = 218
 label = "SLUGMA"
+abilities = ["magma_armor","flame_body"]
 types = [
     "fire"
 ]
@@ -25782,6 +26000,7 @@ hms = [
 ]
 id = 219
 label = "MAGCARGO"
+abilities = ["magma_armor","flame_body"]
 types = [
     "fire",
     "rock"
@@ -25909,6 +26128,7 @@ hms = [
 ]
 id = 220
 label = "SWINUB"
+abilities = ["oblivious","snow_cloak"]
 types = [
     "ice",
     "ground"
@@ -26021,6 +26241,7 @@ hms = [
 ]
 id = 221
 label = "PILOSWINE"
+abilities = ["oblivious","snow_cloak"]
 types = [
     "ice",
     "ground"
@@ -26160,6 +26381,7 @@ hms = [
 ]
 id = 222
 label = "CORSOLA"
+abilities = ["hustle","natural_cure"]
 types = [
     "water",
     "rock"
@@ -26284,6 +26506,7 @@ hms = [
 ]
 id = 223
 label = "REMORAID"
+abilities = ["hustle","sniper"]
 types = [
     "water"
 ]
@@ -26387,6 +26610,7 @@ hms = [
 ]
 id = 224
 label = "OCTILLERY"
+abilities = ["suction_cups","sniper"]
 types = [
     "water"
 ]
@@ -26522,6 +26746,7 @@ hms = [
 ]
 id = 225
 label = "DELIBIRD"
+abilities = ["vital_spirit","hustle"]
 types = [
     "ice",
     "flying"
@@ -26585,6 +26810,7 @@ hms = [
 ]
 id = 226
 label = "MANTINE"
+abilities = ["swift_swim","water_absorb"]
 types = [
     "water",
     "flying"
@@ -26728,6 +26954,7 @@ hms = [
 ]
 id = 227
 label = "SKARMORY"
+abilities = ["keen_eye","sturdy"]
 types = [
     "steel",
     "flying"
@@ -26848,6 +27075,7 @@ hms = [
 ]
 id = 228
 label = "HOUNDOUR"
+abilities = ["early_bird","flash_fire"]
 types = [
     "dark",
     "fire"
@@ -26967,6 +27195,7 @@ hms = [
 ]
 id = 229
 label = "HOUNDOOM"
+abilities = ["early_bird","flash_fire"]
 types = [
     "dark",
     "fire"
@@ -27106,6 +27335,7 @@ hms = [
 ]
 id = 230
 label = "KINGDRA"
+abilities = ["swift_swim","sniper"]
 types = [
     "water",
     "dragon"
@@ -27230,6 +27460,7 @@ hms = [
 ]
 id = 231
 label = "PHANPY"
+abilities = ["pickup"]
 types = [
     "ground"
 ]
@@ -27335,6 +27566,7 @@ hms = [
 ]
 id = 232
 label = "DONPHAN"
+abilities = ["sturdy"]
 types = [
     "ground"
 ]
@@ -27465,6 +27697,7 @@ hms = [
 ]
 id = 233
 label = "PORYGON2"
+abilities = ["trace","download"]
 types = [
     "normal"
 ]
@@ -27597,6 +27830,7 @@ hms = [
 ]
 id = 234
 label = "STANTLER"
+abilities = ["intimidate","frisk"]
 types = [
     "normal"
 ]
@@ -27720,6 +27954,7 @@ regional = true
 [smeargle]
 id = 235
 label = "SMEARGLE"
+abilities = ["own_tempo","technician"]
 types = [
     "normal"
 ]
@@ -27776,6 +28011,7 @@ hms = [
 ]
 id = 236
 label = "TYROGUE"
+abilities = ["guts","steadfast"]
 types = [
     "fighting"
 ]
@@ -27842,6 +28078,7 @@ hms = [
 ]
 id = 237
 label = "HITMONTOP"
+abilities = ["intimidate","technician"]
 types = [
     "fighting"
 ]
@@ -27960,6 +28197,7 @@ hms = [
 ]
 id = 238
 label = "SMOOCHUM"
+abilities = ["oblivious","forewarn"]
 types = [
     "ice",
     "psychic"
@@ -28084,6 +28322,7 @@ hms = [
 ]
 id = 239
 label = "ELEKID"
+abilities = ["static"]
 types = [
     "electric"
 ]
@@ -28190,6 +28429,7 @@ hms = [
 ]
 id = 240
 label = "MAGBY"
+abilities = ["flame_body"]
 types = [
     "fire"
 ]
@@ -28293,6 +28533,7 @@ hms = [
 ]
 id = 241
 label = "MILTANK"
+abilities = ["thick_fat","scrappy"]
 types = [
     "normal"
 ]
@@ -28419,6 +28660,7 @@ hms = [
 ]
 id = 242
 label = "BLISSEY"
+abilities = ["natural_cure","serene_grace"]
 types = [
     "normal"
 ]
@@ -28572,6 +28814,7 @@ hms = [
 id = 243
 legendary = true
 label = "RAIKOU"
+abilities = ["pressure"]
 types = [
     "electric"
 ]
@@ -28690,6 +28933,7 @@ hms = [
 id = 244
 legendary = true
 label = "ENTEI"
+abilities = ["pressure"]
 types = [
     "fire"
 ]
@@ -28808,6 +29052,7 @@ hms = [
 id = 245
 legendary = true
 label = "SUICUNE"
+abilities = ["pressure"]
 types = [
     "water"
 ]
@@ -28923,6 +29168,7 @@ hms = [
 ]
 id = 246
 label = "LARVITAR"
+abilities = ["guts"]
 types = [
     "rock",
     "ground"
@@ -29034,6 +29280,7 @@ hms = [
 ]
 id = 247
 label = "PUPITAR"
+abilities = ["shed_skin"]
 types = [
     "rock",
     "ground"
@@ -29164,6 +29411,7 @@ hms = [
 ]
 id = 248
 label = "TYRANITAR"
+abilities = ["sand_stream"]
 types = [
     "rock",
     "dark"
@@ -29335,6 +29583,7 @@ hms = [
 id = 249
 legendary = true
 label = "LUGIA"
+abilities = ["pressure"]
 types = [
     "psychic",
     "flying"
@@ -29487,6 +29736,7 @@ hms = [
 id = 250
 legendary = true
 label = "HO-OH"
+abilities = ["pressure"]
 types = [
     "fire",
     "flying"
@@ -29630,6 +29880,7 @@ hms = [
 id = 251
 legendary = true
 label = "CELEBI"
+abilities = ["natural_cure"]
 types = [
     "psychic",
     "grass"
@@ -29768,6 +30019,7 @@ hms = [
 ]
 id = 252
 label = "TREECKO"
+abilities = ["overgrow"]
 types = [
     "grass"
 ]
@@ -29880,6 +30132,7 @@ hms = [
 ]
 id = 253
 label = "GROVYLE"
+abilities = ["overgrow"]
 types = [
     "grass"
 ]
@@ -30012,6 +30265,7 @@ hms = [
 ]
 id = 254
 label = "SCEPTILE"
+abilities = ["overgrow"]
 types = [
     "grass"
 ]
@@ -30154,6 +30408,7 @@ hms = [
 ]
 id = 255
 label = "TORCHIC"
+abilities = ["blaze"]
 types = [
     "fire"
 ]
@@ -30251,6 +30506,7 @@ hms = [
 ]
 id = 256
 label = "COMBUSKEN"
+abilities = ["blaze"]
 types = [
     "fire",
     "fighting"
@@ -30382,6 +30638,7 @@ hms = [
 ]
 id = 257
 label = "BLAZIKEN"
+abilities = ["blaze"]
 types = [
     "fire",
     "fighting"
@@ -30531,6 +30788,7 @@ hms = [
 ]
 id = 258
 label = "MUDKIP"
+abilities = ["torrent"]
 types = [
     "water"
 ]
@@ -30636,6 +30894,7 @@ hms = [
 ]
 id = 259
 label = "MARSHTOMP"
+abilities = ["torrent"]
 types = [
     "water",
     "ground"
@@ -30765,6 +31024,7 @@ hms = [
 ]
 id = 260
 label = "SWAMPERT"
+abilities = ["torrent"]
 types = [
     "water",
     "ground"
@@ -30901,6 +31161,7 @@ hms = [
 ]
 id = 261
 label = "POOCHYENA"
+abilities = ["run_away","quick_feet"]
 types = [
     "dark"
 ]
@@ -31010,6 +31271,7 @@ hms = [
 ]
 id = 262
 label = "MIGHTYENA"
+abilities = ["intimidate","quick_feet"]
 types = [
     "dark"
 ]
@@ -31140,6 +31402,7 @@ hms = [
 ]
 id = 263
 label = "ZIGZAGOON"
+abilities = ["pickup","gluttony"]
 types = [
     "normal"
 ]
@@ -31257,6 +31520,7 @@ hms = [
 ]
 id = 264
 label = "LINOONE"
+abilities = ["pickup","gluttony"]
 types = [
     "normal"
 ]
@@ -31388,6 +31652,7 @@ level = 20
 [wurmple]
 id = 265
 label = "WURMPLE"
+abilities = ["shield_dust"]
 types = [
     "bug"
 ]
@@ -31419,6 +31684,7 @@ tutor_learnset = [
 [silcoon]
 id = 266
 label = "SILCOON"
+abilities = ["shed_skin"]
 types = [
     "bug"
 ]
@@ -31450,6 +31716,7 @@ hms = [
 ]
 id = 267
 label = "BEAUTIFLY"
+abilities = ["swarm"]
 types = [
     "bug",
     "flying"
@@ -31553,6 +31820,7 @@ level = 10
 [cascoon]
 id = 268
 label = "CASCOON"
+abilities = ["shed_skin"]
 types = [
     "bug"
 ]
@@ -31584,6 +31852,7 @@ hms = [
 ]
 id = 269
 label = "DUSTOX"
+abilities = ["shield_dust"]
 types = [
     "bug",
     "poison"
@@ -31693,6 +31962,7 @@ hms = [
 ]
 id = 270
 label = "LOTAD"
+abilities = ["swift_swim","rain_dish"]
 types = [
     "water",
     "grass"
@@ -31796,6 +32066,7 @@ hms = [
 ]
 id = 271
 label = "LOMBRE"
+abilities = ["swift_swim","rain_dish"]
 types = [
     "water",
     "grass"
@@ -31913,6 +32184,7 @@ hms = [
 ]
 id = 272
 label = "LUDICOLO"
+abilities = ["swift_swim","rain_dish"]
 types = [
     "water",
     "grass"
@@ -32001,6 +32273,7 @@ hms = [
 ]
 id = 273
 label = "SEEDOT"
+abilities = ["chlorophyll","early_bird"]
 types = [
     "grass"
 ]
@@ -32082,6 +32355,7 @@ hms = [
 ]
 id = 274
 label = "NUZLEAF"
+abilities = ["chlorophyll","early_bird"]
 types = [
     "grass",
     "dark"
@@ -32200,6 +32474,7 @@ hms = [
 ]
 id = 275
 label = "SHIFTRY"
+abilities = ["chlorophyll","early_bird"]
 types = [
     "grass",
     "dark"
@@ -32304,6 +32579,7 @@ hms = [
 ]
 id = 276
 label = "TAILLOW"
+abilities = ["guts"]
 types = [
     "normal",
     "flying"
@@ -32394,6 +32670,7 @@ hms = [
 ]
 id = 277
 label = "SWELLOW"
+abilities = ["guts"]
 types = [
     "normal",
     "flying"
@@ -32504,6 +32781,7 @@ hms = [
 ]
 id = 278
 label = "WINGULL"
+abilities = ["keen_eye"]
 types = [
     "water",
     "flying"
@@ -32610,6 +32888,7 @@ hms = [
 ]
 id = 279
 label = "PELIPPER"
+abilities = ["keen_eye"]
 types = [
     "water",
     "flying"
@@ -32746,6 +33025,7 @@ hms = [
 ]
 id = 280
 label = "RALTS"
+abilities = ["synchronize","trace"]
 types = [
     "psychic"
 ]
@@ -32868,6 +33148,7 @@ hms = [
 ]
 id = 281
 label = "KIRLIA"
+abilities = ["synchronize","trace"]
 types = [
     "psychic"
 ]
@@ -33007,6 +33288,7 @@ hms = [
 ]
 id = 282
 label = "GARDEVOIR"
+abilities = ["synchronize","trace"]
 types = [
     "psychic"
 ]
@@ -33155,6 +33437,7 @@ hms = [
 ]
 id = 283
 label = "SURSKIT"
+abilities = ["swift_swim"]
 types = [
     "bug",
     "water"
@@ -33242,6 +33525,7 @@ hms = [
 ]
 id = 284
 label = "MASQUERAIN"
+abilities = ["intimidate"]
 types = [
     "bug",
     "flying"
@@ -33369,6 +33653,7 @@ hms = [
 ]
 id = 285
 label = "SHROOMISH"
+abilities = ["effect_spore","poison_heal"]
 types = [
     "grass"
 ]
@@ -33469,6 +33754,7 @@ hms = [
 ]
 id = 286
 label = "BRELOOM"
+abilities = ["effect_spore","poison_heal"]
 types = [
     "grass",
     "fighting"
@@ -33607,6 +33893,7 @@ hms = [
 ]
 id = 287
 label = "SLAKOTH"
+abilities = ["truant"]
 types = [
     "normal"
 ]
@@ -33708,6 +33995,7 @@ hms = [
 ]
 id = 288
 label = "VIGOROTH"
+abilities = ["vital_spirit"]
 types = [
     "normal"
 ]
@@ -33831,6 +34119,7 @@ hms = [
 ]
 id = 289
 label = "SLAKING"
+abilities = ["truant"]
 types = [
     "normal"
 ]
@@ -33967,6 +34256,7 @@ hms = [
 ]
 id = 290
 label = "NINCADA"
+abilities = ["compoundeyes"]
 types = [
     "bug",
     "ground"
@@ -34055,6 +34345,7 @@ hms = [
 ]
 id = 291
 label = "NINJASK"
+abilities = ["speed_boost"]
 types = [
     "bug",
     "flying"
@@ -34189,6 +34480,7 @@ hms = [
 ]
 id = 292
 label = "SHEDINJA"
+abilities = ["wonder_guard"]
 types = [
     "bug",
     "ghost"
@@ -34294,6 +34586,7 @@ level = 20
 [whismur]
 id = 293
 label = "WHISMUR"
+abilities = ["soundproof"]
 types = [
     "normal"
 ]
@@ -34393,6 +34686,7 @@ hms = [
 ]
 id = 294
 label = "LOUDRED"
+abilities = ["soundproof"]
 types = [
     "normal"
 ]
@@ -34524,6 +34818,7 @@ hms = [
 ]
 id = 295
 label = "EXPLOUD"
+abilities = ["soundproof"]
 types = [
     "normal"
 ]
@@ -34680,6 +34975,7 @@ hms = [
 ]
 id = 296
 label = "MAKUHITA"
+abilities = ["thick_fat","guts"]
 types = [
     "fighting"
 ]
@@ -34804,6 +35100,7 @@ hms = [
 ]
 id = 297
 label = "HARIYAMA"
+abilities = ["thick_fat","guts"]
 types = [
     "fighting"
 ]
@@ -34949,6 +35246,7 @@ hms = [
 ]
 id = 298
 label = "AZURILL"
+abilities = ["thick_fat","huge_power"]
 types = [
     "normal"
 ]
@@ -35021,6 +35319,7 @@ hms = [
 ]
 id = 299
 label = "NOSEPASS"
+abilities = ["sturdy","magnet_pull"]
 types = [
     "rock"
 ]
@@ -35139,6 +35438,7 @@ hms = [
 ]
 id = 300
 label = "SKITTY"
+abilities = ["cute_charm","normalize"]
 types = [
     "normal"
 ]
@@ -35273,6 +35573,7 @@ hms = [
 ]
 id = 301
 label = "DELCATTY"
+abilities = ["cute_charm","normalize"]
 types = [
     "normal"
 ]
@@ -35362,6 +35663,7 @@ hms = [
 ]
 id = 302
 label = "SABLEYE"
+abilities = ["keen_eye","stall"]
 types = [
     "dark",
     "ghost"
@@ -35514,6 +35816,7 @@ hms = [
 ]
 id = 303
 label = "MAWILE"
+abilities = ["hyper_cutter","intimidate"]
 types = [
     "steel"
 ]
@@ -35644,6 +35947,7 @@ hms = [
 ]
 id = 304
 label = "ARON"
+abilities = ["sturdy","rock_head"]
 types = [
     "steel",
     "rock"
@@ -35764,6 +36068,7 @@ hms = [
 ]
 id = 305
 label = "LAIRON"
+abilities = ["sturdy","rock_head"]
 types = [
     "steel",
     "rock"
@@ -35905,6 +36210,7 @@ hms = [
 ]
 id = 306
 label = "AGGRON"
+abilities = ["sturdy","rock_head"]
 types = [
     "steel",
     "rock"
@@ -36072,6 +36378,7 @@ hms = [
 ]
 id = 307
 label = "MEDITITE"
+abilities = ["pure_power"]
 types = [
     "fighting",
     "psychic"
@@ -36201,6 +36508,7 @@ hms = [
 ]
 id = 308
 label = "MEDICHAM"
+abilities = ["pure_power"]
 types = [
     "fighting",
     "psychic"
@@ -36361,6 +36669,7 @@ hms = [
 ]
 id = 309
 label = "ELECTRIKE"
+abilities = ["static","lightningrod"]
 types = [
     "electric"
 ]
@@ -36464,6 +36773,7 @@ hms = [
 ]
 id = 310
 label = "MANECTRIC"
+abilities = ["static","lightningrod"]
 types = [
     "electric"
 ]
@@ -36590,6 +36900,7 @@ hms = [
 ]
 id = 311
 label = "PLUSLE"
+abilities = ["plus"]
 types = [
     "electric"
 ]
@@ -36708,6 +37019,7 @@ hms = [
 ]
 id = 312
 label = "MINUN"
+abilities = ["minus"]
 types = [
     "electric"
 ]
@@ -36826,6 +37138,7 @@ hms = [
 ]
 id = 313
 label = "VOLBEAT"
+abilities = ["illuminate","swarm"]
 types = [
     "bug"
 ]
@@ -36945,6 +37258,7 @@ hms = [
 ]
 id = 314
 label = "ILLUMISE"
+abilities = ["oblivious","tinted_lens"]
 types = [
     "bug"
 ]
@@ -37060,6 +37374,7 @@ hms = [
 ]
 id = 315
 label = "ROSELIA"
+abilities = ["natural_cure","poison_point"]
 types = [
     "grass",
     "poison"
@@ -37182,6 +37497,7 @@ hms = [
 ]
 id = 316
 label = "GULPIN"
+abilities = ["liquid_ooze","sticky_hold"]
 types = [
     "poison"
 ]
@@ -37295,6 +37611,7 @@ hms = [
 ]
 id = 317
 label = "SWALOT"
+abilities = ["liquid_ooze","sticky_hold"]
 types = [
     "poison"
 ]
@@ -37434,6 +37751,7 @@ hms = [
 ]
 id = 318
 label = "CARVANHA"
+abilities = ["rough_skin"]
 types = [
     "water",
     "dark"
@@ -37546,6 +37864,7 @@ hms = [
 ]
 id = 319
 label = "SHARPEDO"
+abilities = ["rough_skin"]
 types = [
     "water",
     "dark"
@@ -37694,6 +38013,7 @@ hms = [
 ]
 id = 320
 label = "WAILMER"
+abilities = ["water_veil","oblivious"]
 types = [
     "water"
 ]
@@ -37806,6 +38126,7 @@ hms = [
 ]
 id = 321
 label = "WAILORD"
+abilities = ["water_veil","oblivious"]
 types = [
     "water"
 ]
@@ -37936,6 +38257,7 @@ hms = [
 ]
 id = 322
 label = "NUMEL"
+abilities = ["oblivious","simple"]
 types = [
     "fire",
     "ground"
@@ -38035,6 +38357,7 @@ hms = [
 ]
 id = 323
 label = "CAMERUPT"
+abilities = ["magma_armor","solid_rock"]
 types = [
     "fire",
     "ground"
@@ -38160,6 +38483,7 @@ hms = [
 ]
 id = 324
 label = "TORKOAL"
+abilities = ["white_smoke"]
 types = [
     "fire"
 ]
@@ -38276,6 +38600,7 @@ hms = [
 ]
 id = 325
 label = "SPOINK"
+abilities = ["thick_fat","own_tempo"]
 types = [
     "psychic"
 ]
@@ -38398,6 +38723,7 @@ hms = [
 ]
 id = 326
 label = "GRUMPIG"
+abilities = ["thick_fat","own_tempo"]
 types = [
     "psychic"
 ]
@@ -38551,6 +38877,7 @@ hms = [
 ]
 id = 327
 label = "SPINDA"
+abilities = ["own_tempo","tangled_feet"]
 types = [
     "normal"
 ]
@@ -38675,6 +39002,7 @@ hms = [
 ]
 id = 328
 label = "TRAPINCH"
+abilities = ["hyper_cutter","arena_trap"]
 types = [
     "ground"
 ]
@@ -38772,6 +39100,7 @@ hms = [
 ]
 id = 329
 label = "VIBRAVA"
+abilities = ["levitate","levitate"]
 types = [
     "ground",
     "dragon"
@@ -38887,6 +39216,7 @@ hms = [
 ]
 id = 330
 label = "FLYGON"
+abilities = ["levitate","levitate"]
 types = [
     "ground",
     "dragon"
@@ -39014,6 +39344,7 @@ hms = [
 ]
 id = 331
 label = "CACNEA"
+abilities = ["sand_veil"]
 types = [
     "grass"
 ]
@@ -39140,6 +39471,7 @@ hms = [
 ]
 id = 332
 label = "CACTURNE"
+abilities = ["sand_veil"]
 types = [
     "grass",
     "dark"
@@ -39287,6 +39619,7 @@ hms = [
 ]
 id = 333
 label = "SWABLU"
+abilities = ["natural_cure"]
 types = [
     "normal",
     "flying"
@@ -39397,6 +39730,7 @@ hms = [
 ]
 id = 334
 label = "ALTARIA"
+abilities = ["natural_cure"]
 types = [
     "dragon",
     "flying"
@@ -39542,6 +39876,7 @@ hms = [
 ]
 id = 335
 label = "ZANGOOSE"
+abilities = ["immunity"]
 types = [
     "normal"
 ]
@@ -39677,6 +40012,7 @@ hms = [
 ]
 id = 336
 label = "SEVIPER"
+abilities = ["shed_skin"]
 types = [
     "poison"
 ]
@@ -39784,6 +40120,7 @@ hms = [
 ]
 id = 337
 label = "LUNATONE"
+abilities = ["levitate"]
 types = [
     "rock",
     "psychic"
@@ -39908,6 +40245,7 @@ hms = [
 ]
 id = 338
 label = "SOLROCK"
+abilities = ["levitate"]
 types = [
     "rock",
     "psychic"
@@ -40038,6 +40376,7 @@ hms = [
 ]
 id = 339
 label = "BARBOACH"
+abilities = ["oblivious","anticipation"]
 types = [
     "water",
     "ground"
@@ -40147,6 +40486,7 @@ hms = [
 ]
 id = 340
 label = "WHISCASH"
+abilities = ["oblivious","anticipation"]
 types = [
     "water",
     "ground"
@@ -40283,6 +40623,7 @@ hms = [
 ]
 id = 341
 label = "CORPHISH"
+abilities = ["hyper_cutter","shell_armor"]
 types = [
     "water"
 ]
@@ -40399,6 +40740,7 @@ hms = [
 ]
 id = 342
 label = "CRAWDAUNT"
+abilities = ["hyper_cutter","shell_armor"]
 types = [
     "water",
     "dark"
@@ -40538,6 +40880,7 @@ hms = [
 ]
 id = 343
 label = "BALTOY"
+abilities = ["levitate"]
 types = [
     "ground",
     "psychic"
@@ -40664,6 +41007,7 @@ hms = [
 ]
 id = 344
 label = "CLAYDOL"
+abilities = ["levitate"]
 types = [
     "ground",
     "psychic"
@@ -40812,6 +41156,7 @@ hms = [
 ]
 id = 345
 label = "LILEEP"
+abilities = ["suction_cups"]
 types = [
     "rock",
     "grass"
@@ -40923,6 +41268,7 @@ hms = [
 ]
 id = 346
 label = "CRADILY"
+abilities = ["suction_cups"]
 types = [
     "rock",
     "grass"
@@ -41052,6 +41398,7 @@ hms = [
 ]
 id = 347
 label = "ANORITH"
+abilities = ["battle_armor"]
 types = [
     "rock",
     "bug"
@@ -41157,6 +41504,7 @@ hms = [
 ]
 id = 348
 label = "ARMALDO"
+abilities = ["battle_armor"]
 types = [
     "rock",
     "bug"
@@ -41285,6 +41633,7 @@ hms = [
 ]
 id = 349
 label = "FEEBAS"
+abilities = ["swift_swim"]
 types = [
     "water"
 ]
@@ -41340,6 +41689,7 @@ hms = [
 ]
 id = 350
 label = "MILOTIC"
+abilities = ["marvel_scale"]
 types = [
     "water"
 ]
@@ -41453,6 +41803,7 @@ hms = [
 ]
 id = 351
 label = "CASTFORM"
+abilities = ["forecast"]
 types = [
     "normal"
 ]
@@ -41546,6 +41897,7 @@ hms = [
 ]
 id = 352
 label = "KECLEON"
+abilities = ["color_change"]
 types = [
     "normal"
 ]
@@ -41698,6 +42050,7 @@ hms = [
 ]
 id = 353
 label = "SHUPPET"
+abilities = ["insomnia","frisk"]
 types = [
     "ghost"
 ]
@@ -41819,6 +42172,7 @@ hms = [
 ]
 id = 354
 label = "BANETTE"
+abilities = ["insomnia","frisk"]
 types = [
     "ghost"
 ]
@@ -41962,6 +42316,7 @@ hms = [
 ]
 id = 355
 label = "DUSKULL"
+abilities = ["levitate"]
 types = [
     "ghost"
 ]
@@ -42079,6 +42434,7 @@ hms = [
 ]
 id = 356
 label = "DUSCLOPS"
+abilities = ["pressure"]
 types = [
     "ghost"
 ]
@@ -42242,6 +42598,7 @@ hms = [
 ]
 id = 357
 label = "TROPIUS"
+abilities = ["chlorophyll","solar_power"]
 types = [
     "grass",
     "flying"
@@ -42359,6 +42716,7 @@ hms = [
 ]
 id = 358
 label = "CHIMECHO"
+abilities = ["levitate"]
 types = [
     "psychic"
 ]
@@ -42485,6 +42843,7 @@ hms = [
 ]
 id = 359
 label = "ABSOL"
+abilities = ["pressure","super_luck"]
 types = [
     "dark"
 ]
@@ -42637,6 +42996,7 @@ tutor_learnset = [
 [wynaut]
 id = 360
 label = "WYNAUT"
+abilities = ["shadow_tag"]
 types = [
     "psychic"
 ]
@@ -42679,6 +43039,7 @@ hms = [
 ]
 id = 361
 label = "SNORUNT"
+abilities = ["inner_focus","ice_body"]
 types = [
     "ice"
 ]
@@ -42775,6 +43136,7 @@ hms = [
 ]
 id = 362
 label = "GLALIE"
+abilities = ["inner_focus","ice_body"]
 types = [
     "ice"
 ]
@@ -42904,6 +43266,7 @@ hms = [
 ]
 id = 363
 label = "SPHEAL"
+abilities = ["thick_fat","ice_body"]
 types = [
     "ice",
     "water"
@@ -43012,6 +43375,7 @@ hms = [
 ]
 id = 364
 label = "SEALEO"
+abilities = ["thick_fat","ice_body"]
 types = [
     "ice",
     "water"
@@ -43130,6 +43494,7 @@ hms = [
 ]
 id = 365
 label = "WALREIN"
+abilities = ["thick_fat","ice_body"]
 types = [
     "ice",
     "water"
@@ -43260,6 +43625,7 @@ hms = [
 ]
 id = 366
 label = "CLAMPERL"
+abilities = ["shell_armor"]
 types = [
     "water"
 ]
@@ -43320,6 +43686,7 @@ hms = [
 ]
 id = 367
 label = "HUNTAIL"
+abilities = ["swift_swim"]
 types = [
     "water"
 ]
@@ -43426,6 +43793,7 @@ hms = [
 ]
 id = 368
 label = "GOREBYSS"
+abilities = ["swift_swim"]
 types = [
     "water"
 ]
@@ -43534,6 +43902,7 @@ hms = [
 ]
 id = 369
 label = "RELICANTH"
+abilities = ["swift_swim","rock_head"]
 types = [
     "water",
     "rock"
@@ -43648,6 +44017,7 @@ hms = [
 ]
 id = 370
 label = "LUVDISC"
+abilities = ["swift_swim"]
 types = [
     "water"
 ]
@@ -43747,6 +44117,7 @@ hms = [
 ]
 id = 371
 label = "BAGON"
+abilities = ["rock_head"]
 types = [
     "dragon"
 ]
@@ -43848,6 +44219,7 @@ hms = [
 ]
 id = 372
 label = "SHELGON"
+abilities = ["rock_head"]
 types = [
     "dragon"
 ]
@@ -43973,6 +44345,7 @@ hms = [
 ]
 id = 373
 label = "SALAMENCE"
+abilities = ["intimidate"]
 types = [
     "dragon",
     "flying"
@@ -44117,6 +44490,7 @@ level = 50
 [beldum]
 id = 374
 label = "BELDUM"
+abilities = ["clear_body"]
 types = [
     "steel",
     "psychic"
@@ -44144,6 +44518,7 @@ hms = [
 ]
 id = 375
 label = "METANG"
+abilities = ["clear_body"]
 types = [
     "steel",
     "psychic"
@@ -44281,6 +44656,7 @@ hms = [
 ]
 id = 376
 label = "METAGROSS"
+abilities = ["clear_body"]
 types = [
     "steel",
     "psychic"
@@ -44424,6 +44800,7 @@ hms = [
 id = 377
 legendary = true
 label = "REGIROCK"
+abilities = ["clear_body"]
 types = [
     "rock"
 ]
@@ -44546,6 +44923,7 @@ hms = [
 id = 378
 legendary = true
 label = "REGICE"
+abilities = ["clear_body"]
 types = [
     "ice"
 ]
@@ -44668,6 +45046,7 @@ hms = [
 id = 379
 legendary = true
 label = "REGISTEEL"
+abilities = ["clear_body"]
 types = [
     "steel"
 ]
@@ -44802,6 +45181,7 @@ hms = [
 id = 380
 legendary = true
 label = "LATIAS"
+abilities = ["levitate"]
 types = [
     "dragon",
     "psychic"
@@ -44949,6 +45329,7 @@ hms = [
 id = 381
 legendary = true
 label = "LATIOS"
+abilities = ["levitate"]
 types = [
     "dragon",
     "psychic"
@@ -45093,6 +45474,7 @@ hms = [
 id = 382
 legendary = true
 label = "KYOGRE"
+abilities = ["drizzle"]
 types = [
     "water"
 ]
@@ -45212,6 +45594,7 @@ hms = [
 id = 383
 legendary = true
 label = "GROUDON"
+abilities = ["drought"]
 types = [
     "ground"
 ]
@@ -45345,6 +45728,7 @@ hms = [
 id = 384
 legendary = true
 label = "RAYQUAZA"
+abilities = ["air_lock"]
 types = [
     "dragon",
     "flying"
@@ -45479,6 +45863,7 @@ hms = [
 id = 385
 legendary = true
 label = "JIRACHI"
+abilities = ["serene_grace"]
 types = [
     "steel",
     "psychic"
@@ -45628,6 +46013,7 @@ hms = [
 id = 386
 legendary = true
 label = "DEOXYS"
+abilities = ["pressure"]
 types = [
     "psychic"
 ]
@@ -45775,6 +46161,7 @@ hms = [
 ]
 id = 387
 label = "TURTWIG"
+abilities = ["overgrow"]
 types = [
     "grass"
 ]
@@ -45880,6 +46267,7 @@ hms = [
 ]
 id = 388
 label = "GROTLE"
+abilities = ["overgrow"]
 types = [
     "grass"
 ]
@@ -45994,6 +46382,7 @@ hms = [
 ]
 id = 389
 label = "TORTERRA"
+abilities = ["overgrow"]
 types = [
     "grass",
     "ground"
@@ -46136,6 +46525,7 @@ hms = [
 ]
 id = 390
 label = "CHIMCHAR"
+abilities = ["blaze"]
 types = [
     "fire"
 ]
@@ -46253,6 +46643,7 @@ hms = [
 ]
 id = 391
 label = "MONFERNO"
+abilities = ["blaze"]
 types = [
     "fire",
     "fighting"
@@ -46387,6 +46778,7 @@ hms = [
 ]
 id = 392
 label = "INFERNAPE"
+abilities = ["blaze"]
 types = [
     "fire",
     "fighting"
@@ -46532,6 +46924,7 @@ hms = [
 ]
 id = 393
 label = "PIPLUP"
+abilities = ["torrent"]
 types = [
     "water"
 ]
@@ -46641,6 +47034,7 @@ hms = [
 ]
 id = 394
 label = "PRINPLUP"
+abilities = ["torrent"]
 types = [
     "water"
 ]
@@ -46765,6 +47159,7 @@ hms = [
 ]
 id = 395
 label = "EMPOLEON"
+abilities = ["torrent"]
 types = [
     "water",
     "steel"
@@ -46904,6 +47299,7 @@ hms = [
 ]
 id = 396
 label = "STARLY"
+abilities = ["keen_eye"]
 types = [
     "normal",
     "flying"
@@ -46998,6 +47394,7 @@ hms = [
 ]
 id = 397
 label = "STARAVIA"
+abilities = ["intimidate"]
 types = [
     "normal",
     "flying"
@@ -47101,6 +47498,7 @@ hms = [
 ]
 id = 398
 label = "STARAPTOR"
+abilities = ["intimidate"]
 types = [
     "normal",
     "flying"
@@ -47216,6 +47614,7 @@ hms = [
 ]
 id = 399
 label = "BIDOOF"
+abilities = ["simple","unaware"]
 types = [
     "normal"
 ]
@@ -47330,6 +47729,7 @@ hms = [
 ]
 id = 400
 label = "BIBAREL"
+abilities = ["simple","unaware"]
 types = [
     "normal",
     "water"
@@ -47455,6 +47855,7 @@ level = 15
 [kricketot]
 id = 401
 label = "KRICKETOT"
+abilities = ["shed_skin"]
 types = [
     "bug"
 ]
@@ -47491,6 +47892,7 @@ hms = [
 ]
 id = 402
 label = "KRICKETUNE"
+abilities = ["swarm"]
 types = [
     "bug"
 ]
@@ -47601,6 +48003,7 @@ hms = [
 ]
 id = 403
 label = "SHINX"
+abilities = ["rivalry","intimidate"]
 types = [
     "electric"
 ]
@@ -47696,6 +48099,7 @@ hms = [
 ]
 id = 404
 label = "LUXIO"
+abilities = ["rivalry","intimidate"]
 types = [
     "electric"
 ]
@@ -47800,6 +48204,7 @@ hms = [
 ]
 id = 405
 label = "LUXRAY"
+abilities = ["rivalry","intimidate"]
 types = [
     "electric"
 ]
@@ -47911,6 +48316,7 @@ hms = [
 ]
 id = 406
 label = "BUDEW"
+abilities = ["natural_cure","poison_point"]
 types = [
     "grass",
     "poison"
@@ -47988,6 +48394,7 @@ hms = [
 ]
 id = 407
 label = "ROSERADE"
+abilities = ["natural_cure","poison_point"]
 types = [
     "grass",
     "poison"
@@ -48070,6 +48477,7 @@ hms = [
 ]
 id = 408
 label = "CRANIDOS"
+abilities = ["mold_breaker"]
 types = [
     "rock"
 ]
@@ -48188,6 +48596,7 @@ hms = [
 ]
 id = 409
 label = "RAMPARDOS"
+abilities = ["mold_breaker"]
 types = [
     "rock"
 ]
@@ -48319,6 +48728,7 @@ hms = [
 ]
 id = 410
 label = "SHIELDON"
+abilities = ["sturdy"]
 types = [
     "rock",
     "steel"
@@ -48427,6 +48837,7 @@ hms = [
 ]
 id = 411
 label = "BASTIODON"
+abilities = ["sturdy"]
 types = [
     "rock",
     "steel"
@@ -48554,6 +48965,7 @@ level = 30
 [burmy]
 id = 412
 label = "BURMY"
+abilities = ["shed_skin"]
 types = [
     "bug"
 ]
@@ -48588,6 +49000,7 @@ hms = [
 ]
 id = 413
 label = "WORMADAM"
+abilities = ["anticipation"]
 types = [
     "bug",
     "grass"
@@ -48705,6 +49118,7 @@ hms = [
 ]
 id = 414
 label = "MOTHIM"
+abilities = ["swarm"]
 types = [
     "bug",
     "flying"
@@ -48821,6 +49235,7 @@ level = 20
 [combee]
 id = 415
 label = "COMBEE"
+abilities = ["honey_gather"]
 types = [
     "bug",
     "flying"
@@ -48859,6 +49274,7 @@ hms = [
 ]
 id = 416
 label = "VESPIQUEN"
+abilities = ["pressure"]
 types = [
     "bug",
     "flying"
@@ -48986,6 +49402,7 @@ hms = [
 ]
 id = 417
 label = "PACHIRISU"
+abilities = ["run_away","pickup"]
 types = [
     "electric"
 ]
@@ -49092,6 +49509,7 @@ hms = [
 ]
 id = 418
 label = "BUIZEL"
+abilities = ["swift_swim"]
 types = [
     "water"
 ]
@@ -49191,6 +49609,7 @@ hms = [
 ]
 id = 419
 label = "FLOATZEL"
+abilities = ["swift_swim"]
 types = [
     "water"
 ]
@@ -49312,6 +49731,7 @@ hms = [
 ]
 id = 420
 label = "CHERUBI"
+abilities = ["chlorophyll"]
 types = [
     "grass"
 ]
@@ -49399,6 +49819,7 @@ hms = [
 ]
 id = 421
 label = "CHERRIM"
+abilities = ["flower_gift"]
 types = [
     "grass"
 ]
@@ -49502,6 +49923,7 @@ hms = [
 ]
 id = 422
 label = "SHELLOS"
+abilities = ["sticky_hold","storm_drain"]
 types = [
     "water"
 ]
@@ -49594,6 +50016,7 @@ hms = [
 ]
 id = 423
 label = "GASTRODON"
+abilities = ["sticky_hold","storm_drain"]
 types = [
     "water",
     "ground"
@@ -49712,6 +50135,7 @@ hms = [
 ]
 id = 424
 label = "AMBIPOM"
+abilities = ["technician","pickup"]
 types = [
     "normal"
 ]
@@ -49857,6 +50281,7 @@ hms = [
 ]
 id = 425
 label = "DRIFLOON"
+abilities = ["aftermath","unburden"]
 types = [
     "ghost",
     "flying"
@@ -49980,6 +50405,7 @@ hms = [
 ]
 id = 426
 label = "DRIFBLIM"
+abilities = ["aftermath","unburden"]
 types = [
     "ghost",
     "flying"
@@ -50117,6 +50543,7 @@ hms = [
 ]
 id = 427
 label = "BUNEARY"
+abilities = ["run_away","klutz"]
 types = [
     "normal"
 ]
@@ -50235,6 +50662,7 @@ hms = [
 ]
 id = 428
 label = "LOPUNNY"
+abilities = ["cute_charm","klutz"]
 types = [
     "normal"
 ]
@@ -50372,6 +50800,7 @@ hms = [
 ]
 id = 429
 label = "MISMAGIUS"
+abilities = ["levitate"]
 types = [
     "ghost"
 ]
@@ -50472,6 +50901,7 @@ hms = [
 ]
 id = 430
 label = "HONCHKROW"
+abilities = ["insomnia","super_luck"]
 types = [
     "dark",
     "flying"
@@ -50576,6 +51006,7 @@ hms = [
 ]
 id = 431
 label = "GLAMEOW"
+abilities = ["limber","own_tempo"]
 types = [
     "normal"
 ]
@@ -50686,6 +51117,7 @@ hms = [
 ]
 id = 432
 label = "PURUGLY"
+abilities = ["thick_fat","own_tempo"]
 types = [
     "normal"
 ]
@@ -50816,6 +51248,7 @@ hms = [
 ]
 id = 433
 label = "CHINGLING"
+abilities = ["levitate"]
 types = [
     "psychic"
 ]
@@ -50908,6 +51341,7 @@ hms = [
 ]
 id = 434
 label = "STUNKY"
+abilities = ["stench","aftermath"]
 types = [
     "poison",
     "dark"
@@ -51014,6 +51448,7 @@ hms = [
 ]
 id = 435
 label = "SKUNTANK"
+abilities = ["stench","aftermath"]
 types = [
     "poison",
     "dark"
@@ -51134,6 +51569,7 @@ hms = [
 ]
 id = 436
 label = "BRONZOR"
+abilities = ["levitate","heatproof"]
 types = [
     "steel",
     "psychic"
@@ -51251,6 +51687,7 @@ hms = [
 ]
 id = 437
 label = "BRONZONG"
+abilities = ["levitate","heatproof"]
 types = [
     "steel",
     "psychic"
@@ -51394,6 +51831,7 @@ level = 33
 [bonsly]
 id = 438
 label = "BONSLY"
+abilities = ["sturdy","rock_head"]
 types = [
     "rock"
 ]
@@ -51500,6 +51938,7 @@ hms = [
 ]
 id = 439
 label = "MIME JR."
+abilities = ["soundproof","filter"]
 types = [
     "psychic"
 ]
@@ -51642,6 +52081,7 @@ hms = [
 ]
 id = 440
 label = "HAPPINY"
+abilities = ["natural_cure","serene_grace"]
 types = [
     "normal"
 ]
@@ -51726,6 +52166,7 @@ hms = [
 ]
 id = 441
 label = "CHATOT"
+abilities = ["keen_eye","tangled_feet"]
 types = [
     "normal",
     "flying"
@@ -51828,6 +52269,7 @@ hms = [
 ]
 id = 442
 label = "SPIRITOMB"
+abilities = ["pressure"]
 types = [
     "ghost",
     "dark"
@@ -51945,6 +52387,7 @@ hms = [
 ]
 id = 443
 label = "GIBLE"
+abilities = ["sand_veil"]
 types = [
     "dragon",
     "ground"
@@ -52046,6 +52489,7 @@ hms = [
 ]
 id = 444
 label = "GABITE"
+abilities = ["sand_veil"]
 types = [
     "dragon",
     "ground"
@@ -52159,6 +52603,7 @@ hms = [
 ]
 id = 445
 label = "GARCHOMP"
+abilities = ["sand_veil"]
 types = [
     "dragon",
     "ground"
@@ -52295,6 +52740,7 @@ hms = [
 ]
 id = 446
 label = "MUNCHLAX"
+abilities = ["pickup","thick_fat"]
 types = [
     "normal"
 ]
@@ -52423,6 +52869,7 @@ hms = [
 ]
 id = 447
 label = "RIOLU"
+abilities = ["steadfast","inner_focus"]
 types = [
     "fighting"
 ]
@@ -52525,6 +52972,7 @@ hms = [
 ]
 id = 448
 label = "LUCARIO"
+abilities = ["steadfast","inner_focus"]
 types = [
     "fighting",
     "steel"
@@ -52669,6 +53117,7 @@ hms = [
 ]
 id = 449
 label = "HIPPOPOTAS"
+abilities = ["sand_stream"]
 types = [
     "ground"
 ]
@@ -52761,6 +53210,7 @@ hms = [
 ]
 id = 450
 label = "HIPPOWDON"
+abilities = ["sand_stream"]
 types = [
     "ground"
 ]
@@ -52884,6 +53334,7 @@ hms = [
 ]
 id = 451
 label = "SKORUPI"
+abilities = ["battle_armor","sniper"]
 types = [
     "poison",
     "bug"
@@ -52996,6 +53447,7 @@ hms = [
 ]
 id = 452
 label = "DRAPION"
+abilities = ["battle_armor","sniper"]
 types = [
     "poison",
     "dark"
@@ -53132,6 +53584,7 @@ hms = [
 ]
 id = 453
 label = "CROAGUNK"
+abilities = ["anticipation","dry_skin"]
 types = [
     "poison",
     "fighting"
@@ -53263,6 +53716,7 @@ hms = [
 ]
 id = 454
 label = "TOXICROAK"
+abilities = ["anticipation","dry_skin"]
 types = [
     "poison",
     "fighting"
@@ -53409,6 +53863,7 @@ hms = [
 ]
 id = 455
 label = "CARNIVINE"
+abilities = ["levitate"]
 types = [
     "grass"
 ]
@@ -53519,6 +53974,7 @@ hms = [
 ]
 id = 456
 label = "FINNEON"
+abilities = ["swift_swim","storm_drain"]
 types = [
     "water"
 ]
@@ -53628,6 +54084,7 @@ hms = [
 ]
 id = 457
 label = "LUMINEON"
+abilities = ["swift_swim","storm_drain"]
 types = [
     "water"
 ]
@@ -53751,6 +54208,7 @@ hms = [
 ]
 id = 458
 label = "MANTYKE"
+abilities = ["swift_swim","water_absorb"]
 types = [
     "water",
     "flying"
@@ -53852,6 +54310,7 @@ hms = [
 ]
 id = 459
 label = "SNOVER"
+abilities = ["snow_warning"]
 types = [
     "grass",
     "ice"
@@ -53962,6 +54421,7 @@ hms = [
 ]
 id = 460
 label = "ABOMASNOW"
+abilities = ["snow_warning"]
 types = [
     "grass",
     "ice"
@@ -54101,6 +54561,7 @@ hms = [
 ]
 id = 461
 label = "WEAVILE"
+abilities = ["pressure","pressure"]
 types = [
     "dark",
     "ice"
@@ -54248,6 +54709,7 @@ hms = [
 ]
 id = 462
 label = "MAGNEZONE"
+abilities = ["magnet_pull","sturdy"]
 types = [
     "electric",
     "steel"
@@ -54390,6 +54852,7 @@ hms = [
 ]
 id = 463
 label = "LICKILICKY"
+abilities = ["own_tempo","oblivious"]
 types = [
     "normal"
 ]
@@ -54535,6 +54998,7 @@ hms = [
 ]
 id = 464
 label = "RHYPERIOR"
+abilities = ["lightningrod","solid_rock"]
 types = [
     "ground",
     "rock"
@@ -54692,6 +55156,7 @@ hms = [
 ]
 id = 465
 label = "TANGROWTH"
+abilities = ["chlorophyll","leaf_guard"]
 types = [
     "grass"
 ]
@@ -54839,6 +55304,7 @@ hms = [
 ]
 id = 466
 label = "ELECTIVIRE"
+abilities = ["motor_drive"]
 types = [
     "electric"
 ]
@@ -54977,6 +55443,7 @@ hms = [
 ]
 id = 467
 label = "MAGMORTAR"
+abilities = ["flame_body"]
 types = [
     "fire"
 ]
@@ -55109,6 +55576,7 @@ hms = [
 ]
 id = 468
 label = "TOGEKISS"
+abilities = ["hustle","serene_grace"]
 types = [
     "normal",
     "flying"
@@ -55210,6 +55678,7 @@ hms = [
 ]
 id = 469
 label = "YANMEGA"
+abilities = ["speed_boost","tinted_lens"]
 types = [
     "bug",
     "flying"
@@ -55359,6 +55828,7 @@ hms = [
 ]
 id = 470
 label = "LEAFEON"
+abilities = ["leaf_guard","leaf_guard"]
 types = [
     "grass"
 ]
@@ -55481,6 +55951,7 @@ hms = [
 ]
 id = 471
 label = "GLACEON"
+abilities = ["snow_cloak","snow_cloak"]
 types = [
     "ice"
 ]
@@ -55598,6 +56069,7 @@ hms = [
 ]
 id = 472
 label = "GLISCOR"
+abilities = ["hyper_cutter","sand_veil"]
 types = [
     "ground",
     "flying"
@@ -55753,6 +56225,7 @@ hms = [
 ]
 id = 473
 label = "MAMOSWINE"
+abilities = ["oblivious","snow_cloak"]
 types = [
     "ice",
     "ground"
@@ -55893,6 +56366,7 @@ hms = [
 ]
 id = 474
 label = "PORYGON-Z"
+abilities = ["adaptability","download"]
 types = [
     "normal"
 ]
@@ -56034,6 +56508,7 @@ hms = [
 ]
 id = 475
 label = "GALLADE"
+abilities = ["steadfast","steadfast"]
 types = [
     "psychic",
     "fighting"
@@ -56202,6 +56677,7 @@ hms = [
 ]
 id = 476
 label = "PROBOPASS"
+abilities = ["sturdy","magnet_pull"]
 types = [
     "rock",
     "steel"
@@ -56351,6 +56827,7 @@ hms = [
 ]
 id = 477
 label = "DUSKNOIR"
+abilities = ["pressure"]
 types = [
     "ghost"
 ]
@@ -56511,6 +56988,7 @@ hms = [
 ]
 id = 478
 label = "FROSLASS"
+abilities = ["snow_cloak","snow_cloak"]
 types = [
     "ice",
     "ghost"
@@ -56647,6 +57125,7 @@ hms = [
 ]
 id = 479
 label = "ROTOM"
+abilities = ["levitate"]
 types = [
     "electric",
     "ghost"
@@ -56754,6 +57233,7 @@ hms = [
 id = 480
 legendary = true
 label = "UXIE"
+abilities = ["levitate"]
 types = [
     "psychic"
 ]
@@ -56879,6 +57359,7 @@ hms = [
 id = 481
 legendary = true
 label = "MESPRIT"
+abilities = ["levitate"]
 types = [
     "psychic"
 ]
@@ -57003,6 +57484,7 @@ hms = [
 id = 482
 legendary = true
 label = "AZELF"
+abilities = ["levitate"]
 types = [
     "psychic"
 ]
@@ -57136,6 +57618,7 @@ hms = [
 id = 483
 legendary = true
 label = "DIALGA"
+abilities = ["pressure"]
 types = [
     "steel",
     "dragon"
@@ -57265,6 +57748,7 @@ hms = [
 id = 484
 legendary = true
 label = "PALKIA"
+abilities = ["pressure"]
 types = [
     "water",
     "dragon"
@@ -57393,6 +57877,7 @@ hms = [
 id = 485
 legendary = true
 label = "HEATRAN"
+abilities = ["flash_fire"]
 types = [
     "fire",
     "steel"
@@ -57513,6 +57998,7 @@ hms = [
 id = 486
 legendary = true
 label = "REGIGIGAS"
+abilities = ["slow_start"]
 types = [
     "normal"
 ]
@@ -57626,6 +58112,7 @@ hms = [
 id = 487
 legendary = true
 label = "GIRATINA"
+abilities = ["pressure"]
 types = [
     "ghost",
     "dragon"
@@ -57752,6 +58239,7 @@ hms = [
 id = 488
 legendary = true
 label = "CRESSELIA"
+abilities = ["levitate"]
 types = [
     "psychic"
 ]
@@ -57868,6 +58356,7 @@ hms = [
 id = 489
 legendary = true
 label = "PHIONE"
+abilities = ["hydration"]
 types = [
     "water"
 ]
@@ -57970,6 +58459,7 @@ hms = [
 id = 490
 legendary = true
 label = "MANAPHY"
+abilities = ["hydration"]
 types = [
     "water"
 ]
@@ -58091,6 +58581,7 @@ hms = [
 id = 491
 legendary = true
 label = "DARKRAI"
+abilities = ["bad_dreams"]
 types = [
     "dark"
 ]
@@ -58219,6 +58710,7 @@ hms = [
 id = 492
 legendary = true
 label = "SHAYMIN"
+abilities = ["natural_cure"]
 types = [
     "grass"
 ]
@@ -58330,6 +58822,7 @@ hms = [
 id = 493
 legendary = true
 label = "ARCEUS"
+abilities = ["multitype"]
 types = [
     "normal"
 ]

@@ -13,6 +13,10 @@ class PokemonType(IntEnum):
     DUMMY = 0 # TEMPLATE: DELETE
     # TEMPLATE: POKEMON_TYPES
 
+class PokemonAbility(IntEnum):
+    DUMMY = 0 # TEMPLATE: DELETE
+    # TEMPLATE: POKEMON_ABILITIES
+
 @dataclass(frozen=True)
 class PreEvolution:
     species: str
@@ -27,6 +31,7 @@ class SpeciesData:
     id: int
     label: str
     types: Sequence[PokemonType]
+    abilities: Sequence[PokemonAbility]
     level_learnset: Sequence[Tuple[int, str]]
     tm_learnset: Sequence[int]
     tutor_learnset: Sequence[str]

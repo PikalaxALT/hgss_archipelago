@@ -29,7 +29,7 @@ from .trainerdata import patch_trainer_parties
 
 from ..items import raw_id_to_const_name
 from ..locations import location_types
-from ..options import TMHMCompatibility
+from ..options import TMHMCompatibility, RandomizeAbilities
 from ..version import VERSION_INT as WORLD_VERSION, version_int
 
 from ..apnds.rom import Rom
@@ -41,7 +41,7 @@ from ..data.items import items, ItemClass
 from ..data.locations import locations, LocationTable
 from ..data.moves import moves, MoveCategory
 from ..data.trainers import trainers, trainer_party_supporting_starters
-from ..data.species import species, evolutions, other_learnsets, PokemonType, SpeciesData
+from ..data.species import species, evolutions, other_learnsets, PokemonType, PokemonAbility
 
 logger = logging.getLogger(__name__)
 
@@ -756,6 +756,51 @@ def generate_output(world: "PokemonHgssWorld", output_directory: str, patch: Pok
         for spec in species.values():
             patches: MutableMapping[str, Any] = species_patches.setdefault(spec.id, {})
             patches.setdefault("add_tmhm_compat", []).extend(compat_to_add)
+    if world.options.randomize_abilities != RandomizeAbilities.option_off:
+        available_abilities = frozenset(PokemonAbility) - world.options.abilities_blacklist.blacklist
+        if world.options.randomize_abilities != RandomizeAbilities.option_completely_random:
+            available_abilities = available_abilities - {PokemonAbility.NONE}
+
+        # world.random.sample requires a list, not a set
+        # traceback advises using sorted here, so let's do that
+        available_abilities = sorted(available_abilities)
+        for name, spec in species.items():
+            patches: MutableMapping[str, Any] = species_patches.setdefault(spec.id, {})
+            # For the sake of keeping abilities consistent across evolution lines,
+            # we can only handle pre-evolutions in the same generation on this first pass.
+            # Later-gen babies will be handled in a second pass.
+            # TODO: Make evolutions doubly-linked in data
+            if (
+                world.options.abilities_follow_evolution_chain.value
+                and spec.pre_evolution is not None
+                and species[spec.pre_evolution.species].id < spec.id
+            ):
+                # Caveat: All Eeveelutions will have the same ability
+                new_abilities = species[spec.pre_evolution.species].abilities.copy()
+            else:
+                new_abilities = frozenset()
+                while not new_abilities:
+                    new_abilities = frozenset(
+                        world.random.sample(
+                            available_abilities,
+                            2
+                            if world.options.randomize_abilities != RandomizeAbilities.option_match_count
+                            else len(spec.abilities),
+                        )
+                    ) - {PokemonAbility.NONE}
+            species[name] = spec = dataclasses.replace(spec, abilities=new_abilities)
+            patches["set_abilities"] = [ability.name.lower() for ability in new_abilities]
+        # Second pass to catch later-gen pre-evos
+        # This time we set the pre-evo abilities
+        if world.options.abilities_follow_evolution_chain.value:
+            for name, spec in species.items():
+                if spec.pre_evolution is not None and species[spec.pre_evolution.species].id > spec.id:
+                    pre_evo_spec = species[spec.pre_evolution.species]
+                    new_abilities = spec.abilities.copy()
+                    species[spec.pre_evolution.species] = pre_evo_spec = dataclasses.replace(pre_evo_spec, abilities=new_abilities)
+                    patches: MutableMapping[str, Any] = species_patches.setdefault(pre_evo_spec.id, {})
+                    patches["set_abilities"] = [ability.name.lower() for ability in new_abilities]
+
     if len(species_patches) > 0:
         patch.write_file("species_patches.json", json.dumps(species_patches).encode('utf-8'))
 

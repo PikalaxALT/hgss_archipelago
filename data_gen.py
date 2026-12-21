@@ -48,6 +48,9 @@ def convert_level_learnset(val):
 def convert_pokemon_types_list(seq: Sequence[str]) -> str:
     return "[{}]".format(", ".join(map(lambda s : f"PokemonType.{s.upper()}", seq)))
 
+def convert_pokemon_abilities_list(seq: Sequence[str]) -> str:
+    return "[{}]".format(", ".join(map(lambda s : f"PokemonAbility.{s.upper()}", seq)))
+
 @dataclass(frozen=True)
 class RomInfo:
     ap_struct_address: Mapping[str, int]
@@ -219,6 +222,7 @@ class MiscData:
     reusable_evo_items: Sequence[str]
     nonreusable_evo_items: Sequence[str]
     types: Sequence[str]
+    abilities: Sequence[str]
     move_categories: Sequence[str]
     tm_moves: Sequence[str]
     world_events: Sequence[str]
@@ -248,6 +252,7 @@ class Species:
     id: int
     label: str
     types: Sequence[str]
+    abilities: Sequence[str]
     level_learnset: Sequence[Tuple[int, str]]
     tm_learnset: Sequence[int]
     tutor_learnset: Sequence[str]
@@ -265,7 +270,8 @@ class Species:
         ret += f"level_learnset={convert_level_learnset(self.level_learnset)}, "
         ret += f"tm_learnset={convert_list_ints(self.tm_learnset)}, "
         ret += f"tutor_learnset={convert_list(self.tutor_learnset)}, "
-        ret += f"types={convert_pokemon_types_list(self.types)}"
+        ret += f"types={convert_pokemon_types_list(self.types)}, "
+        ret += f"abilities={convert_pokemon_abilities_list(self.abilities)}"
 
         if self.pre_evolution is not None:
             pre_ev = self.pre_evolution
@@ -762,6 +768,7 @@ class ParserState:
         ret = {}
 
         ret["POKEMON_TYPES"] = [f"{v.upper()} = {k}\n" for k, v in enumerate(self.misc_data.types)]
+        ret["POKEMON_ABILITIES"] = [f"{v.upper()} = {k}\n" for k, v in enumerate(self.misc_data.abilities)]
         ret["SPECIES"] = [f"\"{name}\": {spec.to_string(self.item_name_map)},\n"
             for name, spec in self.species.items()]
         ret["LEGENDARY_SPECIES"] = [f"\"{name}\",\n"

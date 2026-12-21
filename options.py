@@ -11,7 +11,7 @@ from typing import Any, Literal, Optional
 
 from .data import VersionEnum, Hm
 from .data.encounters import encounter_types
-from .data.species import species, having_two_level_evos, legendary_mons, expand_set_via_evolutions
+from .data.species import species, having_two_level_evos, legendary_mons, expand_set_via_evolutions, PokemonAbility
 from .data.regions import regions
 from .data.trainers import in_game_trainer_labels, trainer_party_supporting_starters, trainer_name_to_trainer_const_name
 from .data.encounters import encounters
@@ -947,6 +947,54 @@ class BiasTowardsSameType(Range):
     range_end = 16
 
 
+class RandomizeAbilities(Choice):
+    """
+    Randomize which abilities Pokemon can have
+
+    off: Vanilla abilities
+    match_count: Pokemon species with one ability in vanilla will also have one random ability
+    random_two: Each Pokemon species will have two possible abilties, chosen completely at random
+    completely_random: Each Pokemon species will have one or two possible abilities. The number and identity are chosen randomly.
+    """
+    display_name = "Randomize Abilities"
+    option_off = 0
+    option_match_count = 1
+    option_random_two = 2
+    option_completely_random = 3
+    default = option_off
+
+
+class AbilitiesFollowEvolutionChain(Toggle):
+    """
+    When `randomize_abilities` is not `off`, all Pokemon in an evolution chain will have the same randomized ability as its pre-evolution
+    """
+    display_name = "Abilities Follow Evolution Chain"
+
+
+class AbilitiesBlacklist(OptionSet):
+    """
+    Don't select abilities from this list
+
+    unfair: Shortcut for [wonder_guard, magnet_pull, arena_trap, shadow_tag]
+    """
+    display_name = "Abilities Blacklist"
+    valid_keys = list(ability.name.lower() for ability in PokemonAbility if ability != PokemonAbility.NONE) + ["unfair"]
+
+    @cached_property
+    def blacklist(self):
+        result = frozenset(
+            getattr(PokemonAbility, name.upper(), PokemonAbility.NONE) for name in self.value
+        ) - {PokemonAbility.NONE}
+        if "unfair" in self.value:
+            result = result | {
+                PokemonAbility.WONDER_GUARD,
+                PokemonAbility.MAGNET_PULL,
+                PokemonAbility.ARENA_TRAP,
+                PokemonAbility.SHADOW_TAG,
+            }
+        return result
+
+
 slot_data_options: Sequence[str] = [
     "goal",
     "version",
@@ -1005,6 +1053,11 @@ slot_data_options: Sequence[str] = [
     "magnetic_field_locations",
     "randomize_learnsets",
     "learnset_blacklist",
+    "start_with_four_moves",
+    "bias_towards_same_type",
+    "randomize_abilities",
+    "abilities_follow_evolution_chain",
+    "abilities_blacklist",
 
     "trainersanity",
     "trainersanity_whitelist",
@@ -1080,6 +1133,9 @@ class PokemonHgssOptions(PerGameCommonOptions):
     learnset_blacklist: LearnsetBlacklist
     start_with_four_moves: StartWithFourMoves
     bias_towards_same_type: BiasTowardsSameType
+    randomize_abilities: RandomizeAbilities
+    abilities_follow_evolution_chain: AbilitiesFollowEvolutionChain
+    abilities_blacklist: AbilitiesBlacklist
 
     trainersanity: TrainersanityCount
     trainersanity_whitelist: TrainersanityWhitelist
